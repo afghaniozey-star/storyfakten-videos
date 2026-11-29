@@ -1,0 +1,192 @@
+{
+ "engine": "piper",
+ "model": "omni-mann",
+ "length_scale": 0.9,
+ "speed": 1.1,
+ "sentence_silence": 0.15,
+ "tail": 0.35,
+ "lead": 0.1,
+ "scenes": [
+  {
+   "id": "s1",
+   "groups": [
+    [
+     "In dieser Stadt wird jede Handyzeit über 4 Stunden laut vorgelesen.",
+     "In dieser Stadt wird jede Handyzeit über vier Stunden laut vorgelesen."
+    ]
+   ]
+  },
+  {
+   "id": "s2",
+   "groups": [
+    [
+     "Ich hab 3 Stunden 59. Mein Kumpel Jonas: 11 Stunden 20.",
+     "Ich hab drei Stunden neunundfünfzig. Mein Kumpel Jonas: elf Stunden zwanzig."
+    ]
+   ]
+  },
+  {
+   "id": "s6",
+   "groups": [
+    [
+     "Nur eins weiß niemand: Ich hab Omas altes Handy. Zweites Handy. Und zweites Konto.",
+     "Nur eins weiß niemand: Ich hab Omas altes Handy. Zweites Handy. Und zweites Konto."
+    ]
+   ]
+  },
+  {
+   "id": "s3",
+   "groups": [
+    [
+     "Jeden Sonntag liest der Bürgermeister den Wochenbericht vor. Über die Lautsprecher der ganzen Stadt.",
+     "Jeden Sonntag liest der Bürgermeister den Wochenbericht vor. Über die Lautsprecher der ganzen Stadt."
+    ]
+   ]
+  },
+  {
+   "id": "s4",
+   "groups": [
+    [
+     "Jonas trägt sein Ladekabel schon als Halskette.",
+     "Jonas trägt sein Ladekabel schon als Halskette."
+    ]
+   ]
+  },
+  {
+   "id": "s5",
+   "groups": [
+    [
+     "Ich bin Profi: Bei 3 Stunden 59 fliegt das Handy in die Schublade.",
+     "Ich bin Profi: Bei drei Stunden neunundfünfzig fliegt das Handy in die Schublade."
+    ]
+   ]
+  },
+  {
+   "id": "s7",
+   "groups": [
+    [
+     "Sonntag. Die ganze Stadt steht unter den Lautsprechern.",
+     "Sonntag. Die ganze Stadt steht unter den Lautsprechern."
+    ]
+   ]
+  },
+  {
+   "id": "s8",
+   "groups": [
+    [
+     "Zuerst Oma: 0 Stunden am Handy. Die Stadt klatscht.",
+     "Zuerst Oma: null Stunden am Handy. Die Stadt klatscht."
+    ]
+   ]
+  },
+  {
+   "id": "s9",
+   "groups": [
+    [
+     "Dann der Nachsatz: Tablet, 40 Stunden. Oma strickt einfach weiter.",
+     "Dann der Nachsatz: Tablet, vierzig Stunden. Oma strickt einfach weiter."
+    ]
+   ]
+  },
+  {
+   "id": "s10",
+   "groups": [
+    [
+     "Herr Krause, 6 Stunden. Er ruft: Ich lese nur Nachrichten!",
+     "Herr Krause, sechs Stunden. Er ruft: Ich lese nur Nachrichten!"
+    ]
+   ]
+  },
+  {
+   "id": "s11",
+   "groups": [
+    [
+     "Der Lautsprecher antwortet: Davon 5 Stunden Katzenvideos.",
+     "Der Lautsprecher antwortet: Davon fünf Stunden Katzenvideos."
+    ]
+   ]
+  },
+  {
+   "id": "s12",
+   "groups": [
+    [
+     "Dann Jonas: 11 Stunden 20. Die halbe Stadt jubelt, die andere Hälfte stöhnt.",
+     "Dann Jonas: elf Stunden zwanzig. Die halbe Stadt jubelt, die andere Hälfte stöhnt."
+    ]
+   ]
+  },
+  {
+   "id": "s13",
+   "groups": [
+    [
+     "Jetzt liest der Bürgermeister seine eigene Zahl. Er stockt. Hustet. Nächster Name!",
+     "Jetzt liest der Bürgermeister seine eigene Zahl. Er stockt. Hustet. Nächster Name!"
+    ]
+   ]
+  },
+  {
+   "id": "s14",
+   "groups": [
+    [
+     "Der nächste Name ist meiner. Ich grinse. Wie immer 3 Stunden 59.",
+     "Der nächste Name ist meiner. Ich grinse. Wie immer drei Stunden neunundfünfzig."
+    ]
+   ]
+  },
+  {
+   "id": "s15",
+   "groups": [
+    [
+     "Gerät 1: 3 Stunden 59. Gerät 2: 7 Stunden 41. Zusammen: 11 Stunden 40.",
+     "Gerät eins: drei Stunden neunundfünfzig. Gerät zwei: sieben Stunden einundvierzig. Zusammen: elf Stunden vierzig."
+    ]
+   ]
+  },
+  {
+   "id": "s16",
+   "groups": [
+    [
+     "Omas altes Handy hing am selben Konto. 20 Minuten mehr als Jonas.",
+     "Omas altes Handy hing am selben Konto. Zwanzig Minuten mehr als Jonas."
+    ]
+   ]
+  },
+  {
+   "id": "s17",
+   "groups": [
+    [
+     "Jonas klatscht ganz langsam: Willkommen im Klub.",
+     "Jonas klatscht ganz langsam: Willkommen im Klub."
+    ]
+   ]
+  },
+  {
+   "id": "s18",
+   "groups": [
+    [
+     "Und der Bericht nennt noch eine App. Mit 9 Stunden.",
+     "Und der Bericht nennt noch eine App. Mit neun Stunden."
+    ]
+   ],
+   "tail": 1.4
+  },
+  {
+   "id": "s19",
+   "groups": [
+    [
+     "Welche App ist das? Schreib's in die Kommentare!",
+     "Welche App ist das? Schreib es in die Kommentare!"
+    ]
+   ]
+  },
+  {
+   "id": "s20",
+   "groups": [
+    [
+     "Folg mir und schreib Teil 2 in die Kommentare, dann kommt die Fortsetzung!",
+     "Folg mir und schreib Teil zwei in die Kommentare, dann kommt die Fortsetzung!"
+    ]
+   ]
+  }
+ ]
+}

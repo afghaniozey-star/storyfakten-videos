@@ -1,0 +1,131 @@
+{
+ "engine": "piper",
+ "model": "omni-mann",
+ "length_scale": 0.92,
+ "sentence_silence": 0.12,
+ "tail": 0.4,
+ "lead": 0.1,
+ "scenes": [
+  {
+   "id": "s1",
+   "groups": [
+    [
+     "Frankreich ist noch FREI – wer wird LÅKIs Nachbar?",
+     "Frankreich ist noch frei! Wer wird Lokis Nachbar?"
+    ]
+   ],
+   "lead": 0.12,
+   "tail": 0.35
+  },
+  {
+   "id": "s2",
+   "groups": [
+    [
+     "Abonnier und kommentier dein Wunschland – nur Abonnenten bekommen ein Land!",
+     "Abonnier und kommentier dein Wunschland, nur Abonnenten bekommen ein Land!"
+    ]
+   ],
+   "lead": 0.1,
+   "tail": 0.4
+  },
+  {
+   "id": "s3",
+   "groups": [
+    [
+     "Låki hat Deutschland. Und direkt daneben: Frankreich!",
+     "Loki hat Deutschland. Und direkt daneben: Frankreich!"
+    ]
+   ],
+   "lead": 0.1,
+   "tail": 0.4
+  },
+  {
+   "id": "s4",
+   "groups": [
+    [
+     "Frankreich ist das größte Land der EU!",
+     "Frankreich ist das größte Land der EU!"
+    ]
+   ],
+   "lead": 0.1,
+   "tail": 0.4
+  },
+  {
+   "id": "s5",
+   "groups": [
+    [
+     "Mehr als 1,5-mal so groß wie Deutschland!",
+     "Mehr als eineinhalbmal so groß wie Deutschland!"
+    ]
+   ],
+   "lead": 0.1,
+   "tail": 0.5
+  },
+  {
+   "id": "s6",
+   "groups": [
+    [
+     "Wer holt sich Frankreich und wird Låkis Nachbar?",
+     "Wer holt sich Frankreich und wird Lokis Nachbar?"
+    ]
+   ],
+   "lead": 0.1,
+   "tail": 0.5
+  },
+  {
+   "id": "s7",
+   "groups": [
+    [
+     "Und Frankreich geht an …",
+     "Und Frankreich geht an …"
+    ]
+   ],
+   "lead": 0.1,
+   "tail": 1.6
+  },
+  {
+   "id": "s8",
+   "groups": [
+    [
+     "Kanada gehört Finny, Brasilien Fabertrans, Deutschland Låki, die USA Liam, Australien Laith.",
+     "Kanada gehört Finny, Brasilien Fabertrans, Deutschland Loki, die USA, Liam, Australien, Lais."
+    ]
+   ],
+   "lead": 0.1,
+   "tail": 0.5
+  },
+  {
+   "id": "s9",
+   "groups": [
+    [
+     "Mexiko, Italien, Japan und die Türkei sind auch frei. Russland hat Globi!",
+     "Mexiko, Italien, Japan und die Türkei sind auch frei. Russland hat Globi!"
+    ]
+   ],
+   "lead": 0.1,
+   "tail": 0.6
+  },
+  {
+   "id": "s10",
+   "groups": [
+    [
+     "5 von 195 vergeben. Noch 190 Länder frei!",
+     "Fünf von hundertfünfundneunzig vergeben. Noch hundertneunzig Länder frei!"
+    ]
+   ],
+   "lead": 0.1,
+   "tail": 0.6
+  },
+  {
+   "id": "s11",
+   "groups": [
+    [
+     "Wer bekommt Frankreich? Abonnier und kommentier dein Wunschland – nur Abonnenten bekommen ein Land!",
+     "Wer bekommt Frankreich? Abonnier und kommentier dein Wunschland, nur Abonnenten bekommen ein Land!"
+    ]
+   ],
+   "lead": 0.1,
+   "tail": 1.5
+  }
+ ]
+}

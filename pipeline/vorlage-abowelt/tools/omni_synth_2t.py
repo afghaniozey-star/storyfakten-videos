@@ -5,7 +5,7 @@ voice.json braucht: "model": "omni-frau" """
 import json, os, sys, hashlib, torch, soundfile as sf
 from omnivoice import OmniVoice
 root = sys.argv[1]; cfg = json.load(open(f"{root}/voice.json", encoding="utf-8"))
-HERE = "/home/user/pipe/pipeline/stimme-omni"
+HERE = "/home/user/pl/pipeline/stimme-omni"
 VOICES = {"omni-frau": ("frau-referenz.wav", "Dein Führerschein kostet im Schnitt dreitausendvierhundert Euro. Ab zweitausendsiebenundzwanzig soll sich das ändern. Das sind die krassesten Änderungen."),
           "omni-mann": ("mann-referenz.wav", "Hey, wusstest du das? Dieser Fußballer verdient in einer Minute mehr als du in einem ganzen Monat. Und das ist noch nicht mal das Krasseste.")}
 REF, REF_TXT = VOICES[cfg["model"]]; REF = os.path.join(HERE, REF)

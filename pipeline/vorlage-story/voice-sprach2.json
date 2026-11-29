@@ -1,0 +1,209 @@
+{
+ "engine": "piper",
+ "model": "omni-mann",
+ "length_scale": 0.9,
+ "speed": 1.1,
+ "sentence_silence": 0.15,
+ "tail": 0.35,
+ "lead": 0.1,
+ "scenes": [
+  {
+   "id": "s1",
+   "groups": [
+    [
+     "In dieser Stadt läuft jede Sprachnachricht über 1 Minute über die Lautsprecher. Und meine 6 Stunden verraten: Ich rappe heimlich!",
+     "In dieser Stadt läuft jede Sprachnachricht über eine Minute über die Lautsprecher. Und meine sechs Stunden verraten: Ich rappe heimlich!"
+    ]
+   ]
+  },
+  {
+   "id": "s2",
+   "groups": [
+    [
+     "Jeden Tag im Bus, ganz leise, wenn keiner zuhört. Omas Kartoffelsalat-Rezept.",
+     "Jeden Tag im Bus, ganz leise, wenn keiner zuhört. Omas Kartoffelsalat-Rezept."
+    ]
+   ]
+  },
+  {
+   "id": "s3",
+   "groups": [
+    [
+     "2 Zwiebeln, 1 Gurke, Mayo rein! Kartoffelsalat muss fettig sein!",
+     "Zwei Zwiebeln, eine Gurke, Majo rein! Kartoffelsalat muss fettig sein!"
+    ]
+   ],
+   "tail": 0.6
+  },
+  {
+   "id": "s4",
+   "groups": [
+    [
+     "Nach einem Tag: 10.000 Mal abgespielt.",
+     "Nach einem Tag: zehntausend Mal abgespielt."
+    ]
+   ]
+  },
+  {
+   "id": "s5",
+   "groups": [
+    [
+     "Der Busfahrer rappt die Haltestellen. Nächster Halt: Gurke rein!",
+     "Der Busfahrer rappt die Haltestellen. Nächster Halt: Gurke rein!"
+    ]
+   ]
+  },
+  {
+   "id": "s6",
+   "groups": [
+    [
+     "Die Enten vor der Tür meines Kumpels Emil wippen im Takt. Emil zittert mit.",
+     "Die Enten vor der Tür meines Kumpels Emil wippen im Takt. Emil zittert mit."
+    ]
+   ]
+  },
+  {
+   "id": "s7",
+   "groups": [
+    [
+     "Mein Mathelehrer Herr Krause rappt jetzt Brüche: Halbes Ei plus halbes Ei, ein Ei!",
+     "Mein Mathelehrer Herr Krause rappt jetzt Brüche: Halbes Ei plus halbes Ei, ein Ei!"
+    ]
+   ]
+  },
+  {
+   "id": "s8",
+   "groups": [
+    [
+     "100.000 Mal. Der Bürgermeister bucht mich fürs Stadtfest!",
+     "Hunderttausend Mal. Der Bürgermeister bucht mich fürs Stadtfest!"
+    ]
+   ]
+  },
+  {
+   "id": "s9",
+   "groups": [
+    [
+     "Und Oma will 50 Prozent. Ist ja ihr Rezept.",
+     "Und Oma will fünfzig Prozent. Ist ja ihr Rezept."
+    ]
+   ]
+  },
+  {
+   "id": "s10",
+   "groups": [
+    [
+     "Und sie verteilt schon Autogramme. Von sich.",
+     "Und sie verteilt schon Autogramme. Von sich."
+    ]
+   ]
+  },
+  {
+   "id": "s11",
+   "groups": [
+    [
+     "Mein Problem: Ich kann nur rappen, wenn keiner zuhört.",
+     "Mein Problem: Ich kann nur rappen, wenn keiner zuhört."
+    ]
+   ]
+  },
+  {
+   "id": "s12",
+   "groups": [
+    [
+     "Stadtfest. 5.000 Leute. Dann geht das Mikro an.",
+     "Stadtfest. Fünftausend Leute. Dann geht das Mikro an."
+    ]
+   ],
+   "tail": 0.9
+  },
+  {
+   "id": "s13",
+   "groups": [
+    [
+     "Aus mir kommt nur: Piep.",
+     "Aus mir kommt nur: Piep."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s14",
+   "groups": [
+    [
+     "Da knacken die Lautsprecher. Absender: Oma. Länge: 6 Jahre.",
+     "Da knacken die Lautsprecher. Absender: Oma. Länge: sechs Jahre."
+    ]
+   ],
+   "tail": 0.5
+  },
+  {
+   "id": "s15",
+   "groups": [
+    [
+     "Oma hat jede Sprachnachricht von mir gespeichert.",
+     "Oma hat jede Sprachnachricht von mir gespeichert."
+    ]
+   ]
+  },
+  {
+   "id": "s16",
+   "groups": [
+    [
+     "Die Stadt hört meinen allerersten Rap. Mit Zahnlücke. Und alle rappen mit.",
+     "Die Stadt hört meinen allerersten Rap. Mit Zahnlücke. Und alle rappen mit."
+    ]
+   ]
+  },
+  {
+   "id": "s17",
+   "groups": [
+    [
+     "Dann sagt Oma ins Mikro: Das war nur Ordner 1.",
+     "Dann sagt Oma ins Mikro: Das war nur Ordner eins."
+    ]
+   ],
+   "tail": 0.5
+  },
+  {
+   "id": "s18",
+   "groups": [
+    [
+     "Ordner 2 heißt: Niemals abspielen.",
+     "Ordner zwei heißt: Niemals abspielen."
+    ]
+   ],
+   "tail": 0.6
+  },
+  {
+   "id": "s19",
+   "groups": [
+    [
+     "Oma drückt auf Start.",
+     "Oma drückt auf Start."
+    ]
+   ],
+   "tail": 1.0
+  },
+  {
+   "id": "s20",
+   "groups": [
+    [
+     "Was ist in Ordner 2?",
+     "Was ist in Ordner zwei?"
+    ]
+   ],
+   "tail": 0.5
+  },
+  {
+   "id": "s21",
+   "groups": [
+    [
+     "Folg mir und schreib „Teil 3“ in die Kommentare, dann kommt die Fortsetzung!",
+     "Folg mir und schreib Teil drei in die Kommentare, dann kommt die Fortsetzung!"
+    ]
+   ],
+   "tail": 1.6
+  }
+ ]
+}

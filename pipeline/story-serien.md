@@ -1,6 +1,8 @@
 # Story-Serien „In dieser Welt …“
 
 ## Plan
+- 29.11. ERLEDIGT: Abo-Welt Tag 7 „Frankreich ist noch FREI – wer wird LÅKIs Nachbar?“ (43,4 s, YT 14:05), Sprachnachrichten-Stadt T2 (72,0 s; TT/IG 16:30, YT 30.11. 00:45), Bildschirmzeit-Stadt T1 (78,4 s; TT/IG 23:30; nach 1 Qualitäts-Sperre wegen Bildfehlern repariert). YouTube-24-h-Kette: 30.11. Abo-Welt frühestens ~14:11, Story-YT frühestens ~00:51 am 1.12.
+- 30.11. (Analyse 29.11.): 16:30 = Akku-Stadt T2 „bedingt ja“ (bester IG-Halt, kleine TT-Reichweite) – vorher TT nachmessen, sonst neuer Teil 1; 23:30 = neuer Teil 1. Lesebestätigung T2 nur, wenn TT am 30.11. > ~4.000 (dann 1.12.). Familiengruppen T2: nein.
 - 28.11. ERLEDIGT: Abo-Welt Tag 6 „Nordamerika-Bündnis – wer holt sich Mexiko?“ (44,3 s, YT 13:55), Familiengruppen-Stadt T1 (76,9 s; TT/IG 16:30, YT 29.11. 00:35), Lesebestätigungs-Stadt T1 (74,2 s; TT/IG 23:30). YouTube-24-h-Kette: 29.11. Abo-Welt frühestens 13:56, Story-YT frühestens 00:36 am 30.11.
 - 28.11. (Analyse): Plan bestätigt = 2 NEUE Teil 1 heute. Kompliment-Stadt T2 entfällt (kein Gewinner), der Slot geht an einen neuen Teil 1. Neue Teil 1 nach Regeln aus erkenntnisse.md (Alltags-Handy-Peinlichkeit, Zahlen-Hook, Gegensatz).
 - AB 28.11.: Teil-1-Strategie (ABLAUF.md). 28.11.: 2 neue Teil 1. 29.11.: 16:30 = Sprachnachrichten-Stadt Teil 2, 23:30 = neuer Teil 1. Die alten Pläne unten (Kompliment 2, Digga 3 …) gelten NICHT mehr automatisch – nur wenn analyse sie als Gewinner einstuft.
@@ -21,9 +23,11 @@
 | Liefer-Stadt | 24.11. 23:30 | ~1.900 (Buffer); Teil 2 (27.11. 16:30) TT 702, Ø 16,5 s = schwach | lief schon (27.11., Finale) |
 | Kompliment-Stadt | 25.11. 23:30 | TT 1.600 + IG 1.194 (Buffer 28.11.), 1 Komm., Ø 26 s (35 %) | **NEIN** – kein Gewinner (Sprach T1 TT 8.911), Wiederaufnahme nur bei klarem Kommentar-Interesse |
 | **Sprachnachrichten-Stadt** | 26.11. 23:30 | **TT 8.911 (Buffer 28.11. 04:52), Ø 35,9 s; IG 1.305** | **JA – Teil 2 am So 29.11. 16:30 (Nutzer)** |
-| Akku-Stadt | 27.11. 23:30 (von Hand nachgebaut, 63,8 s, tools/akku1.py) | TT 631 (nach ~6 h, Buffer hinkt), IG 1.277 mit Ø 49,5 s (78 %!), 36 Likes, 4 Saves | offen – TT-Zahlen am 29./30.11. nachmessen; IG-Watchtime Rekord |
-| Familiengruppen-Stadt | 28.11. 16:30 (76,9 s, tools/familie1.py) | – | offen – nach 2–3 Tagen messen |
-| Lesebestätigungs-Stadt | 28.11. 23:30 (74,2 s, tools/lesen1.py) | – | offen – nach 2–3 Tagen messen |
+| Akku-Stadt | 27.11. 23:30 (63,8 s) | TT 707 (Ø 23,3 s = 36 %, 80 Likes, 4 Shares, Buffer 29.11. 04:00, hinkt ~1 Tag); IG 1.416 (Ø 48,6 s = 76 %, 44 Likes, 5 Saves) | **bedingt JA – Teil 2 Mo 30.11. 16:30** (bester IG-Halt + TT-Like-Rate, aber TT-Reichweite klein; kein klarer Gewinner) |
+| Familiengruppen-Stadt | 28.11. 16:30 (76,9 s) | TT 1.596 (Ø 24,1 s = 31 %, 29 Likes, 1 Komm.); IG 431 (Ø 32,6 s); YT 0 (nicht gemessen) | NEIN (schwach, IG 431 = Tiefstwert) |
+| Lesebestätigungs-Stadt | 28.11. 23:30 (74,2 s) | TT 1.541 nach ~5 h (Ø 29,5 s = 40 %, 90 Likes = 58/1k, 0 Komm.); IG 1.384 (Ø 35,9 s = 48 %) | offen – frühestens 30.11. 23:30 möglich; TT am 30.11. nachmessen, bei >4.000 TT → Teil 2 am 1.12. |
+| Sprachnachrichten-Stadt **Teil 2** | 29.11. 16:30 (72,0 s, tools/sprach2.py; YT 30.11. 00:45) | – | Teil 3 nur bei starkem Teil 2 |
+| Bildschirmzeit-Stadt | 29.11. 23:30 (78,4 s, tools/bildschirm1.py) | – | offen – nach 2–3 Tagen messen |
 
 ## Laufende Serie
 - **Die Zahl über dem Kopf** (ABGESCHLOSSEN 25.11.) – Teil 1 fertig (21.11.): Jeder sieht über dem Kopf, wie viele Tage er noch lebt. Mia beschützt ihre Freundin Lena (Zahl 1). Um Mitternacht springt Lenas Zahl auf 22.000 – im Spiegel steht über Mias Kopf jetzt eine 1. Cliffhanger.
@@ -50,6 +54,10 @@
 
 - **Lesebestätigungs-Stadt** – Teil 1 fertig (28.11., 74,2 s, tools/lesen1.py, voice-lesen1.json; TT/IG 23:30): In dieser Stadt bleibt keine Nachricht über 10 Minuten unbeantwortet, wer überzieht, trägt einen blauen Haken mit Minutenzahl über dem Kopf. Split-Hook: ich „3 MIN“ vs. Mia „✓✓ 41 MIN“. Geheimnis früh: ich lese heimlich im Flugmodus (kein Haken). Gags: Mia „Sorry, war duschen“, Oma antwortet dem Matratzenladen mit 3 Herzen, Jonas immer 9:59 (schwitzt), Bürgermeister 212 offen = Weihnachtsbaum im Juli, ich Stadtbester. Twist: blauer Haken über mir – 6 TAGE; Bürgermeister: „Du bist schlimmer als ich.“ Hinter ihrem Namen steht ein Herz; Oma schickt Herz + Mahnung. Frage: Wessen Nachricht ignoriere ich seit 6 Tagen? Loop: ich rot „✓✓ 6 TAGE“ vs. Mia „41 MIN“.
   Nächster Teil: Teil 2 nur bei starkem Teil 1 – Absenderin in den ersten 3 s anteasern.
+
+- **Sprachnachrichten-Stadt Teil 2** fertig (29.11., 72,0 s, tools/sprach2.py, voice-sprach2.json): Geheimnis in 5 s aufgelöst – ich rappe heimlich Omas Kartoffelsalat-Rezept; wird Ohrwurm (Zähler bis 1.000.000×), Busfahrer rappt Haltestellen, Emils Enten wippen, Krause Bruch-Rap, Bürgermeister bucht mich fürs Stadtfest, Oma will 50 %. Twist: Ich kann nur rappen, wenn keiner zuhört – auf der Bühne nur „Piep“; Oma spielt 6 Jahre gespeicherte Sprachnachrichten ab (erster Rap mit Zahnlücke). „Das war nur Ordner 1“ – Ordner 2 „Niemals abspielen“, Oma drückt Start. Frage: Was ist in Ordner 2? Loop: ich 6:00:00 vs. Oma 6 JAHRE. Ende „Teil 3“.
+- **Bildschirmzeit-Stadt** – Teil 1 fertig (29.11., 78,4 s, tools/bildschirm1.py, voice-bildschirm1.json; TT/IG 23:30): In dieser Stadt wird jede Handyzeit über 4 Stunden laut vorgelesen (Bürgermeister, sonntags 18:00). Split: ich 3:59 vs. Jonas 11:20 (Ladekabel-Halskette). Geheimnis bei 8 s: Omas altes Handy = zweites Handy, zweites Konto. Gags: Oma 0 Std Handy / 40 Std Tablet, Krause 6 Std „nur Nachrichten“ (5 Std Katzenvideos), Bürgermeister stockt bei eigener Zahl. Twist: Gerät 1 3:59 + Gerät 2 7:41 = 11:40 – mehr als Jonas; „Willkommen im Klub.“ Frage: Welche App hat 9 Stunden? Loop: ich 11:40 vs. Jonas 11:20.
+  Nächster Teil: nur bei starkem Teil 1 – 9-Stunden-App in den ersten 3 s auflösen.
 
 ## Ideen für neue Serien (eigene Ideen, lustiger Stil „In dieser Stadt …“ bevorzugt)
 - Noch frei (Trend-Scout 26.11.): Jedes Gähnen macht 1 Jahr älter (Klasse voller Opas, Krause ein Baby); Was du googelst, musst du laut singen.

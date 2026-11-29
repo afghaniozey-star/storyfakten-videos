@@ -1,7 +1,7 @@
 {
   "name": "Abo-Welt: Jeder Abonnent bekommt ein Land",
   "regel": "Nur wer auf YouTube ABONNIERT und sein Wunschland kommentiert, bekommt ein Land (ein Land pro Person; ist es vergeben, das nächstgrößere freie Nachbarland vorschlagen). Name = YouTube-Handle ohne @, max. 12 Zeichen.",
-  "tag": 7,
+  "tag": 8,
   "laender_gesamt": 195,
   "kommentare_gelesen_bis": "2026-11-18T17:09:26Z",
   "besitzer": [
@@ -119,6 +119,21 @@
       ],
       "quelle": "Fläche Mexiko 1.964.375 km² vs. Deutschland 357.022 km² (> 5 ×) und Grenze Kanada–USA 8.891 km: CIA World Factbook",
       "hinweis": "Keine Kommentare gelesen (vidIQ in dieser Sitzung nicht verfügbar). Besitzer unverändert. Mexiko, Türkei, Italien, Japan FREI, Russland bei Globi. Noch 190 frei. Mexiko geht an den ersten echten Abonnenten, der Mexiko kommentiert (tritt dem Bündnis bei). Laith wird als „Lais“ vertont (Whisper hörte „Laith“ sonst als „live“). Video videos/2026-11-28-abowelt-tag6-mexiko.mp4 (44,3 s)."
+    },
+    {
+      "tag": 7,
+      "datum": "2026-11-29",
+      "art": "Frankreich ist noch FREI – wer wird LÅKIs Nachbar? (Kamera Deutschland/LÅKI → freier Nachbar Frankreich blinkt FREI!, Fakt größtes EU-Land + > 1,5 × Deutschland, Ladebalken 99 % „Frankreich geht an …?“ + Trommelwirbel, Rundflug über 5 echte Besitzer, Noch 190 Länder frei)",
+      "offen": [
+        "fr",
+        "mx",
+        "tr",
+        "it",
+        "jp",
+        "ru"
+      ],
+      "quelle": "Fläche Frankreich 643.801 km² (Festland 551.500 km²) > Spanien 505.370 km²; Deutschland 357.022 km²; Grenze FR–DE 418 km: CIA World Factbook",
+      "hinweis": "Keine Kommentare gelesen (vidIQ in dieser Sitzung nicht verfügbar). Besitzer unverändert. Frankreich, Mexiko, Türkei, Italien, Japan FREI, Russland bei Globi. Noch 190 frei. Frankreich geht an den ersten echten Abonnenten, der Frankreich kommentiert (wird LÅKIs Nachbar). „Lokis“ in s5 hörte Whisper als „Locust“ → Satz ohne Namen. Laith als „Lais“ vertont."
     }
   ]
 }

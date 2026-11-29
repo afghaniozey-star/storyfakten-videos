@@ -8,6 +8,13 @@
 
 ## Analyse
 
+### Stand 29.11. (Buffer 29.11. ca. 09:40; TT/IG-Kennzahlen 29.11. ~04:00, YT zuletzt 28.11. 21:18 – YT-Posts nach 21:18 = 0, nicht gemessen)
+- Akku-Stadt T1 (~30 h): IG 1.416, Ø 48,6 s (76 %), 5 Saves; TT nur 707 (Ø 23 s), aber 80 Likes/4 Shares = höchste TT-Like-Rate (113/1k). Kein klarer Gewinner -> Teil 2 nur bedingt (30.11. 16:30).
+- Lesebestätigungs-Stadt T1 (nur ~5 h): TT 1.541, 90 Likes (58/1k), Ø 29,5 s (40 %); IG 1.384 (48 %) = näher an Sprach-Niveau als Familie; TT-Endwert abwarten (Buffer hinkt ~1 Tag).
+- Familiengruppen-Stadt T1 (~13 h): TT 1.596 (Ø 31 %), IG 431 = schwächster IG-Wert aller Stories; Hook „Mama 63 vs. ich 2“ reicht allein nicht, Thema Gruppenchat = weniger Eigenerlebnis als Sprachnachricht/Akku.
+- Kommentare weiter ~0 auf TT/IG (alle 4 neuen Teil 1: 0-1). Abo-Welt T6 Mexiko YT: 84 Aufrufe/16 Komm. nach ~8 h (T5 Türkei final 3.382/78) – nur dort entstehen Kommentare. Liefer T2 YT 1.136 Aufrufe, 0 Komm.
+- Alle Posts 27.-29.11. Status „sent“, kein Fehler. Geplant in Buffer: 0 Posts mit Termin (+3 Entwürfe CL-Titel 14.11. ohne Termin).
+
 ### Stand 28.11. (Buffer-Kennzahlen 28.11. ca. 05:00; Akku T1 erst ~6 h online, TikTok-Zahlen hinken ~1 Tag)
 - Sprachnachrichten-Stadt T1: TT 8.911 Aufrufe, Ø 35,9 s, 362 Likes, 2 Komm.; IG 1.305 (Ø 38,5 s). Klarer Gewinner (1 Video, aber deutlich: 5x die anderen).
 - Kompliment-Stadt T1: TT 1.600 (Ø 26,4 s), IG 1.194, 1 Komm. -> mittelmäßig, KEIN Teil 2.
@@ -461,3 +468,8 @@ Beibehalten: Türme-Grundformat (stabile ~3.000 Aufrufe), Schlussfrage im Text, 
 - Neue Teil-1-Ideen (alle nach Sprach-T1-Muster: Grenze, Ich-vs-Person mit Zahlen, Schwaeche, Twist trifft Erzaehler, offene Frage): Lesebestaetigung (10-Min-Antwortgrenze), Familien-Gruppe (20 Nachrichten/Tag), Bildschirmzeit (3 Std/Tag), Autokorrektur (3 Woerter/Tag).
 - Gestaltung: Split-Bild Ich vs. Person ab 0,0 s, grosse Zahlen als Text, Schlussbild = Anfangsbild (Loop), Schlussfrage zur Story statt allgemein.
 - Weihnachten/Advent (Wunschzettel, Geschenke) ab jetzt als Saison-Thema nutzbar, solange Alltags-Peinlichkeit im Kern bleibt.
+
+#### Trend-Scout 29.11.
+- Web-Suche ohne belastbare Dez.-2026-Trends (nur allgemeine Berichte). Themen aus Alltagswissen: Adventszeit/Wichteln, Black Friday, Zeugnis, Bildschirmzeit, Autokorrektur, Snapchat-Flammen.
+- 3 neue Teil-1-Ideen: Bildschirmzeit-Stadt (Favorit), Autokorrektur-Stadt, Wichtel-Stadt.
+- Gestaltung: Zahl+Split ab 0,0 s, Geheimnis in den ersten 10 s, Teil 2 loest Frage in 3 s.
