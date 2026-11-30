@@ -8,6 +8,11 @@
 
 ## Analyse
 
+### Stand 30.11. (Buffer 30.11. 09:40; TT/IG-Kennzahlen 30.11. ~03:00, YT bis 29.11. 22:16 - YT nach 22:16 = 0, nicht gemessen)
+- Akku T1: TT 708 stagniert, IG 1.419 -> Teil 2 NEIN. Lesebestätigung T1: TT 1.694 (113 Likes), IG 1.449 -> Teil 2 NEIN. Bildschirmzeit T1 (~4 h): TT 624, IG 1.321. Sprach T2 (~11 h): TT 676, IG 1.201 = Fortsetzung bricht gegenüber T1 (8.911) wieder ein.
+- Muster (5 Teil 1 + 2 Teil 2): nur Sprach T1 war TT-Ausreißer; Alltags-Handy-Thema allein garantiert ihn nicht (Akku, Lesen, Bildschirm je 600-1.700). Kommentare TT/IG weiter 0-1; nur Abo-Welt YT (T6: 42, T7: 41 Komm., 1.2-1.3k Aufrufe).
+- Status: alle Posts 27.-29.11. "sent", kein Fehler (nur 2 alte Fehler 19./20.11. "Tageslimit"); geplant: 0 Posts. Letzte YT-Posts: 29.11. 14:05 (Abo-Welt T7), 30.11. 00:45 (Sprach T2) -> nächstes YT frühestens 30.11. ~14:11 (Abo-Welt), Story-YT frühestens 1.12. 00:46.
+
 ### Stand 29.11. (Buffer 29.11. ca. 09:40; TT/IG-Kennzahlen 29.11. ~04:00, YT zuletzt 28.11. 21:18 – YT-Posts nach 21:18 = 0, nicht gemessen)
 - Akku-Stadt T1 (~30 h): IG 1.416, Ø 48,6 s (76 %), 5 Saves; TT nur 707 (Ø 23 s), aber 80 Likes/4 Shares = höchste TT-Like-Rate (113/1k). Kein klarer Gewinner -> Teil 2 nur bedingt (30.11. 16:30).
 - Lesebestätigungs-Stadt T1 (nur ~5 h): TT 1.541, 90 Likes (58/1k), Ø 29,5 s (40 %); IG 1.384 (48 %) = näher an Sprach-Niveau als Familie; TT-Endwert abwarten (Buffer hinkt ~1 Tag).
@@ -473,3 +478,13 @@ Beibehalten: Türme-Grundformat (stabile ~3.000 Aufrufe), Schlussfrage im Text, 
 - Web-Suche ohne belastbare Dez.-2026-Trends (nur allgemeine Berichte). Themen aus Alltagswissen: Adventszeit/Wichteln, Black Friday, Zeugnis, Bildschirmzeit, Autokorrektur, Snapchat-Flammen.
 - 3 neue Teil-1-Ideen: Bildschirmzeit-Stadt (Favorit), Autokorrektur-Stadt, Wichtel-Stadt.
 - Gestaltung: Zahl+Split ab 0,0 s, Geheimnis in den ersten 10 s, Teil 2 loest Frage in 3 s.
+
+#### Trend-Scout 30.11. (Themenvorrat bis 2.12.)
+- Web-Suche (1x) wieder ohne belastbare Dez.-2026-Trends in DE; Themen nach Alltagsnaehe + Saison (Advent, Black Friday). Schon gelaufen/vergeben: Digga, Liefer, Kompliment, Sprach, Akku, Familiengruppe, Lesebestaetigung, Bildschirmzeit, Autokorrektur, Wichtel.
+- 1) **Profil-Stalker-Stadt (HEUTE):** Grenze „mehr als 3 Profilbesuche/Tag = alle sehen es“; Ich 14x (Ex) vs. Oma 0x. Schwaeche: Ich besuche heimlich. Twist: Stadt zeigt es nur ueber meinem Kopf. Frage: Wessen Profil?
+- 2) **Geschenke-Luege-Stadt (HEUTE, Advent):** „Wer ein Geschenk toll nennt, bekommt es nochmal“; Ich 7 Luegen/Weihnachten vs. Oma 0. Twist: Oma schenkt mir wieder Socken. Frage: Was ist in meinem Paket?
+- 3) Snooze-Stadt: Wecker klingelt nur 3x, danach Tag weg; Ich 9x Snooze vs. Papa 0x.
+- 4) Warenkorb-Stadt (Black Friday): Warenkorb nach 10 Min doppelt so teuer; Ich 4 Min Geduld vs. Mama 3 Tage.
+- 5) Zu-spaet-Stadt: jede Minute Verspaetung = 1 cm kleiner; Ich Ø 12 Min vs. Opa 0 Min.
+- 6) Flammen-Stadt (Snapchat): Flamme erlischt nach 24 h; Ich 3 Tage vs. Lena 812 Tage.
+- Gestaltung: Zahlen gross + Split ab 0,0 s; Schwaeche des Erzaehlers in den ersten 10 s; Teil 2 loest die offene Frage in 3 s; Schlussbild = Anfangsbild.
