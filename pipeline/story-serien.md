@@ -1,6 +1,7 @@
 # Story-Serien „In dieser Welt …“
 
 ## Plan
+- 1.12. ERLEDIGT: Abo-Welt Tag 8 „Adventskalender der Länder – Türchen 1: Norwegen FREI“ (46,3 s, YT 13:20), Profil-Stadt T1 (69,6 s; TT/IG 16:30), Geschenke-Stadt T1 (68,5 s; TT/IG 23:30, YT 23:59; nach 1 Qualitäts-Sperre – Zahlengrenze nicht in ersten 2 s – repariert). 30.11.: KEINE Videos (Lauf fehlte). YouTube-24-h-Kette: 2.12. Abo-Welt frühestens 13:21, Story-YT frühestens 00:00 am 3.12. bzw. 23:59+.
 - 30.11. ENTSCHEIDUNG (Analyse 30.11., Buffer-Stand 30.11. 03:00): Akku-Stadt T2 = NEIN (TT 708, seit 29.11. unverändert, Ø 36 %, IG 1.419 allein reicht nicht) -> 16:30 = NEUER Teil 1, 23:30 = neuer Teil 1. Lesebestätigung T2 = NEIN am 1.12. (TT 1.694 << 4.000). Sprachnachrichten T3 = NEIN (T2 TT 676 / IG 1.201 nach ~11 h = Einbruch gegenüber T1 8.911).
 - 1.12.: 16:30 + 23:30 = je ein NEUER Teil 1 (kein Teil 2 - kein Teil 1 erfüllt die Schwelle; Bildschirmzeit T1 darf frühestens 1.12., aber TT 624 / IG 1.321 = nicht stark). 2.12. (Analyse): Bildschirmzeit T1 nachmessen; nur bei TT > ~2.500 oder IG > ~2.000 = Teil 2 am 2.12. 16:30, sonst wieder neuer Teil 1. Max. 1 Teil 2 pro Tag.
 - 29.11. ERLEDIGT: Abo-Welt Tag 7 „Frankreich ist noch FREI – wer wird LÅKIs Nachbar?“ (43,4 s, YT 14:05), Sprachnachrichten-Stadt T2 (72,0 s; TT/IG 16:30, YT 30.11. 00:45), Bildschirmzeit-Stadt T1 (78,4 s; TT/IG 23:30; nach 1 Qualitäts-Sperre wegen Bildfehlern repariert). YouTube-24-h-Kette: 30.11. Abo-Welt frühestens ~14:11, Story-YT frühestens ~00:51 am 1.12.
@@ -30,6 +31,8 @@
 | Lesebestätigungs-Stadt | 28.11. 23:30 (74,2 s) | TT 1.694 (30.11., 113 Likes = 67/1k, 0 Komm.); IG 1.449 | **NEIN** (Schwelle 4.000 verfehlt) |
 | Sprachnachrichten-Stadt **Teil 2** | 29.11. 16:30 (72,0 s, tools/sprach2.py; YT 30.11. 00:45) | TT 676 (37 Likes, 1 Komm.), IG 1.201, YT noch 0 (30.11. 03:00, ~11 h) | Teil 3 = NEIN (Teil 2 << Teil 1) |
 | Bildschirmzeit-Stadt | 29.11. 23:30 (78,4 s, tools/bildschirm1.py) | TT 624 (31 Likes), IG 1.321 (41 Likes, 2 Saves) nach ~4 h | offen – 2.12. nachmessen (Teil 2 frühestens 1.12., nur bei TT > ~2.500 / IG > ~2.000) |
+| Profil-Stadt | 1.12. 16:30 (69,6 s, tools/profil1.py) | – | offen – frühestens 3.12., analyse entscheidet |
+| Geschenke-Stadt (Advent) | 1.12. 23:30 (68,5 s, tools/geschenke1.py; YT 23:59) | – | offen – frühestens 3.12., analyse entscheidet |
 
 ## Laufende Serie
 - **Die Zahl über dem Kopf** (ABGESCHLOSSEN 25.11.) – Teil 1 fertig (21.11.): Jeder sieht über dem Kopf, wie viele Tage er noch lebt. Mia beschützt ihre Freundin Lena (Zahl 1). Um Mitternacht springt Lenas Zahl auf 22.000 – im Spiegel steht über Mias Kopf jetzt eine 1. Cliffhanger.
@@ -60,6 +63,11 @@
 - **Sprachnachrichten-Stadt Teil 2** fertig (29.11., 72,0 s, tools/sprach2.py, voice-sprach2.json): Geheimnis in 5 s aufgelöst – ich rappe heimlich Omas Kartoffelsalat-Rezept; wird Ohrwurm (Zähler bis 1.000.000×), Busfahrer rappt Haltestellen, Emils Enten wippen, Krause Bruch-Rap, Bürgermeister bucht mich fürs Stadtfest, Oma will 50 %. Twist: Ich kann nur rappen, wenn keiner zuhört – auf der Bühne nur „Piep“; Oma spielt 6 Jahre gespeicherte Sprachnachrichten ab (erster Rap mit Zahnlücke). „Das war nur Ordner 1“ – Ordner 2 „Niemals abspielen“, Oma drückt Start. Frage: Was ist in Ordner 2? Loop: ich 6:00:00 vs. Oma 6 JAHRE. Ende „Teil 3“.
 - **Bildschirmzeit-Stadt** – Teil 1 fertig (29.11., 78,4 s, tools/bildschirm1.py, voice-bildschirm1.json; TT/IG 23:30): In dieser Stadt wird jede Handyzeit über 4 Stunden laut vorgelesen (Bürgermeister, sonntags 18:00). Split: ich 3:59 vs. Jonas 11:20 (Ladekabel-Halskette). Geheimnis bei 8 s: Omas altes Handy = zweites Handy, zweites Konto. Gags: Oma 0 Std Handy / 40 Std Tablet, Krause 6 Std „nur Nachrichten“ (5 Std Katzenvideos), Bürgermeister stockt bei eigener Zahl. Twist: Gerät 1 3:59 + Gerät 2 7:41 = 11:40 – mehr als Jonas; „Willkommen im Klub.“ Frage: Welche App hat 9 Stunden? Loop: ich 11:40 vs. Jonas 11:20.
   Nächster Teil: nur bei starkem Teil 1 – 9-Stunden-App in den ersten 3 s auflösen.
+
+- **Profil-Stadt** – Teil 1 fertig (1.12., 69,6 s, tools/profil1.py, voice-profil1.json; TT/IG 16:30): In dieser Stadt leuchtet über deinem Kopf eine Zahl, wenn du ein Profil öfter als 3× am Tag besuchst (ab 4 rot, ab 10 blinkend). Split: ich 14 vs. Oma 0. Geheimnis: Maras Profil (9b). Gags: Ben stolz auf 2, Krause 31 (eigenes Profil), Bürgermeister 99 (Hund @BELLO hat Profil). Kapuze rutscht auf dem Schulhof runter, Oma ruft „Junge, wer ist Mara?“. Twist: über Mara auch eine 14, Name beginnt mit B – Ben grinst. Frage: Wessen Profil besucht Mara 14×?
+  Nächster Teil: nur bei starkem Teil 1 – Auflösung in den ersten 3 s.
+- **Geschenke-Stadt** – Teil 1 fertig (1.12., 68,5 s, tools/geschenke1.py, voice-geschenke1.json; TT/IG 23:30, YT 23:59): Wer ein Geschenk lügend „toll“ nennt, bekommt es nochmal, ab 10 Lügen 10× (Banner „AB 10 LÜGEN = 10×“). Split: ich 7 Lügen vs. Oma 0. Winterstadt. Gags: Tim 10 Mützen vom Himmel, Krause 4 Äpfel + Bauchweh, Bürgermeister 10 Krawatten, Chaos. Bescherung: Omas graue Rentier-Socken, „toll!“ → Zähler 7→8, 7 Socken-Pakete + kleines Paket 8 rutschen den Kamin runter; Oma blass „Ich lüge nie!“. Frage: Was ist in Paket 8? Loop: ich 8 vs. Oma 0 (zuckt).
+  Nächster Teil: nur bei starkem Teil 1 – Paket 8 in den ersten 3 s öffnen.
 
 ## Ideen für neue Serien (eigene Ideen, lustiger Stil „In dieser Stadt …“ bevorzugt)
 - Noch frei (Trend-Scout 26.11.): Jedes Gähnen macht 1 Jahr älter (Klasse voller Opas, Krause ein Baby); Was du googelst, musst du laut singen.

@@ -1,0 +1,151 @@
+{
+ "engine": "piper",
+ "model": "omni-mann",
+ "length_scale": 0.9,
+ "speed": 1.1,
+ "sentence_silence": 0.15,
+ "tail": 0.4,
+ "lead": 0.1,
+ "scenes": [
+  {
+   "id": "s1",
+   "groups": [
+    [
+     "In dieser Stadt bekommt jeder, der ein Geschenk toll nennt und lügt, es nochmal. Ab 10 Lügen: 10-mal.",
+     "In dieser Stadt bekommt jeder, der ein Geschenk toll nennt und lügt, es nochmal. Ab zehn Lügen: zehnmal."
+    ]
+   ],
+   "tail": 0.6
+  },
+  {
+   "id": "s2",
+   "groups": [
+    [
+     "Ich: 7 Lügen. Oma: 0.",
+     "Ich: sieben Lügen. Oma: null."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s3",
+   "groups": [
+    [
+     "Mein Geheimnis: Omas Socken sind schrecklich. Ich lüge trotzdem.",
+     "Mein Geheimnis: Omas Socken sind schrecklich. Ich lüge trotzdem."
+    ]
+   ],
+   "tail": 0.6
+  },
+  {
+   "id": "s4",
+   "groups": [
+    [
+     "Tims zehnte Lüge: Krasse Mütze! Zack, zehn Mützen fallen vom Himmel.",
+     "Tims zehnte Lüge: Krasse Mütze! Zack, zehn Mützen fallen vom Himmel."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s5",
+   "groups": [
+    [
+     "Herr Krause sagt zum Apfel vom Schüler: Wow! Jetzt hat er 4 Äpfel und Bauchweh.",
+     "Herr Krause sagt zum Apfel vom Schüler: Wow! Jetzt hat er vier Äpfel und Bauchweh."
+    ]
+   ],
+   "tail": 0.7
+  },
+  {
+   "id": "s6",
+   "groups": [
+    [
+     "Der Bürgermeister lobt eine Krawatte. 10 Lügen. Jetzt trägt er zehn Krawatten.",
+     "Der Bürgermeister lobt eine Krawatte. Zehn Lügen. Jetzt trägt er zehn Krawatten."
+    ]
+   ],
+   "tail": 0.7
+  },
+  {
+   "id": "s7",
+   "groups": [
+    [
+     "Ab da lügt die ganze Stadt. Überall Mützen, Äpfel, Krawatten. Ein Chaos aus Geschenken.",
+     "Ab da lügt die ganze Stadt. Überall Mützen, Äpfel, Krawatten. Ein Chaos aus Geschenken."
+    ]
+   ],
+   "tail": 1.0
+  },
+  {
+   "id": "s8",
+   "groups": [
+    [
+     "Heute ist Bescherung. Oma strahlt und reicht mir ein großes Paket.",
+     "Heute ist Bescherung. Oma strahlt und reicht mir ein großes Paket."
+    ]
+   ],
+   "tail": 0.6
+  },
+  {
+   "id": "s9",
+   "groups": [
+    [
+     "Ich packe aus: Socken. Grau. Mit Rentier. Ich sage: Wow, Oma, die sind toll!",
+     "Ich packe aus: Socken. Grau. Mit Rentier. Ich sage: Wow, Oma, die sind toll!"
+    ]
+   ],
+   "tail": 1.0
+  },
+  {
+   "id": "s10",
+   "groups": [
+    [
+     "Es rumpelt. Sieben Pakete rutschen den Kamin runter. Und ein achtes, ganz klein.",
+     "Es rumpelt. Sieben Pakete rutschen den Kamin runter. Und ein achtes, ganz klein."
+    ]
+   ],
+   "tail": 1.0
+  },
+  {
+   "id": "s11",
+   "groups": [
+    [
+     "Alle sieben voller Socken. Meine 7 Lügen aus 7 Jahren, alle auf einmal zurück.",
+     "Alle sieben voller Socken. Meine sieben Lügen aus sieben Jahren, alle auf einmal zurück."
+    ]
+   ],
+   "tail": 0.7
+  },
+  {
+   "id": "s12",
+   "groups": [
+    [
+     "Ben lacht sich kaputt. Herr Krause flüstert: Wie viele Lügen hattest du wirklich?",
+     "Ben lacht sich kaputt. Herr Krause flüstert: Wie viele Lügen hattest du wirklich?"
+    ]
+   ],
+   "tail": 0.9
+  },
+  {
+   "id": "s13",
+   "groups": [
+    [
+     "Oma wird blass. Sie schwört: Ich lüge nie! Was ist in Paket 8?",
+     "Oma wird blass. Sie schwört: Ich lüge nie! Was ist in Paket acht?"
+    ]
+   ],
+   "tail": 1.6
+  },
+  {
+   "id": "s14",
+   "groups": [
+    [
+     "Folg mir und schreib „Teil 2“ in die Kommentare, dann kommt die Fortsetzung!",
+     "Folg mir und schreib Teil zwei in die Kommentare, dann kommt die Fortsetzung!"
+    ]
+   ],
+   "tail": 1.8
+  }
+ ]
+}
