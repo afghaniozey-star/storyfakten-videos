@@ -1,7 +1,7 @@
 {
   "name": "Abo-Welt: Jeder Abonnent bekommt ein Land",
   "regel": "Nur wer auf YouTube ABONNIERT und sein Wunschland kommentiert, bekommt ein Land (ein Land pro Person; ist es vergeben, das nächstgrößere freie Nachbarland vorschlagen). Name = YouTube-Handle ohne @, max. 12 Zeichen.",
-  "tag": 8,
+  "tag": 9,
   "laender_gesamt": 195,
   "kommentare_gelesen_bis": "2026-11-18T17:09:26Z",
   "besitzer": [
@@ -134,6 +134,22 @@
       ],
       "quelle": "Fläche Frankreich 643.801 km² (Festland 551.500 km²) > Spanien 505.370 km²; Deutschland 357.022 km²; Grenze FR–DE 418 km: CIA World Factbook",
       "hinweis": "Keine Kommentare gelesen (vidIQ in dieser Sitzung nicht verfügbar). Besitzer unverändert. Frankreich, Mexiko, Türkei, Italien, Japan FREI, Russland bei Globi. Noch 190 frei. Frankreich geht an den ersten echten Abonnenten, der Frankreich kommentiert (wird LÅKIs Nachbar). „Lokis“ in s5 hörte Whisper als „Locust“ → Satz ohne Namen. Laith als „Lais“ vertont."
+    },
+    {
+      "tag": 8,
+      "datum": "2026-12-01",
+      "art": "Adventskalender der Länder – Türchen 1: Norwegen ist FREI (rotes Türchen „1“ über Norwegen schwingt auf, FREI!-Stempel; Fakt: Oslo schenkt London seit 1947 jedes Jahr den Weihnachtsbaum am Trafalgar Square, Baum fliegt Oslo → London; Ladebalken 99 % „Norwegen geht an …?“ + Trommelwirbel, Rundflug über 5 echte Besitzer, Noch 190 Länder frei, Loop: Türchen schließt sich)",
+      "offen": [
+        "no",
+        "fr",
+        "mx",
+        "tr",
+        "it",
+        "jp",
+        "ru"
+      ],
+      "quelle": "Weihnachtsbaum Trafalgar Square: Geschenk der Stadt Oslo an London jedes Jahr seit 1947 als Dank für die britische Unterstützung im Zweiten Weltkrieg – City of Westminster (westminster.gov.uk, „Trafalgar Square Christmas Tree“). Hinweis: in dieser Sitzung nicht online nachgeprüft (Proxy 403).",
+      "hinweis": "Keine Kommentare gelesen (vidIQ in dieser Sitzung nicht verfügbar). Besitzer unverändert. Norwegen, Frankreich, Mexiko, Türkei, Italien, Japan FREI, Russland bei Globi. Noch 190 frei. Norwegen geht an den ersten echten Abonnenten, der Norwegen kommentiert. Laith als „Lais“, Låki als „Loki“ vertont."
     }
   ]
 }
