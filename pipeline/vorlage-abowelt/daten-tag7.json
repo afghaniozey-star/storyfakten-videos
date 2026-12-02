@@ -1,0 +1,40 @@
+{
+ "ereignis": "Frankreich ist noch FREI – wer wird LÅKIs Nachbar? (Deutschland = LÅKI, Nachbar Frankreich frei; keine neuen Besitzer)",
+ "tag": 7,
+ "datum": "2026-11-29",
+ "land": {
+  "code": "fr",
+  "land_de": "FRANKREICH",
+  "status": "frei – geht an den ersten echten Abonnenten, der Frankreich kommentiert (wird LÅKIs Nachbar)"
+ },
+ "fakten": [
+  {
+   "szene": "s4",
+   "gesprochen": "Frankreich ist das größte Land der EU",
+   "anzeige": "GRÖSSTES LAND DER EU",
+   "quelle": "CIA World Factbook, Geography/Area: Frankreich 643,801 sq km (551,500 sq km Kontinental-Frankreich) > Spanien 505,370 sq km (zweitgrößtes EU-Land)"
+  },
+  {
+   "szene": "s5",
+   "gesprochen": "Mehr als eineinhalbmal so groß wie Deutschland",
+   "anzeige": "551.500 km² = 1,5 × DEUTSCHLAND (357.022 km²)",
+   "quelle": "CIA World Factbook, Geography/Area (Kontinental-Frankreich 551,500 sq km; Deutschland 357,022 sq km → 1,54 ×)"
+  },
+  {
+   "szene": "s3",
+   "gesprochen": null,
+   "anzeige": "GEMEINSAME GRENZE: 418 KM",
+   "quelle": "CIA World Factbook, Land boundaries (France–Germany 418 km)"
+  }
+ ],
+ "quellenzeile": "Fläche & Grenze: CIA World Factbook",
+ "frei_bleibt": [
+  "fr",
+  "mx",
+  "tr",
+  "it",
+  "jp",
+  "ru (bei Globi, zurückholbar per echtem Kommentar)"
+ ],
+ "zaehler": "5 / 195 vergeben – noch 190 frei"
+}
