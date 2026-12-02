@@ -1,0 +1,18 @@
+{
+ "engine": "piper", "model": "omni-mann", "length_scale": 0.9, "speed": 1.1, "sentence_silence": 0.15, "tail": 0.4, "lead": 0.1,
+ "scenes": [
+  {"id":"s1","groups":[["In dieser Stadt klingelt der Wecker nur 3-mal. Beim vierten Mal ist der Tag weg.","In dieser Stadt klingelt der Wecker nur dreimal. Beim vierten Mal ist der Tag weg."]],"tail":0.6},
+  {"id":"s2","groups":[["Ich: 9 Snoozes. Papa: 0.","Ich: neun Snoozes. Papa: null."]],"tail":0.8},
+  {"id":"s3","groups":[["Mein Geheimnis: Ich drücke heimlich ständig Snooze. Meine Zahl darf keiner sehen.","Mein Geheimnis: Ich drücke heimlich ständig Snooze. Meine Zahl darf keiner sehen."]],"tail":0.6},
+  {"id":"s4","groups":[["Oma steht schon beim ersten Klingeln auf. Beim dritten hat sie gefrühstückt und gestrickt.","Oma steht schon beim ersten Klingeln auf. Beim dritten hat sie gefrühstückt und gestrickt."]],"tail":0.7},
+  {"id":"s5","groups":[["Mein Kumpel Ben drückt dreimal Snooze. Beim vierten Klingeln: Zack, ist Dienstag weg.","Mein Kumpel Ben drückt dreimal Snooze. Beim vierten Klingeln: Zack, ist Dienstag weg."]],"tail":0.8},
+  {"id":"s6","groups":[["Herr Krause, mein Lehrer, verpennt den vierten Wecker. Der ganze Schultag ist weg. Die Klasse feiert.","Herr Krause, mein Lehrer, verpennt den vierten Wecker. Der ganze Schultag ist weg. Die Klasse feiert."]],"tail":0.7},
+  {"id":"s7","groups":[["Laut YouGov drücken 24 Prozent der Deutschen mehrfach Snooze. Hier zählt die Stadt bei jedem mit.","Laut Ju Gov drücken vierundzwanzig Prozent der Deutschen mehrfach Snooze. Hier zählt die Stadt bei jedem mit."]],"tail":0.9},
+  {"id":"s8","groups":[["Heute Morgen klingelt mein Wecker. Ich drücke Snooze. Einmal. Zweimal. Dreimal.","Heute Morgen klingelt mein Wecker. Ich drücke Snooze. Einmal. Zweimal. Dreimal."]],"tail":0.8},
+  {"id":"s9","groups":[["Beim vierten Klingeln: Stille. Mein Tag ist weg! Draußen fängt er einfach ohne mich an.","Beim vierten Klingeln: Stille. Mein Tag ist weg! Draußen fängt er einfach ohne mich an."]],"tail":0.9},
+  {"id":"s10","groups":[["Ich schleiche raus. Die ganze Stadt starrt auf meinen Kopf. Dort steht: 9 Snoozes. Riesengroß.","Ich schleiche raus. Die ganze Stadt starrt auf meinen Kopf. Dort steht: neun Snoozes. Riesengroß."]],"tail":0.8},
+  {"id":"s11","groups":[["Oma schüttelt den Kopf. Ben lacht sich kaputt. Papa hält stolz seine Null hoch.","Oma schüttelt den Kopf. Ben lacht sich kaputt. Papa hält stolz seine Null hoch."]],"tail":0.8},
+  {"id":"s12","groups":[["Mein Wecker klingelt in der Tasche. Ich drücke aus Versehen noch mal. Die Stadt zählt laut: 10!","Mein Wecker klingelt in der Tasche. Ich drücke aus Versehen noch mal. Die Stadt zählt laut: zehn!"]],"tail":1.2},
+  {"id":"s13","groups":[["Was bei 10 passiert, weiß keiner. Wie oft drückst du Snooze?","Was bei zehn passiert, weiß keiner. Wie oft drückst du Snooze?"]],"tail":1.4},
+  {"id":"s14","groups":[["Folg mir und schreib „Teil 2“ in die Kommentare, dann kommt die Fortsetzung!","Folg mir und schreib Teil zwei in die Kommentare, dann kommt die Fortsetzung!"]],"tail":1.8}
+ ]}
