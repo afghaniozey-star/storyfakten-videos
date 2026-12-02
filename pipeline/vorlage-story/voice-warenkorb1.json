@@ -1,0 +1,161 @@
+{
+ "engine": "piper",
+ "model": "omni-mann",
+ "length_scale": 0.9,
+ "speed": 1.1,
+ "sentence_silence": 0.15,
+ "tail": 0.4,
+ "lead": 0.1,
+ "scenes": [
+  {
+   "id": "s1",
+   "groups": [
+    [
+     "In dieser Stadt wird dein Warenkorb nach 10 Minuten doppelt so teuer.",
+     "In dieser Stadt wird dein Warenkorb nach zehn Minuten doppelt so teuer."
+    ]
+   ],
+   "tail": 0.6
+  },
+  {
+   "id": "s2",
+   "groups": [
+    [
+     "Ich: 4 Minuten Geduld. Mama: 3 Tage.",
+     "Ich: vier Minuten Geduld. Mama: drei Tage."
+    ]
+   ],
+   "tail": 0.5
+  },
+  {
+   "id": "s3",
+   "groups": [
+    [
+     "Mein Geheimnis: Nachts um 3 bestelle ich alles, was blinkt. Meine Preise darf keiner sehen.",
+     "Mein Geheimnis: Nachts um drei bestelle ich alles, was blinkt. Meine Preise darf keiner sehen."
+    ]
+   ],
+   "tail": 0.5
+  },
+  {
+   "id": "s4",
+   "groups": [
+    [
+     "Oma legt Wollsocken rein und sprintet zur Kasse. Mit Rollator. Zehn Minuten sind knapp.",
+     "Oma legt Wollsocken rein und sprintet zur Kasse. Mit Rollator. Zehn Minuten sind knapp."
+    ]
+   ],
+   "tail": 0.5
+  },
+  {
+   "id": "s5",
+   "groups": [
+    [
+     "Mein Kumpel Ben grübelt noch kurz. Zack, seine Turnschuhe kosten statt 200 Euro jetzt 400.",
+     "Mein Kumpel Ben grübelt noch kurz. Zack, seine Turnschuhe kosten statt zweihundert Euro jetzt vierhundert."
+    ]
+   ],
+   "tail": 0.5
+  },
+  {
+   "id": "s6",
+   "groups": [
+    [
+     "Kassiererin Frau Meier ruft: Noch 3 Minuten! Die ganze Schlange rennt.",
+     "Kassiererin Frau Meier ruft: Noch drei Minuten! Die ganze Schlange rennt."
+    ]
+   ],
+   "tail": 0.7
+  },
+  {
+   "id": "s7",
+   "groups": [
+    [
+     "Laut Baymard lassen 70 Prozent online ihren Warenkorb einfach stehen. Hier wäre das ein Vermögen.",
+     "Laut Beimart lassen siebzig Prozent online ihren Warenkorb einfach stehen. Hier wäre das ein Vermögen."
+    ]
+   ],
+   "tail": 0.9
+  },
+  {
+   "id": "s8",
+   "groups": [
+    [
+     "Heute Abend lege ich Kopfhörer rein. 100 Euro. Ich schaue auf die Uhr: noch 5 Minuten.",
+     "Heute Abend lege ich Kopfhörer rein. Hundert Euro. Ich schaue auf die Uhr: noch fünf Minuten."
+    ]
+   ],
+   "tail": 0.5
+  },
+  {
+   "id": "s9",
+   "groups": [
+    [
+     "Dann eine Lampe. Eine Pfanne. Ein kleiner Kühlschrank. Mein Warenkorb wächst, die Uhr tickt.",
+     "Dann eine Lampe. Eine Pfanne. Ein kleiner Kühlschrank. Mein Warenkorb wächst, die Uhr tickt."
+    ]
+   ],
+   "tail": 0.5
+  },
+  {
+   "id": "s10",
+   "groups": [
+    [
+     "10 Minuten! Ping! Alles doppelt. Aus 300 Euro werden 600.",
+     "Zehn Minuten! Ping! Alles doppelt. Aus dreihundert Euro werden sechshundert."
+    ]
+   ],
+   "tail": 0.6
+  },
+  {
+   "id": "s11",
+   "groups": [
+    [
+     "Ich renne los. Die ganze Stadt starrt auf mein Preisschild. Es steht riesig über meinem Kopf.",
+     "Ich renne los. Die ganze Stadt starrt auf mein Preisschild. Es steht riesig über meinem Kopf."
+    ]
+   ],
+   "tail": 0.5
+  },
+  {
+   "id": "s12",
+   "groups": [
+    [
+     "Oma schüttelt den Kopf. Ben lacht sich kaputt. Mama kommt nach 3 Tagen, zahlt 5 Euro und kriegt Rabatt.",
+     "Oma schüttelt den Kopf. Ben lacht sich kaputt. Mama kommt nach drei Tagen, zahlt fünf Euro und kriegt Rabatt."
+    ]
+   ],
+   "tail": 0.5
+  },
+  {
+   "id": "s13",
+   "groups": [
+    [
+     "Mein Handy piept. Im Rennen habe ich noch Socken reingelegt. Alles doppelt. 1200 Euro!",
+     "Mein Handy piept. Im Rennen habe ich noch Socken reingelegt. Alles doppelt. Zwölfhundert Euro!"
+    ]
+   ],
+   "tail": 1.2
+  },
+  {
+   "id": "s14",
+   "groups": [
+    [
+     "Mein Warenkorb verdoppelt sich dauernd. Was liegt in deinem Warenkorb?",
+     "Mein Warenkorb verdoppelt sich dauernd. Was liegt in deinem Warenkorb?"
+    ]
+   ],
+   "tail": 1.0
+  },
+  {
+   "id": "s15",
+   "groups": [
+    [
+     "Folg mir und schreib „Teil 2“ in die Kommentare, dann kommt die Fortsetzung!",
+     "Folg mir und schreib Teil zwei in die Kommentare, dann kommt die Fortsetzung!"
+    ]
+   ],
+   "tail": 1.8
+  }
+ ]
+}

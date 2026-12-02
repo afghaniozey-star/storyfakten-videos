@@ -488,3 +488,18 @@ Beibehalten: Türme-Grundformat (stabile ~3.000 Aufrufe), Schlussfrage im Text, 
 - 5) Zu-spaet-Stadt: jede Minute Verspaetung = 1 cm kleiner; Ich Ø 12 Min vs. Opa 0 Min.
 - 6) Flammen-Stadt (Snapchat): Flamme erlischt nach 24 h; Ich 3 Tage vs. Lena 812 Tage.
 - Gestaltung: Zahlen gross + Split ab 0,0 s; Schwaeche des Erzaehlers in den ersten 10 s; Teil 2 loest die offene Frage in 3 s; Schlussbild = Anfangsbild.
+
+#### Trend-Scout 2.12. (Themenvorrat bis 4.12.)
+- Web-Suchen (2x) wieder ohne belastbare Dez.-2026-Trends in DE (nur Vorjahres-Charts, Schul-Challenges mit Risiko-Charakter = nicht nutzen). Themen nach Alltagsnaehe + Saison. Offen aus Vorrat: Snooze, Warenkorb, Zu-spaet, Flammen.
+- 1) **Snooze-Stadt (HEUTE):** Wecker klingelt nur 3x, danach ist der Tag weg; Ich 9x Snooze vs. Papa 0x. Schwaeche: ich druecke blind weiter. Twist: der Tag faengt ohne mich an, Stadt zaehlt ueber meinem Kopf. Frage: Wie oft drueckst du Snooze?
+- 2) **Warenkorb-Stadt (HEUTE, Black-Friday-Nachklang/Advent):** Warenkorb wird nach 10 Min doppelt so teuer; Ich 4 Min Geduld vs. Mama 3 Tage. Twist: Mama zahlt trotzdem weniger. Frage: Was liegt in deinem Warenkorb?
+- 3) Zu-spaet-Stadt (3.12.): jede Minute Verspaetung = 1 cm kleiner; Ich Ø 12 Min vs. Opa 0 Min. Twist: Ich bin schon Kind-Groesse.
+- 4) Flammen-Stadt (4.12.): Flamme erlischt nach 24 h; Ich 3 Tage vs. Lena 812 Tage. Twist: Lena schreibt nur „.“
+- 5) Reserve 4.12.: Adventskalender-Stadt (nur 1 Tuerchen/Tag, Ich 6 auf einmal vs. Oma 1; Twist: Schoki schon leer).
+- Gestaltung unveraendert: Zahl + Split ab 0,0 s, Schwaeche in den ersten 10 s, Teil 2 loest Frage in 3 s, Schlussbild = Anfangsbild.
+
+### Stand 2.12. (Analyse, Buffer 2.12. 01:00; Kennzahlen hinken bis ~24 h)
+- Bildschirmzeit T1 (2 Tage): TT 1.502 / IG 1.510 = unter Schwelle (2.500 / 2.000) -> kein Teil 2. Profil-Stadt T1 (nur ~9 h): IG 3.706 (95 Likes, 7 Saves) = bester IG-Wert der Woche; TT-Zahl noch nicht von Buffer geliefert (0 = unbekannt) -> Entscheidung 3.12. Geschenke T1: TT 1.071 / IG 1.250 nach ~1 Tag, Mittelfeld.
+- Muster (n=2 Videos je Aussage, noch dünn): Hook mit Ich-vs-Oma-Zahl + Peinlichkeits-Geheimnis (Profil, Bildschirmzeit) hält auf IG 34-54 s Ø; TT-Reichweite pendelt weiter um 700-1.700, nur Sprach T1 (8.911) war ein Ausreißer.
+- Abo-Welt YouTube: Kommentare 18-81 pro Video (Story-Videos auf YT 0 Komm., 14-48 Aufrufe in den ersten Stunden) -> Mitmach-Frage bei Länder-Vergabe zieht, Story-YT bleibt schwach.
+- Keine Fehler-Posts (Status error) im Zeitraum 27.11.-2.12.; 30.11. wurde nichts gepostet; keine geplanten Buffer-Posts offen, nur 3 alte CL-Entwürfe (14.11.).
