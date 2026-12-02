@@ -1,0 +1,29 @@
+{
+ "ereignis": "Wer bekommt JAPAN? – Japan ist FREI (keine neuen Besitzer, Rundflug über die 5 echten Besitzer)",
+ "tag": 9,
+ "datum": "2026-12-02",
+ "land": {
+  "code": "jp",
+  "land_de": "JAPAN",
+  "status": "frei – geht an den ersten echten Abonnenten, der Japan kommentiert"
+ },
+ "fakten": [
+  {
+   "szene": "s4",
+   "gesprochen": "In Japan stehen mehr als 1,9 Millionen Getränkeautomaten",
+   "anzeige": "MEHR ALS 1,9 MIO. GETRÄNKEAUTOMATEN",
+   "quelle": "Beverage Research Institute 2025 / japan.travel"
+  }
+ ],
+ "quellenzeile": "Quelle: Beverage Research Institute 2025 / japan.travel",
+ "frei_bleibt": [
+  "jp",
+  "no",
+  "fr",
+  "mx",
+  "tr",
+  "it",
+  "ru (bei Globi)"
+ ],
+ "zaehler": "5 / 195 vergeben – noch 190 frei"
+}
