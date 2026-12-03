@@ -1,7 +1,7 @@
 {
   "name": "Abo-Welt: Jeder Abonnent bekommt ein Land",
   "regel": "Nur wer auf YouTube ABONNIERT und sein Wunschland kommentiert, bekommt ein Land (ein Land pro Person; ist es vergeben, das nächstgrößere freie Nachbarland vorschlagen). Name = YouTube-Handle ohne @, max. 12 Zeichen.",
-  "tag": 9,
+  "tag": 10,
   "laender_gesamt": 195,
   "kommentare_gelesen_bis": "2026-11-18T17:09:26Z",
   "besitzer": [
@@ -166,6 +166,23 @@
       ],
       "quelle": "Getränkeautomaten: Beverage Research Institute 2025 / japan.travel (in dieser Sitzung nicht online nachgeprüft)",
       "hinweis": "Keine Kommentare gelesen (vidIQ nicht verfügbar). Besitzer unverändert. Japan, Norwegen, Frankreich, Mexiko, Türkei, Italien FREI, Russland bei Globi. Noch 190 frei. Japan geht an den ersten echten Abonnenten, der Japan kommentiert. Video 42,0 s, -16,1 LUFS. Laith als „Lais“, Låki als „Loki“ vertont (Whisper hört Namen in s8 trotzdem verzerrt)."
+    },
+    {
+      "tag": 10,
+      "datum": "2026-12-03",
+      "art": "Wer bekommt ARGENTINIEN? (Nachbar von Brasilien/FABERTRANS, FREI!-Stempel; Fakt dreimal Weltmeister 1978/1986/2022, zuletzt 2022; Ladebalken 99 % + Trommelwirbel, Rundflug über 5 echte Besitzer, Noch 190 Länder frei, Loop)",
+      "offen": [
+        "ar",
+        "jp",
+        "no",
+        "fr",
+        "mx",
+        "tr",
+        "it",
+        "ru"
+      ],
+      "quelle": "WM-Titel Argentinien (1978, 1986, 2022): FIFA; Karte: svg-maps (CC BY 4.0)",
+      "hinweis": "Keine Kommentare gelesen (vidIQ nicht verfügbar). Besitzer unverändert. Argentinien, Japan, Norwegen, Frankreich, Mexiko, Türkei, Italien FREI, Russland bei Globi. Noch 190 frei. Argentinien geht an den ersten echten Abonnenten, der Argentinien kommentiert."
     }
   ]
 }

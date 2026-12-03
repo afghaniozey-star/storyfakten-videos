@@ -1,6 +1,7 @@
 # Story-Serien „In dieser Welt …“
 
 ## Plan
+- 3.12. ERLEDIGT (Donnerstag, analyse/trend-scout pausiert): Abo-Welt Tag 10 „Wer bekommt Argentinien?“ (44,6 s, YT 13:21), Zu-spät-Stadt T1 (76,7 s; TT/IG 16:30, YT 4.12. 00:12; tools/zuspaet1.py), Flammen-Stadt T1 (77,5 s; TT/IG 23:30; tools/flammen1.py). Alle von qualitaet FREIGEGEBEN. Profil-Stadt T2 NICHT gebaut (keine TT-Nachmessung, IG 3.706 < 4.500) -> zwei neue Teil 1. YouTube-24-h-Kette: 4.12. Abo-Welt frühestens 13:22, Story-YT frühestens 00:13 am 5.12. Offen Vorrat: Adventskalender-Stadt. 4.12. = Freitag: analyse + trend-scout laufen; Profil-/Geschenke-Entscheidung dort.
 - 2.12. ERLEDIGT: Abo-Welt Tag 9 „Wer bekommt Japan?“ (42,0 s, YT 13:20), Snooze-Stadt T1 (73,7 s; TT/IG 16:30; tools/snooze1.py), Warenkorb-Stadt T1 (79,1 s; TT/IG 23:30, YT 3.12. 00:10; tools/warenkorb1.py). Alle von qualitaet FREIGEGEBEN. YouTube-24-h-Kette: 3.12. Abo-Welt frühestens 13:11, Story-YT frühestens 00:11 am 4.12.
 - 2.12. ENTSCHEIDUNG (Analyse, Buffer-Stand 2.12. 01:00): Bildschirmzeit T1 = NEIN (TT 1.502 / IG 1.510 unter Schwelle) -> 2.12. 16:30 = NEUER Teil 1, 23:30 = neuer Teil 1. Kein Teil 2 heute. VORPLAN (bedingt): 3.12. 16:30 = Profil-Stadt Teil 2, falls TT-Nachmessung (Buffer lag am 2.12. noch bei 0) > ~2.500 ODER IG > ~4.500, sonst neuer Teil 1; 3.12. 23:30 = neuer Teil 1. 4.12. 16:30 = Geschenke-Stadt Teil 2 nur wenn TT > ~2.500 oder IG > ~2.000 (Stand 2.12.: 1.071 / 1.250 -> eher NEIN, dann neuer Teil 1); 4.12. 23:30 = neuer Teil 1. Max. 1 Teil 2 pro Tag.
 - 1.12. ERLEDIGT: Abo-Welt Tag 8 „Adventskalender der Länder – Türchen 1: Norwegen FREI“ (46,3 s, YT 13:20), Profil-Stadt T1 (69,6 s; TT/IG 16:30), Geschenke-Stadt T1 (68,5 s; TT/IG 23:30, YT 23:59; nach 1 Qualitäts-Sperre – Zahlengrenze nicht in ersten 2 s – repariert). 30.11.: KEINE Videos (Lauf fehlte). YouTube-24-h-Kette: 2.12. Abo-Welt frühestens 13:21, Story-YT frühestens 00:00 am 3.12. bzw. 23:59+.
@@ -37,6 +38,8 @@
 | Geschenke-Stadt (Advent) | 1.12. 23:30 (68,5 s, tools/geschenke1.py; YT 23:59) | TT 1.071 (67 Likes = 63/1k, 0 Komm., Ø 25,5 s), IG 1.250 (17 Likes, Ø 44,8 s = 65 %), YT 48 (nach ~2 h) | offen – 3.12. nachmessen, frühestens 3.12.; bisher Mittelfeld |
 | Snooze-Stadt | 2.12. 16:30 (73,7 s, tools/snooze1.py) | – | offen – frühestens 4.12. |
 | Warenkorb-Stadt | 2.12. 23:30 (79,1 s, tools/warenkorb1.py; YT 3.12. 00:10) | – | offen – frühestens 4.12. |
+| Zu-spät-Stadt | 3.12. 16:30 (76,7 s, tools/zuspaet1.py; YT 4.12. 00:12) | – | offen – frühestens 5.12. |
+| Flammen-Stadt | 3.12. 23:30 (77,5 s, tools/flammen1.py) | – | offen – frühestens 5.12. |
 
 ## Laufende Serie
 - **Die Zahl über dem Kopf** (ABGESCHLOSSEN 25.11.) – Teil 1 fertig (21.11.): Jeder sieht über dem Kopf, wie viele Tage er noch lebt. Mia beschützt ihre Freundin Lena (Zahl 1). Um Mitternacht springt Lenas Zahl auf 22.000 – im Spiegel steht über Mias Kopf jetzt eine 1. Cliffhanger.
