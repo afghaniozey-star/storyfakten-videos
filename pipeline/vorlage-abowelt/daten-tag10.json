@@ -1,0 +1,161 @@
+{
+ "ereignis": "Wer bekommt ARGENTINIEN? – Nachbar von Brasilien (FABERTRANS), FREI, Rundflug über die 5 echten Besitzer",
+ "tag": 10,
+ "datum": "2026-12-03",
+ "land": {
+  "code": "ar",
+  "land_de": "ARGENTINIEN",
+  "status": "frei – geht an den ersten echten Abonnenten, der Argentinien kommentiert"
+ },
+ "fakten": [
+  {
+   "szene": "s4",
+   "gesprochen": "Argentinien ist dreimal Weltmeister (1978, 1986, 2022), zuletzt 2022 in Katar",
+   "anzeige": "3× WELTMEISTER",
+   "quelle": "FIFA"
+  }
+ ],
+ "quellenzeile": "Quelle: FIFA (WM-Titel 1978, 1986, 2022)",
+ "frei_bleibt": [
+  "ar",
+  "jp",
+  "no",
+  "fr",
+  "mx",
+  "tr",
+  "it",
+  "ru (bei Globi)"
+ ],
+ "zaehler": "5 / 195 vergeben – noch 190 frei",
+ "voice": {
+  "engine": "piper",
+  "model": "omni-mann",
+  "length_scale": 0.92,
+  "sentence_silence": 0.12,
+  "tail": 0.4,
+  "lead": 0.1,
+  "scenes": [
+   {
+    "id": "s1",
+    "groups": [
+     [
+      "Wer bekommt Argentinien? Das Land ist noch frei!",
+      "Wer bekommt Argentinien? Das Land ist noch frei!"
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 0.35
+   },
+   {
+    "id": "s2",
+    "groups": [
+     [
+      "Abonnier und kommentier dein Wunschland – nur Abonnenten bekommen ein Land!",
+      "Abonnier und kommentier dein Wunschland, nur Abonnenten bekommen ein Land!"
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 0.4
+   },
+   {
+    "id": "s3",
+    "groups": [
+     [
+      "Argentinien ist der Nachbar von Brasilien!",
+      "Argentinien ist der Nachbar von Brasilien!"
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 0.5
+   },
+   {
+    "id": "s4",
+    "groups": [
+     [
+      "Argentinien ist dreimal Weltmeister, zuletzt 2022!",
+      "Argentinien ist dreimal Weltmeister, zuletzt zweitausendzweiundzwanzig!"
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 0.5
+   },
+   {
+    "id": "s5",
+    "groups": [
+     [
+      "Das ist richtig stark!",
+      "Das ist richtig stark!"
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 0.5
+   },
+   {
+    "id": "s6",
+    "groups": [
+     [
+      "Wer holt sich Argentinien?",
+      "Wer holt sich Argentinien?"
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 0.4
+   },
+   {
+    "id": "s7",
+    "groups": [
+     [
+      "Und Argentinien geht an …",
+      "Und Argentinien geht an …"
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 1.6
+   },
+   {
+    "id": "s8",
+    "groups": [
+     [
+      "Kanada gehört Finny, Brasilien Fabertrans, Deutschland Låki, die USA Liam, Australien Laith.",
+      "Kanada gehört Finny, Brasilien Fabertrans, Deutschland Loki, die USA, Liam, Australien, Lais."
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 0.5
+   },
+   {
+    "id": "s9",
+    "groups": [
+     [
+      "Japan, Frankreich, Mexiko, Italien, Norwegen und die Türkei sind auch frei. Russland hat Globi!",
+      "Japan, Frankreich, Mexiko, Italien, Norwegen und die Türkei sind auch frei. Russland hat Globi!"
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 0.6
+   },
+   {
+    "id": "s10",
+    "groups": [
+     [
+      "5 von 195 vergeben. Noch 190 Länder frei!",
+      "Fünf von hundertfünfundneunzig vergeben. Noch hundertneunzig Länder frei!"
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 0.6
+   },
+   {
+    "id": "s11",
+    "groups": [
+     [
+      "Wer bekommt Argentinien? Abonnier und kommentier dein Wunschland, nur Abonnenten bekommen ein Land!",
+      "Wer bekommt Argentinien? Abonnier und kommentier dein Wunschland, nur Abonnenten bekommen ein Land!"
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 1.5
+   }
+  ]
+ }
+}
