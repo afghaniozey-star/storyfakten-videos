@@ -1,0 +1,209 @@
+{
+ "engine": "piper",
+ "model": "omni-mann",
+ "length_scale": 0.9,
+ "speed": 1.1,
+ "sentence_silence": 0.15,
+ "tail": 0.35,
+ "lead": 0.1,
+ "scenes": [
+  {
+   "id": "s1",
+   "groups": [
+    [
+     "In dieser Stadt leuchtet über deinem Kopf, wenn du ein Profil öfter als 3 Mal am Tag besuchst.",
+     "In dieser Stadt leuchtet über deinem Kopf, wenn du ein Profil, öfter als dreimal am Tag, besuchst."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s2",
+   "groups": [
+    [
+     "Ich: 14 Besuche.",
+     "Ich: vierzehn Besuche."
+    ],
+    [
+     "Oma: 0.",
+     "Oma: null."
+    ]
+   ],
+   "tail": 1.2
+  },
+  {
+   "id": "s3",
+   "groups": [
+    [
+     "Mein Geheimnis: Mara aus der 9b.",
+     "Mein Geheimnis: Mara aus der Klasse Neun B."
+    ],
+    [
+     "Ich kenne ihr Profil auswendig.",
+     "Ich kenne ihr Profil auswendig."
+    ]
+   ],
+   "tail": 0.9
+  },
+  {
+   "id": "s4",
+   "groups": [
+    [
+     "Mein Kumpel Ben trägt eine 2.",
+     "Mein Kumpel Ben trägt eine Zwei."
+    ],
+    [
+     "Er ist stolz.",
+     "Er ist stolz."
+    ],
+    [
+     "Herr Krause hat eine 31.",
+     "Herr Krause hat eine Einunddreißig."
+    ],
+    [
+     "Er besucht sein eigenes Profil.",
+     "Er besucht sein eigenes Profil."
+    ]
+   ],
+   "tail": 0.9
+  },
+  {
+   "id": "s5",
+   "groups": [
+    [
+     "Der Bürgermeister? Eine 99.",
+     "Der Bürgermeister? Eine Neunundneunzig."
+    ],
+    [
+     "Sein Hund hat ein Profil.",
+     "Sein Hund hat ein eigenes Profil."
+    ],
+    [
+     "Ab 4 Besuchen leuchtet es rot, ab 10 blinkt es.",
+     "Ab vier Besuchen leuchtet es rot, ab zehn blinkt es."
+    ]
+   ],
+   "tail": 1.0
+  },
+  {
+   "id": "s6",
+   "groups": [
+    [
+     "Ich trug deshalb die Kapuze. Tief. Jeden Tag.",
+     "Ich trug deshalb die Kapuze. Tief. Jeden Tag."
+    ],
+    [
+     "Aber heute rutscht sie runter, mitten auf dem Schulhof.",
+     "Aber heute rutscht sie runter, mitten auf dem Schulhof."
+    ]
+   ],
+   "tail": 1.0
+  },
+  {
+   "id": "s7",
+   "groups": [
+    [
+     "Alle starren.",
+     "Alle starren mich an."
+    ],
+    [
+     "Über meinem Kopf: eine riesige 14.",
+     "Über meinem Kopf: eine riesige Vierzehn."
+    ],
+    [
+     "Ben flüstert: Mann, 14? Das ist Rekord!",
+     "Ben flüstert: Mann, vierzehn? Das ist Rekord!"
+    ]
+   ],
+   "tail": 1.0
+  },
+  {
+   "id": "s8",
+   "groups": [
+    [
+     "Oma ruft quer über den Hof: Junge, wer ist Mara?",
+     "Oma ruft quer über den Hof: Junge, wer ist Mara?"
+    ]
+   ],
+   "tail": 1.4
+  },
+  {
+   "id": "s9",
+   "groups": [
+    [
+     "Ich will im Boden versinken.",
+     "Ich will im Boden versinken."
+    ],
+    [
+     "Da sehe ich Mara.",
+     "Da sehe ich Mara."
+    ]
+   ],
+   "tail": 0.9
+  },
+  {
+   "id": "s10",
+   "groups": [
+    [
+     "Sie dreht sich um.",
+     "Sie dreht sich um."
+    ],
+    [
+     "Über ihrem Kopf leuchtet auch eine Zahl.",
+     "Über ihrem Kopf leuchtet auch eine Zahl."
+    ]
+   ],
+   "tail": 1.8
+  },
+  {
+   "id": "s11",
+   "groups": [
+    [
+     "Eine 14. Genau wie meine.",
+     "Eine Vierzehn. Genau wie meine."
+    ],
+    [
+     "Und darunter steht ein Name.",
+     "Und darunter steht ein Name."
+    ],
+    [
+     "Ich kneife die Augen zusammen.",
+     "Ich kneife die Augen zusammen."
+    ],
+    [
+     "Der erste Buchstabe ist ein B.",
+     "Der erste Buchstabe ist ein B."
+    ]
+   ],
+   "tail": 1.4
+  },
+  {
+   "id": "s12",
+   "groups": [
+    [
+     "Ben grinst.",
+     "Ben grinst."
+    ],
+    [
+     "Mein Herz bleibt stehen.",
+     "Mein Herz bleibt stehen."
+    ],
+    [
+     "Wessen Profil besucht Mara 14 Mal?",
+     "Wessen Profil besucht Mara vierzehnmal?"
+    ]
+   ],
+   "tail": 1.4
+  },
+  {
+   "id": "s13",
+   "groups": [
+    [
+     "Folg mir und schreib ‚Teil 2‘ in die Kommentare, dann kommt die Fortsetzung!",
+     "Folg mir! Und schreib Teil zwei in die Kommentare, dann kommt die Fortsetzung!"
+    ]
+   ],
+   "tail": 2.4
+  }
+ ]
+}

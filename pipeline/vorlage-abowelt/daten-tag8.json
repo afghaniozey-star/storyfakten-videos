@@ -1,0 +1,35 @@
+{
+ "ereignis": "Adventskalender der Länder – Türchen 1: Norwegen ist FREI (keine neuen Besitzer)",
+ "tag": 8,
+ "datum": "2026-12-01",
+ "land": {
+  "code": "no",
+  "land_de": "NORWEGEN",
+  "status": "frei – geht an den ersten echten Abonnenten, der Norwegen kommentiert"
+ },
+ "fakten": [
+  {
+   "szene": "s4",
+   "gesprochen": "Norwegen schenkt London jedes Jahr einen Weihnachtsbaum",
+   "anzeige": "JEDES JAHR EIN WEIHNACHTSBAUM FÜR LONDON",
+   "quelle": "City of Westminster (westminster.gov.uk, „Trafalgar Square Christmas Tree“): Die Stadt Oslo schenkt London seit 1947 jedes Jahr den Weihnachtsbaum auf dem Trafalgar Square – als Dank für die britische Unterstützung im Zweiten Weltkrieg"
+  },
+  {
+   "szene": "s5",
+   "gesprochen": "Seit 1947, als Dank für die Hilfe im Zweiten Weltkrieg",
+   "anzeige": "SEIT 1947 · ALS DANK FÜR DIE HILFE IM 2. WELTKRIEG",
+   "quelle": "wie oben (City of Westminster)"
+  }
+ ],
+ "quellenzeile": "Quelle: City of Westminster",
+ "frei_bleibt": [
+  "no",
+  "fr",
+  "mx",
+  "tr",
+  "it",
+  "jp",
+  "ru (bei Globi, zurückholbar per echtem Kommentar)"
+ ],
+ "zaehler": "5 / 195 vergeben – noch 190 frei"
+}

@@ -1,0 +1,171 @@
+{
+  "name": "Abo-Welt: Jeder Abonnent bekommt ein Land",
+  "regel": "Nur wer auf YouTube ABONNIERT und sein Wunschland kommentiert, bekommt ein Land (ein Land pro Person; ist es vergeben, das nächstgrößere freie Nachbarland vorschlagen). Name = YouTube-Handle ohne @, max. 12 Zeichen.",
+  "tag": 9,
+  "laender_gesamt": 195,
+  "kommentare_gelesen_bis": "2026-11-18T17:09:26Z",
+  "besitzer": [
+    {
+      "name": "FINNY",
+      "land": "ca",
+      "land_de": "KANADA",
+      "farbe": "#ef476f",
+      "tag": 1,
+      "szene": "s3",
+      "fakt": "Platz für seinen Flughafen ✈️"
+    },
+    {
+      "name": "FABERTRANS",
+      "land": "br",
+      "land_de": "BRASILIEN",
+      "farbe": "#06d6a0",
+      "tag": 1,
+      "szene": "s4",
+      "fakt": "Inklusive Amazonas 🌳"
+    },
+    {
+      "name": "LÅKI",
+      "land": "de",
+      "land_de": "DEUTSCHLAND",
+      "farbe": "#ffd166",
+      "tag": 1,
+      "szene": "s5",
+      "fakt": "Bundeshaus steht schon 🏛️",
+      "sprechname": "Loki"
+    },
+    {
+      "name": "LIAM",
+      "land": "us",
+      "land_de": "USA",
+      "farbe": "#118ab2",
+      "tag": 1,
+      "szene": "s6",
+      "fakt": "Militär-Stützpunkt 🪖",
+      "fokus": [
+        140,
+        280,
+        300,
+        410
+      ]
+    },
+    {
+      "name": "LAITH",
+      "land": "au",
+      "land_de": "AUSTRALIEN",
+      "farbe": "#f78c6b",
+      "tag": 1,
+      "szene": "s7",
+      "fakt": "Krankenhaus für Kängurus 🦘"
+    }
+  ],
+  "wuensche_offen": [],
+  "ereignisse": [
+    {
+      "tag": 2,
+      "datum": "2026-11-24",
+      "art": "Wer bekommt Japan? + Globi schnappt sich Russland",
+      "offen": [
+        "jp",
+        "ru"
+      ],
+      "hinweis": "Japan geht an den ersten echten Abonnenten, der Japan kommentiert; Russland an den, der es Globi zurückholt (echter Kommentar). Keine Kommentare gelesen (vidIQ in dieser Sitzung nicht verfügbar)."
+    },
+    {
+      "tag": 3,
+      "datum": "2026-11-25",
+      "art": "Krone fürs größte Reich (Flächen-Ranking der Besitzer) + Globi-Russland-Twist",
+      "ergebnis": "Krone für FINNY (Kanada, 9.984.670 km²) knapp vor LIAM (USA, 9.833.517 km²); Platz 3 FABERTRANS (Brasilien), 4 LAITH (Australien), 5 LÅKI (Deutschland). Globi (Maskottchen) sitzt auf Russland (17.098.242 km²) – „Holt euch die Krone! Kommentier Russland!“",
+      "quelle": "Fläche: CIA World Factbook (Gesamtfläche, Land + Wasser)",
+      "offen": [
+        "jp",
+        "ru"
+      ],
+      "hinweis": "Keine Kommentare gelesen (vidIQ in dieser Sitzung nicht verfügbar). Besitzer unverändert. Japan bleibt FREI, Russland bei Globi (zurückholbar per echtem Kommentar)."
+    },
+    {
+      "tag": 4,
+      "datum": "2026-11-26",
+      "art": "Wer bekommt Italien? (freies Land ausgeschrieben, Ladebalken „Land wird vergeben … ?“)",
+      "offen": [
+        "it",
+        "jp",
+        "ru"
+      ],
+      "hinweis": "Keine Kommentare gelesen (vidIQ in dieser Sitzung nicht verfügbar). Besitzer unverändert. Italien und Japan FREI, Russland bei Globi. Noch 190 frei. YT 13:40."
+    },
+    {
+      "tag": 5,
+      "datum": "2026-11-27",
+      "art": "Wer bekommt die Türkei? (Europa 3 % + Asien 97 %; Twist: Land in Europa UND Asien hat bisher nur Globi/Russland; Ladebalken 99 %, Rundflug über 5 echte Besitzer)",
+      "offen": [
+        "tr",
+        "it",
+        "jp",
+        "ru"
+      ],
+      "quelle": "Fläche: Bundesregierung/bpb · Haselnüsse: FAO 2023",
+      "hinweis": "Keine Kommentare gelesen (vidIQ in dieser Sitzung nicht verfügbar). Besitzer unverändert. Türkei, Italien, Japan FREI, Russland bei Globi. Noch 190 frei. YT 13:50 (43,2 s)."
+    },
+    {
+      "tag": 6,
+      "datum": "2026-11-28",
+      "art": "Nordamerika-Bündnis: Kanada (FINNY) + USA (LIAM) sind Nachbarn und schließen ein Bündnis (🤝 + ❤️); dritter Nachbar Mexiko FREI – „Wer holt sich Mexiko und tritt dem Bündnis bei?“ (Ladebalken 99 % + Trommelwirbel „Und Mexiko geht an …“, Rundflug über 5 echte Besitzer)",
+      "offen": [
+        "mx",
+        "tr",
+        "it",
+        "jp",
+        "ru"
+      ],
+      "quelle": "Fläche Mexiko 1.964.375 km² vs. Deutschland 357.022 km² (> 5 ×) und Grenze Kanada–USA 8.891 km: CIA World Factbook",
+      "hinweis": "Keine Kommentare gelesen (vidIQ in dieser Sitzung nicht verfügbar). Besitzer unverändert. Mexiko, Türkei, Italien, Japan FREI, Russland bei Globi. Noch 190 frei. Mexiko geht an den ersten echten Abonnenten, der Mexiko kommentiert (tritt dem Bündnis bei). Laith wird als „Lais“ vertont (Whisper hörte „Laith“ sonst als „live“). Video videos/2026-11-28-abowelt-tag6-mexiko.mp4 (44,3 s)."
+    },
+    {
+      "tag": 7,
+      "datum": "2026-11-29",
+      "art": "Frankreich ist noch FREI – wer wird LÅKIs Nachbar? (Kamera Deutschland/LÅKI → freier Nachbar Frankreich blinkt FREI!, Fakt größtes EU-Land + > 1,5 × Deutschland, Ladebalken 99 % „Frankreich geht an …?“ + Trommelwirbel, Rundflug über 5 echte Besitzer, Noch 190 Länder frei)",
+      "offen": [
+        "fr",
+        "mx",
+        "tr",
+        "it",
+        "jp",
+        "ru"
+      ],
+      "quelle": "Fläche Frankreich 643.801 km² (Festland 551.500 km²) > Spanien 505.370 km²; Deutschland 357.022 km²; Grenze FR–DE 418 km: CIA World Factbook",
+      "hinweis": "Keine Kommentare gelesen (vidIQ in dieser Sitzung nicht verfügbar). Besitzer unverändert. Frankreich, Mexiko, Türkei, Italien, Japan FREI, Russland bei Globi. Noch 190 frei. Frankreich geht an den ersten echten Abonnenten, der Frankreich kommentiert (wird LÅKIs Nachbar). „Lokis“ in s5 hörte Whisper als „Locust“ → Satz ohne Namen. Laith als „Lais“ vertont."
+    },
+    {
+      "tag": 8,
+      "datum": "2026-12-01",
+      "art": "Adventskalender der Länder – Türchen 1: Norwegen ist FREI (rotes Türchen „1“ über Norwegen schwingt auf, FREI!-Stempel; Fakt: Oslo schenkt London seit 1947 jedes Jahr den Weihnachtsbaum am Trafalgar Square, Baum fliegt Oslo → London; Ladebalken 99 % „Norwegen geht an …?“ + Trommelwirbel, Rundflug über 5 echte Besitzer, Noch 190 Länder frei, Loop: Türchen schließt sich)",
+      "offen": [
+        "no",
+        "fr",
+        "mx",
+        "tr",
+        "it",
+        "jp",
+        "ru"
+      ],
+      "quelle": "Weihnachtsbaum Trafalgar Square: Geschenk der Stadt Oslo an London jedes Jahr seit 1947 als Dank für die britische Unterstützung im Zweiten Weltkrieg – City of Westminster (westminster.gov.uk, „Trafalgar Square Christmas Tree“). Hinweis: in dieser Sitzung nicht online nachgeprüft (Proxy 403).",
+      "hinweis": "Keine Kommentare gelesen (vidIQ in dieser Sitzung nicht verfügbar). Besitzer unverändert. Norwegen, Frankreich, Mexiko, Türkei, Italien, Japan FREI, Russland bei Globi. Noch 190 frei. Norwegen geht an den ersten echten Abonnenten, der Norwegen kommentiert. Laith als „Lais“, Låki als „Loki“ vertont."
+    },
+    {
+      "tag": 9,
+      "datum": "2026-12-02",
+      "art": "Wer bekommt JAPAN? (Japan FREI, Fakt >1,9 Mio. Getränkeautomaten mit Zähler, Ladebalken 99 % + Trommelwirbel, Rundflug über 5 echte Besitzer, Noch 190 Länder frei, Loop: Automat)",
+      "offen": [
+        "jp",
+        "no",
+        "fr",
+        "mx",
+        "tr",
+        "it",
+        "ru"
+      ],
+      "quelle": "Getränkeautomaten: Beverage Research Institute 2025 / japan.travel (in dieser Sitzung nicht online nachgeprüft)",
+      "hinweis": "Keine Kommentare gelesen (vidIQ nicht verfügbar). Besitzer unverändert. Japan, Norwegen, Frankreich, Mexiko, Türkei, Italien FREI, Russland bei Globi. Noch 190 frei. Japan geht an den ersten echten Abonnenten, der Japan kommentiert. Video 42,0 s, -16,1 LUFS. Laith als „Lais“, Låki als „Loki“ vertont (Whisper hört Namen in s8 trotzdem verzerrt)."
+    }
+  ]
+}
