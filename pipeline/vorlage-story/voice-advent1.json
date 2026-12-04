@@ -1,0 +1,151 @@
+{
+ "engine": "piper",
+ "model": "omni-mann",
+ "length_scale": 0.9,
+ "speed": 1.1,
+ "sentence_silence": 0.15,
+ "tail": 0.35,
+ "lead": 0.1,
+ "scenes": [
+  {
+   "id": "s1",
+   "groups": [
+    [
+     "In dieser Stadt darf man nur ein Türchen pro Tag öffnen. Wer mehr öffnet, trägt die Zahl über dem Kopf.",
+     "In dieser Stadt darf man nur ein Türchen pro Tag öffnen. Wer mehr öffnet, trägt die Zahl über dem Kopf."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s2",
+   "groups": [
+    [
+     "Ich: sechs Türchen auf einmal. Schoki vor dem Frühstück! Oma: eins.",
+     "Ich: sechs Türchen auf einmal. Schoki vor dem Frühstück! Oma: eins."
+    ]
+   ],
+   "tail": 1.0
+  },
+  {
+   "id": "s3",
+   "groups": [
+    [
+     "Mein Kumpel Ben trägt eine Zwei. Er schwört: Das zweite Türchen ist von allein aufgegangen.",
+     "Mein Kumpel Ben trägt eine Zwei. Er schwört: Das zweite Türchen ist von allein aufgegangen."
+    ]
+   ],
+   "tail": 0.9
+  },
+  {
+   "id": "s4",
+   "groups": [
+    [
+     "Herr Krause hat eine Zwölf. Er sagt, er prüft nur, ob die Türchen sicher sind.",
+     "Herr Krause hat eine Zwölf. Er sagt, er prüft nur, ob die Türchen sicher sind."
+    ]
+   ],
+   "tail": 0.9
+  },
+  {
+   "id": "s5",
+   "groups": [
+    [
+     "Der Bürgermeister? Eine Vierundzwanzig! Er hat den ganzen Kalender aufgemacht. Sein Hund hat auch einen, mit Leckerlis.",
+     "Der Bürgermeister? Eine Vierundzwanzig! Er hat den ganzen Kalender aufgemacht. Sein Hund hat auch einen, mit Leckerlis."
+    ]
+   ],
+   "tail": 1.0
+  },
+  {
+   "id": "s6",
+   "groups": [
+    [
+     "Eins ist erlaubt. Ab zwei leuchtet die Zahl rot, ab zehn blinkt sie.",
+     "Eins ist erlaubt. Ab zwei leuchtet die Zahl rot, ab zehn blinkt sie."
+    ]
+   ],
+   "tail": 1.0
+  },
+  {
+   "id": "s7",
+   "groups": [
+    [
+     "Ich trage deshalb eine Mütze. Tief. Jeden Morgen. Aber heute rutscht sie runter, mitten auf dem Marktplatz.",
+     "Ich trage deshalb eine Mütze. Tief. Jeden Morgen. Aber heute rutscht sie runter, mitten auf dem Marktplatz."
+    ]
+   ],
+   "tail": 1.0
+  },
+  {
+   "id": "s8",
+   "groups": [
+    [
+     "Alle starren mich an. Über meinem Kopf: eine riesige Sechs. Ben flüstert: Mann, sechs? Das riecht nach Schoki!",
+     "Alle starren mich an. Über meinem Kopf: eine riesige Sechs. Ben flüstert: Mann, sechs? Das riecht nach Schoki!"
+    ]
+   ],
+   "tail": 1.0
+  },
+  {
+   "id": "s9",
+   "groups": [
+    [
+     "Oma ruft quer über den Platz: Junge, hast du wieder vor dem Frühstück genascht?",
+     "Oma ruft quer über den Platz: Junge, hast du wieder vor dem Frühstück genascht?"
+    ]
+   ],
+   "tail": 1.2
+  },
+  {
+   "id": "s10",
+   "groups": [
+    [
+     "Ich will im Boden versinken. Ich renne nach Hause und hole meinen Kalender.",
+     "Ich will im Boden versinken. Ich renne nach Hause und hole meinen Kalender."
+    ]
+   ],
+   "tail": 1.0
+  },
+  {
+   "id": "s11",
+   "groups": [
+    [
+     "Ich öffne ihn. Er ist leer. Alle vierundzwanzig Türchen sind schon offen.",
+     "Ich öffne ihn. Er ist leer. Alle vierundzwanzig Türchen sind schon offen."
+    ]
+   ],
+   "tail": 1.2
+  },
+  {
+   "id": "s12",
+   "groups": [
+    [
+     "Dabei ist erst Anfang Dezember.",
+     "Dabei ist erst Anfang Dezember."
+    ]
+   ],
+   "tail": 1.2
+  },
+  {
+   "id": "s13",
+   "groups": [
+    [
+     "Und wessen Kalender öffne ich morgen früh?",
+     "Und wessen Kalender öffne ich morgen früh?"
+    ]
+   ],
+   "tail": 1.4
+  },
+  {
+   "id": "s14",
+   "groups": [
+    [
+     "Folg mir und schreib Teil zwei in die Kommentare, dann kommt die Fortsetzung!",
+     "Folg mir und schreib Teil zwei in die Kommentare, dann kommt die Fortsetzung!"
+    ]
+   ],
+   "tail": 2.0
+  }
+ ]
+}

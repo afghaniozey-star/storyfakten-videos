@@ -1,0 +1,141 @@
+{
+ "engine": "piper",
+ "model": "omni-mann",
+ "length_scale": 0.9,
+ "speed": 1.1,
+ "sentence_silence": 0.15,
+ "tail": 0.35,
+ "lead": 0.1,
+ "scenes": [
+  {
+   "id": "s1",
+   "groups": [
+    [
+     "Was bisher geschah: Ab vier Besuchen leuchtet eine Zahl über dem Kopf.",
+     "Was bisher geschah: Ab vier Besuchen leuchtet eine Zahl über dem Kopf."
+    ]
+   ],
+   "tail": 0.6
+  },
+  {
+   "id": "s2",
+   "groups": [
+    [
+     "Und Maras Name darunter? Ben! Mara besucht Bens Profil. Vierzehnmal am Tag!",
+     "Und Maras Name darunter? Ben! Mara besucht Bens Profil. Vierzehnmal am Tag!"
+    ]
+   ],
+   "tail": 0.9
+  },
+  {
+   "id": "s3",
+   "groups": [
+    [
+     "Ben ist mein bester Kumpel. Er grinst. Ich sterbe innerlich.",
+     "Ben ist mein bester Kumpel. Er grinst. Ich sterbe innerlich."
+    ]
+   ],
+   "tail": 0.9
+  },
+  {
+   "id": "s4",
+   "groups": [
+    [
+     "Herr Krause rennt vorbei. Seine Zahl: 42. Er ruft: Ich besuche nur mein eigenes Profil!",
+     "Herr Krause rennt vorbei. Seine Zahl: Zweiundvierzig. Er ruft: Ich besuche nur mein eigenes Profil!"
+    ]
+   ],
+   "tail": 1.0
+  },
+  {
+   "id": "s5",
+   "groups": [
+    [
+     "Der Bürgermeister hält eine Rede: Wer über 100 leuchtet, bekommt einen Orden. Er hat 112. Er bekommt den Orden.",
+     "Der Bürgermeister hält eine Rede: Wer über hundert leuchtet, bekommt einen Orden. Er hat hundertzwölf. Er bekommt den Orden."
+    ]
+   ],
+   "tail": 1.0
+  },
+  {
+   "id": "s6",
+   "groups": [
+    [
+     "Oma kommt angerannt. Junge, ich besuche dein Profil! Genau dreimal am Tag. Nie viermal. Ich bin ja nicht verrückt!",
+     "Oma kommt angerannt. Junge, ich besuche dein Profil! Genau dreimal am Tag. Nie viermal. Ich bin ja nicht verrückt!"
+    ]
+   ],
+   "tail": 1.0
+  },
+  {
+   "id": "s7",
+   "groups": [
+    [
+     "Ich verstecke mich unter der Kapuze. Da tippt mir jemand auf die Schulter. Mara.",
+     "Ich verstecke mich unter der Kapuze. Da tippt mir jemand auf die Schulter. Mara."
+    ]
+   ],
+   "tail": 1.0
+  },
+  {
+   "id": "s8",
+   "groups": [
+    [
+     "Sie zeigt auf meinen Kopf. Unter meiner Zahl steht ein Name. Vier Buchstaben. Der erste ist ein M.",
+     "Sie zeigt auf meinen Kopf. Unter meiner Zahl steht ein Name. Vier Buchstaben. Der erste ist ein M."
+    ]
+   ],
+   "tail": 1.2
+  },
+  {
+   "id": "s9",
+   "groups": [
+    [
+     "Alle starren. Ben lacht sich tot. Ich will im Boden versinken.",
+     "Alle starren. Ben lacht sich tot. Ich will im Boden versinken."
+    ]
+   ],
+   "tail": 0.9
+  },
+  {
+   "id": "s10",
+   "groups": [
+    [
+     "Mara sagt nichts. Sie lächelt nur. Und dann leuchtet Bens Zahl. Er hat fünf Besuche!",
+     "Mara sagt nichts. Sie lächelt nur. Und dann leuchtet Bens Zahl. Er hat fünf Besuche!"
+    ]
+   ],
+   "tail": 1.4
+  },
+  {
+   "id": "s11",
+   "groups": [
+    [
+     "Darunter steht ein Name. Der erste Buchstabe ist ein M.",
+     "Darunter steht ein Name. Der erste Buchstabe ist ein M."
+    ]
+   ],
+   "tail": 1.4
+  },
+  {
+   "id": "s12",
+   "groups": [
+    [
+     "Besucht mein bester Kumpel etwa auch Maras Profil?",
+     "Besucht mein bester Kumpel etwa auch Maras Profil?"
+    ]
+   ],
+   "tail": 1.4
+  },
+  {
+   "id": "s13",
+   "groups": [
+    [
+     "Folg mir und schreib Teil drei in die Kommentare, dann kommt die Fortsetzung!",
+     "Folg mir und schreib Teil drei in die Kommentare, dann kommt die Fortsetzung!"
+    ]
+   ],
+   "tail": 2.0
+  }
+ ]
+}

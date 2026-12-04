@@ -1,7 +1,7 @@
 {
   "name": "Abo-Welt: Jeder Abonnent bekommt ein Land",
   "regel": "Nur wer auf YouTube ABONNIERT und sein Wunschland kommentiert, bekommt ein Land (ein Land pro Person; ist es vergeben, das nächstgrößere freie Nachbarland vorschlagen). Name = YouTube-Handle ohne @, max. 12 Zeichen.",
-  "tag": 10,
+  "tag": 11,
   "laender_gesamt": 195,
   "kommentare_gelesen_bis": "2026-11-18T17:09:26Z",
   "besitzer": [
@@ -183,6 +183,24 @@
       ],
       "quelle": "WM-Titel Argentinien (1978, 1986, 2022): FIFA; Karte: svg-maps (CC BY 4.0)",
       "hinweis": "Keine Kommentare gelesen (vidIQ nicht verfügbar). Besitzer unverändert. Argentinien, Japan, Norwegen, Frankreich, Mexiko, Türkei, Italien FREI, Russland bei Globi. Noch 190 frei. Argentinien geht an den ersten echten Abonnenten, der Argentinien kommentiert."
+    },
+    {
+      "tag": 11,
+      "datum": "2026-12-04",
+      "art": "Wer bekommt SPANIEN? (Spanien FREI, Nachbar von Frankreich/Portugal, FREI!-Stempel; Fakt Weltmeister 2010 + Europameister 2024; Ladebalken 99 % + Trommelwirbel, Rundflug über 5 echte Besitzer, Noch 190 Länder frei, Loop; Abo-Aufruf am Anfang und Ende)",
+      "offen": [
+        "es",
+        "ar",
+        "jp",
+        "no",
+        "fr",
+        "mx",
+        "tr",
+        "it",
+        "ru"
+      ],
+      "quelle": "WM 2010 (Finale Spanien–Niederlande 1:0): FIFA; EM 2024 (Finale Spanien–England 2:1): UEFA; Karte: svg-maps (CC BY 4.0). In dieser Sitzung nicht online nachgeprüft (Proxy), aus gesichertem Wissen.",
+      "hinweis": "Keine Kommentare gelesen. Besitzer unverändert. Spanien, Argentinien, Japan, Norwegen, Frankreich, Mexiko, Türkei, Italien FREI, Russland bei Globi. Noch 190 frei. Spanien geht an den ersten echten Abonnenten, der Spanien kommentiert. Laith als „Lais“, Låki als „Loki“ vertont."
     }
   ]
 }

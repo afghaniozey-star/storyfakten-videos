@@ -503,3 +503,17 @@ Beibehalten: Türme-Grundformat (stabile ~3.000 Aufrufe), Schlussfrage im Text, 
 - Muster (n=2 Videos je Aussage, noch dünn): Hook mit Ich-vs-Oma-Zahl + Peinlichkeits-Geheimnis (Profil, Bildschirmzeit) hält auf IG 34-54 s Ø; TT-Reichweite pendelt weiter um 700-1.700, nur Sprach T1 (8.911) war ein Ausreißer.
 - Abo-Welt YouTube: Kommentare 18-81 pro Video (Story-Videos auf YT 0 Komm., 14-48 Aufrufe in den ersten Stunden) -> Mitmach-Frage bei Länder-Vergabe zieht, Story-YT bleibt schwach.
 - Keine Fehler-Posts (Status error) im Zeitraum 27.11.-2.12.; 30.11. wurde nichts gepostet; keine geplanten Buffer-Posts offen, nur 3 alte CL-Entwürfe (14.11.).
+
+#### Trend-Scout 4.12. (Themenvorrat bis 7.12.)
+- Web-Suche (1x) wieder ohne belastbare DE-Trends fuer Dez. 2026 (nur allgemein: Advent-Countdown "Tag 1 von 24" ab 1.12., SocialPilot; Schul/Handy nichts). Themen nach Alltagsnaehe + Advent. Schon gelaufen: Digga, Liefer, Kompliment, Sprach, Akku, Familiengruppe, Lesebestaetigung, Bildschirmzeit, Profil, Geschenke, Snooze, Warenkorb, Zu-spaet, Flammen.
+- 1) **Adventskalender-Stadt (HEUTE):** nur 1 Tuerchen/Tag, wer mehr oeffnet, dem fehlt der Rest bis Weihnachten; Ich 6 auf einmal vs. Oma 1. Schwaeche: ich esse Schoki vor dem Fruehstueck. Twist: mein Kalender ist schon leer, Datum zeigt erst den 4. Frage: Wie viele Tuerchen heute?
+- 2) **Hausaufgaben-Abschreib-Stadt (HEUTE):** wer abschreibt, bekommt die Antwort mit Fehler des anderen auf die Stirn; Ich 5x/Woche vs. Streber Mia 0x. Schwaeche: ich schreibe im Bus ab. Twist: Mia hat bei MIR abgeschrieben. Frage: Von wem schreibst du ab?
+- 3) Ausreden-Stadt: jede Ausrede ("Akku war leer", "kein Netz") = 1 Minute Ausrede-Schlange; Ich 8 Ausreden/Woche vs. Papa 0. Twist: einziger ehrlicher Satz = "Ich hab's vergessen".
+- 4) Wichtel-Budget-Stadt: Wichtelgeschenk ueber 10 EUR = Preis steht auf dem Rucken; Ich 4,99 EUR (Socken) vs. Lena 24 EUR. Twist: ich ziehe Lena. Frage: Wen hast du gezogen?
+- 5) Ladekabel-Stadt: nur 1 Kabel pro Person, geliehen = nie wieder zurueck; Ich 5 verliehen/0 zurueck vs. Oma 1 Kabel seit 2012. Twist: mein Kabel liegt bei Oma. Frage: Wo ist dein Kabel?
+- Gestaltung unveraendert: Zahlengrenze in den ersten 2 s, Split Ich vs. Person mit Zahlen ab 0,0 s, Schwaeche in den ersten 10 s, Teil 2 loest Frage in 3 s, Schlussbild = Anfangsbild.
+
+### Stand 4.12. (Analyse, Buffer 3./4.12.; Kennzahlen hinken bis ~24 h)
+- Profil-Stadt T1 (Ich-vs-Peinlichkeit, Profil-Geheimnis) = IG 9.827 / 225 Likes / 25 Saves / 14 Shares, ~5x der uebrige IG-Schnitt (~1.300-2.000); TT-Zahl weiter von Buffer nicht geliefert (unbekannt). Teil 2 am 4.12. 16:30. Stuetzt: Peinlichkeits-/Geheimnis-Hooks halten auf IG (jetzt n=3 mit Bildschirmzeit, Profil, Akku).
+- Snooze (TT 712 / IG 1.273) und Warenkorb (TT 773 / IG 1.164) = Mittelfeld/schwach, Geschenke Grenzfall (TT 1.709 / IG 2.011); Zu-spaet T1 hat nach 13 h IG 1.939, TT-Like-Rate 107/1k (hoechste). TT-Reichweite bleibt 700-1.700 (Ausreisser nur Sprach T1 8.911).
+- YouTube: Abo-Welt 1.400-1.800 Aufrufe + 47-60 Kommentare je Video; Story-Videos auf YT 0 Komm., ~835-1.220 Aufrufe -> Kommentar-Frage zieht nur bei Laender-Vergabe.
