@@ -1,6 +1,8 @@
 # Story-Serien „In dieser Welt …“
 
 ## Plan
+- 5.12. ERLEDIGT (Abo-Welt Tag 12): „Wer bekommt Neuseeland?“ (45,3 s, Nachbar von Australien/LAITH, Fakt Schafe > Menschen; tools/abowelt_tag12.py).
+- 5.12. ERLEDIGT (Samstag, analyse/trend-scout pausiert): Abo-Welt Tag 12 „Wer bekommt Neuseeland?“ (45,3 s, YT 13:25), Hausaufgaben-Stadt T1 (78,9 s; TT/IG 16:30, YT 6.12. 00:16; tools/hausaufgaben1.py), Wichtel-Budget-Stadt T1 (71,6 s; TT/IG 23:30; tools/wichtel1.py). Alle FREIGEGEBEN. Kein Teil 2 (Zu-spät T1 TT 1.642/IG 2.385, Geschenke ~1.709/2.011 unter Schwelle). YouTube-24-h-Kette: 6.12. Abo-Welt frühestens 13:26, Story-YT frühestens 00:17 am 7.12. 6.12.: 2 neue Teil 1 (Vorrat: Ausreden-, Ladekabel-Stadt); 7.12. Analyse.
 - 4.12. ENTSCHEIDUNG (Analyse, Buffer-Stand 4.12. ~04:00; Kennzahlen hinken bis ~24 h): Profil-Stadt T1 IG 9.827 (225 Likes, 25 Saves, 14 Shares, Reichweite 7.443) = klar > 4.500 -> TEIL 2 JA; TT-Wert weiter 0 (letzte Buffer-Messung 1.12. 10:19, unbekannt, nicht 0). Geschenke-Stadt: TT 1.709 (98 Likes), IG 2.011 -> IG nur knapp ueber 2.000, TT unter 2.500 = Grenzfall. PLAN: 4.12. 16:30 = Profil-Stadt TEIL 2, 4.12. 23:30 = neuer Teil 1 (Adventskalender-Stadt aus Vorrat). 5.12. 16:30 = Geschenke-Stadt Teil 2 NUR wenn Nachmessung 5.12. IG oder TT > ~2.500, sonst neuer Teil 1; 5.12. 23:30 = neuer Teil 1. 6.12. 16:30 = Zu-spaet-Stadt Teil 2 nur wenn dann TT > ~2.500 oder IG > ~3.000 (Stand 4.12.: TT 745 / IG 1.939 nach ~13 h), sonst neuer Teil 1; 6.12. 23:30 = neuer Teil 1. Max. 1 Teil 2 pro Tag. 7.12. Analyse.
 - 4.12. ERLEDIGT (Freitag, analyse/trend-scout liefen): Abo-Welt Tag 11 „Wer bekommt Spanien?“ (46,4 s, YT 13:22), Profil-Stadt TEIL 2 (70,9 s; TT/IG 16:30; tools/profil2.py), Adventskalender-Stadt T1 (75,5 s; TT/IG 23:30, YT 5.12. 00:13; tools/advent1.py). Alle von qualitaet FREIGEGEBEN. YouTube-24-h-Kette: 5.12. Abo-Welt frühestens 13:23, Story-YT frühestens 00:14 am 6.12. Nächster Analyse-Tag: Mo 7.12.
 - 3.12. ERLEDIGT (Donnerstag, analyse/trend-scout pausiert): Abo-Welt Tag 10 „Wer bekommt Argentinien?“ (44,6 s, YT 13:21), Zu-spät-Stadt T1 (76,7 s; TT/IG 16:30, YT 4.12. 00:12; tools/zuspaet1.py), Flammen-Stadt T1 (77,5 s; TT/IG 23:30; tools/flammen1.py). Alle von qualitaet FREIGEGEBEN. Profil-Stadt T2 NICHT gebaut (keine TT-Nachmessung, IG 3.706 < 4.500) -> zwei neue Teil 1. YouTube-24-h-Kette: 4.12. Abo-Welt frühestens 13:22, Story-YT frühestens 00:13 am 5.12. Offen Vorrat: Adventskalender-Stadt. 4.12. = Freitag: analyse + trend-scout laufen; Profil-/Geschenke-Entscheidung dort.
@@ -44,6 +46,8 @@
 | Flammen-Stadt | 3.12. 23:30 (77,5 s, tools/flammen1.py) | TT 37, IG 50, YT – nur ~2 h | offen – frühestens 5.12. |
 | Profil-Stadt **Teil 2** | 4.12. 16:30 (70,9 s, tools/profil2.py) | – | offen – Teil 3 nur bei starkem Teil 2 |
 | Adventskalender-Stadt | 4.12. 23:30 (75,5 s, tools/advent1.py; YT 5.12. 00:13) | – | offen – frühestens 6.12. |
+| Hausaufgaben-Stadt | 5.12. 16:30 (78,9 s, tools/hausaufgaben1.py; YT 6.12. 00:16) | – | offen |
+| Wichtel-Budget-Stadt | 5.12. 23:30 (71,6 s, tools/wichtel1.py) | – | offen |
 
 ## Laufende Serie
 - **Die Zahl über dem Kopf** (ABGESCHLOSSEN 25.11.) – Teil 1 fertig (21.11.): Jeder sieht über dem Kopf, wie viele Tage er noch lebt. Mia beschützt ihre Freundin Lena (Zahl 1). Um Mitternacht springt Lenas Zahl auf 22.000 – im Spiegel steht über Mias Kopf jetzt eine 1. Cliffhanger.

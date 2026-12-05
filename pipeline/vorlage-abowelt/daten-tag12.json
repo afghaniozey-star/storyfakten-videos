@@ -1,0 +1,150 @@
+{
+ "ereignis": "Wer bekommt NEUSEELAND? – freies Land, Nachbar von Australien/LAITH, Rundflug über die 5 echten Besitzer",
+ "tag": 12,
+ "datum": "2026-12-05",
+ "land": {
+  "code": "nz",
+  "land_de": "NEUSEELAND",
+  "status": "frei – geht an den ersten echten Abonnenten, der Neuseeland kommentiert"
+ },
+ "fakten": [
+  {
+   "szene": "s4",
+   "gesprochen": "Dort leben über zwanzig Millionen Schafe, aber nur fünf Millionen Menschen",
+   "anzeige": "20+ MIO. SCHAFE / NUR ~5 MIO. MENSCHEN",
+   "quelle": "Stats NZ (Landwirtschaftszählung / Bevölkerungsschätzung)"
+  }
+ ],
+ "quellenzeile": "Quelle: Stats NZ",
+ "voice": {
+  "engine": "piper",
+  "model": "omni-mann",
+  "length_scale": 0.92,
+  "sentence_silence": 0.12,
+  "tail": 0.4,
+  "lead": 0.1,
+  "scenes": [
+   {
+    "id": "s1",
+    "groups": [
+     [
+      "Wer bekommt Neuseeland? Das Land ist noch frei!",
+      "Wer bekommt Neuseeland? Das Land ist noch frei!"
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 0.35
+   },
+   {
+    "id": "s2",
+    "groups": [
+     [
+      "Abonnier und kommentier dein Wunschland – nur Abonnenten bekommen ein Land!",
+      "Abonnier und kommentier dein Wunschland, nur Abonnenten bekommen ein Land!"
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 0.4
+   },
+   {
+    "id": "s3",
+    "groups": [
+     [
+      "Neuseeland ist der Nachbar von Australien!",
+      "Neuseeland ist der Nachbar von Australien!"
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 0.5
+   },
+   {
+    "id": "s4",
+    "groups": [
+     [
+      "Dort leben mehr Schafe als Menschen!",
+      "Dort leben über zwanzig Millionen Schafe, aber nur fünf Millionen Menschen!"
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 0.5
+   },
+   {
+    "id": "s5",
+    "groups": [
+     [
+      "Mehr Schafe als Menschen – verrückt!",
+      "Mehr Schafe als Menschen, verrückt!"
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 0.5
+   },
+   {
+    "id": "s6",
+    "groups": [
+     [
+      "Wer holt sich Neuseeland?",
+      "Wer holt sich Neuseeland?"
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 0.4
+   },
+   {
+    "id": "s7",
+    "groups": [
+     [
+      "Und Neuseeland geht an …",
+      "Und Neuseeland geht an …"
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 1.6
+   },
+   {
+    "id": "s8",
+    "groups": [
+     [
+      "Kanada gehört Finny, Brasilien Fabertrans, Deutschland Låki, die USA Liam, Australien Laith.",
+      "Kanada gehört Finny, Brasilien Fabertrans, Deutschland Loki, die USA, Liam, Australien, Lais."
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 0.5
+   },
+   {
+    "id": "s9",
+    "groups": [
+     [
+      "Spanien, Japan, Frankreich, Mexiko, Italien, Norwegen und Argentinien sind auch frei. Russland hat Globi!",
+      "Spanien, Japan, Frankreich, Mexiko, Italien, Norwegen und Argentinien sind auch frei. Russland hat Globi!"
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 0.6
+   },
+   {
+    "id": "s10",
+    "groups": [
+     [
+      "5 von 195 vergeben. Noch 190 Länder frei!",
+      "Fünf von hundertfünfundneunzig vergeben. Noch hundertneunzig Länder frei!"
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 0.6
+   },
+   {
+    "id": "s11",
+    "groups": [
+     [
+      "Wer bekommt Neuseeland? Abonnier und kommentier dein Wunschland, nur Abonnenten bekommen ein Land!",
+      "Wer bekommt Neuseeland? Abonnier und kommentier dein Wunschland, nur Abonnenten bekommen ein Land!"
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 1.5
+   }
+  ]
+ }
+}
