@@ -1,0 +1,150 @@
+{
+ "ereignis": "Wer bekommt ÄGYPTEN? – freies Land, Rundflug über die 5 echten Besitzer",
+ "tag": 13,
+ "datum": "2026-12-06",
+ "land": {
+  "code": "eg",
+  "land_de": "ÄGYPTEN",
+  "status": "frei – geht an den ersten echten Abonnenten, der Ägypten kommentiert"
+ },
+ "fakten": [
+  {
+   "szene": "s4",
+   "gesprochen": "Kleopatra lebte näher an der Mondlandung als am Bau der Pyramiden!",
+   "anzeige": "PYRAMIDE→KLEOPATRA ~2.500 J. / KLEOPATRA→MONDLANDUNG ~2.000 J.",
+   "quelle": "Cheops-Pyramide ca. 2560 v. Chr., Kleopatra VII. † 30 v. Chr., Mondlandung 1969"
+  }
+ ],
+ "quellenzeile": "Cheops-Pyramide ca. 2560 v.Chr. · Kleopatra † 30 v.Chr. · Mondlandung 1969",
+ "voice": {
+  "engine": "piper",
+  "model": "omni-mann",
+  "length_scale": 0.92,
+  "sentence_silence": 0.12,
+  "tail": 0.4,
+  "lead": 0.1,
+  "scenes": [
+   {
+    "id": "s1",
+    "groups": [
+     [
+      "Wer bekommt Ägypten? Das Land ist noch frei!",
+      "Wer bekommt Ägypten? Das Land ist noch frei!"
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 0.35
+   },
+   {
+    "id": "s2",
+    "groups": [
+     [
+      "Abonnier und kommentier dein Wunschland – nur Abonnenten bekommen ein Land!",
+      "Abonnier und kommentier dein Wunschland, nur Abonnenten bekommen ein Land!"
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 0.4
+   },
+   {
+    "id": "s3",
+    "groups": [
+     [
+      "Ägypten ist das Land der Pyramiden!",
+      "Ägypten ist das Land der Pyramiden!"
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 0.5
+   },
+   {
+    "id": "s4",
+    "groups": [
+     [
+      "Kleopatra lebte näher an der Mondlandung als am Bau der Pyramiden!",
+      "Kleopatra lebte näher an der Mondlandung als am Bau der Pyramiden!"
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 0.5
+   },
+   {
+    "id": "s5",
+    "groups": [
+     [
+      "Verrückt – die Pyramiden sind uralt!",
+      "Verrückt, die Pyramiden sind uralt!"
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 0.5
+   },
+   {
+    "id": "s6",
+    "groups": [
+     [
+      "Wer holt sich Ägypten?",
+      "Wer holt sich Ägypten?"
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 0.4
+   },
+   {
+    "id": "s7",
+    "groups": [
+     [
+      "Und Ägypten geht an …",
+      "Und Ägypten geht an …"
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 1.6
+   },
+   {
+    "id": "s8",
+    "groups": [
+     [
+      "Kanada gehört Finny, Brasilien Fabertrans, Deutschland Låki, die USA Liam, Australien Laith.",
+      "Kanada gehört Finny, Brasilien Fabertrans, Deutschland Loki, die USA, Liam, Australien, Lais."
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 0.5
+   },
+   {
+    "id": "s9",
+    "groups": [
+     [
+      "Neuseeland, Spanien, Japan, Frankreich, Mexiko, Italien und Norwegen sind auch frei. Russland hat Globi!",
+      "Neuseeland, Spanien, Japan, Frankreich, Mexiko, Italien und Norwegen sind auch frei. Russland hat Globi!"
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 0.6
+   },
+   {
+    "id": "s10",
+    "groups": [
+     [
+      "5 von 195 vergeben. Noch 190 Länder frei!",
+      "Fünf von hundertfünfundneunzig vergeben. Noch hundertneunzig Länder frei!"
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 0.6
+   },
+   {
+    "id": "s11",
+    "groups": [
+     [
+      "Wer bekommt Ägypten? Abonnier und kommentier dein Wunschland, nur Abonnenten bekommen ein Land!",
+      "Wer bekommt Ägypten? Abonnier und kommentier dein Wunschland, nur Abonnenten bekommen ein Land!"
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 1.5
+   }
+  ]
+ }
+}

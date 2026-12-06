@@ -1,7 +1,7 @@
 {
   "name": "Abo-Welt: Jeder Abonnent bekommt ein Land",
   "regel": "Nur wer auf YouTube ABONNIERT und sein Wunschland kommentiert, bekommt ein Land (ein Land pro Person; ist es vergeben, das nächstgrößere freie Nachbarland vorschlagen). Name = YouTube-Handle ohne @, max. 12 Zeichen.",
-  "tag": 12,
+  "tag": 13,
   "laender_gesamt": 195,
   "kommentare_gelesen_bis": "2026-11-18T17:09:26Z",
   "besitzer": [
@@ -220,6 +220,25 @@
       ],
       "quelle": "Schafe/Menschen: Stats NZ (nicht online nachgeprüft); Karte: svg-maps (CC BY 4.0)",
       "hinweis": "Keine Kommentare gelesen (kein vidIQ). Besitzer unverändert. Neuseeland geht an den ersten echten Abonnenten, der Neuseeland kommentiert. Video 45,3 s."
+    },
+    {
+      "tag": 13,
+      "datum": "2026-12-06",
+      "art": "Wer bekommt ÄGYPTEN? (Ägypten FREI, FREI!-Stempel; Fakt Kleopatra lebte näher an der Mondlandung (~2.000 J.) als am Pyramidenbau (~2.500 J.); Ladebalken 99 % + Trommelwirbel, Rundflug über 5 echte Besitzer, Noch 190 Länder frei, Loop; Abo-Aufruf am Anfang und Ende)",
+      "offen": [
+        "eg",
+        "nz",
+        "es",
+        "ar",
+        "jp",
+        "no",
+        "fr",
+        "mx",
+        "tr",
+        "it",
+        "ru"
+      ],
+      "hinweis": "Keine Kommentare gelesen. Besitzer unverändert. Ägypten geht an den ersten echten Abonnenten, der Ägypten kommentiert. Video 44,1 s; tools/abowelt_tag13.py"
     }
   ]
 }
