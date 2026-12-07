@@ -59,7 +59,7 @@ def zahl(uid, x, y, n, s=1.0, label="", vis=True, name=None):
     ns = str(n); big = isinstance(n, int) and n >= 4
     col, fg = ("#e63946", "#fff") if big else ("#f8f9fa", "#111")
     wd = 150 + 70 * len(ns) + (40 if label else 0); h = 150 + (50 if label else 0)
-    lab = txt(0, -h / 2 + 52, label, 40, fg) if label else ""
+    lab = txt(0, -h / 2 + 52, label, min(40, int((wd - 30) / (len(label) * .74))), fg) if label else ""
     ny = h / 2 - 34
     nm = ""
     if name is not None:  # Namensleiste unter der Zahl (Finale)

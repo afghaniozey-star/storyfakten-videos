@@ -81,8 +81,8 @@ S["OMA3"] = (kueche() + fig(oma_("o8", "happy", arm=("down", "front")), 540, 185
              sign("j30", 540, 1450, 880, 170, ["SEIT 30 JAHREN"], col="#ffd166", size=96, vis=False, rot=-3))
 # --- SPUR (s11)
 S["SPUR"] = (room_bg("#fff0db", "#c8a27c", win=False) + lichter(90) + blech(160, 1500, .55, 6) + spurkr(1620, 220, 760, 16) +
-             '<rect x="760" y="880" width="260" height="700" rx="10" fill="#6b4226" stroke="#111" stroke-width="10"/><rect x="790" y="1000" width="200" height="90" rx="8" fill="#fff" stroke="#111" stroke-width="5"/>' + txt(890, 1066, "MEIN ZIMMER", 30) +
-             fig(ich2("i11", "panic", arm=("down", "down")), 640, 1800, 1.0) + sign("sp", 540, 760, 600, 170, ["KRÜMEL-SPUR"], col="#fff", size=80, vis=False, rot=-4))
+             '<rect x="640" y="880" width="300" height="700" rx="10" fill="#6b4226" stroke="#111" stroke-width="10"/><rect x="660" y="1000" width="260" height="90" rx="8" fill="#fff" stroke="#111" stroke-width="5"/>' + txt(790, 1060, "MEIN ZIMMER", 30) +
+             fig(ich2("i11", "panic", arm=("down", "down")), 520, 1800, 1.0) + sign("sp", 540, 800, 600, 170, ["KRÜMEL-SPUR"], col="#fff", size=80, vis=False, rot=-4))
 # --- TÜR (s12)
 S["TUER"] = (room_bg("#fff0db", "#c8a27c", win=False) + '<rect x="240" y="500" width="600" height="1100" rx="16" fill="#6b4226" stroke="#111" stroke-width="12"/>'
              '<rect x="480" y="520" width="90" height="1060" fill="#ffe8a3" stroke="#111" stroke-width="6" id="spalt"/>'
@@ -117,9 +117,9 @@ t2 = t["s2"]; cut(t2, 270, 900, 1.3); FX += [("whoosh", t2, .3, .4), ("hit", w("
 tom = w("s2", "Meine") - .15; cut(tom, 810, 900, 1.3); FX += [("swoosh", tom, .4, .4), ("chime", w("s2", "drei"), .4, .5)]
 cut(w("s2", "drei") + .7, 540, 960, 1.0)
 # s3 Oma zählt
-t3 = t["s3"]; cut(t3, 400, 1350, 1.1); cam(t3 + .05, 400, 1300, 1.3, 2.5, "none"); FX += [("whoosh", t3, .3, .4)]
+t3 = t["s3"]; cut(t3, 540, 1350, 1.0); cam(t3 + .05, 540, 1300, 1.12, 2.5, "none"); FX += [("whoosh", t3, .3, .4)]
 J.append('tl.set("#zb", { opacity: 0 }, 0);'); tzb = w("s3", "zählt") - .1; pop("#zb", tzb, .3, "50% 50%"); FX += [("pop", tzb, .45, .3)]
-tbr = w("s3", "Brille") - .3; hide("#zb", tbr - .05, .05); cut(tbr, 270, 1050, 1.6); FX += [("tick", tbr, .35, .5)]
+tbr = w("s3", "Brille") - .3; hide("#zb", tbr - .05, .05); cut(tbr, 300, 1050, 1.5); FX += [("tick", tbr, .35, .5)]
 # s4 nachts
 t4 = t["s4"]; cut(t4, 450, 1400, 1.1); FX += [("whoosh", t4, .3, .4)]
 J.append('tl.set("#vb", { opacity: 0 }, 0); tl.set("#nm1", { opacity: 0 }, 0);'); tvb = w("s4", "Direkt") - .1; pop("#vb", tvb, .3, "50% 50%"); cut(tvb, 540, 1300, 1.15); FX += [("boing", tvb, .4, .3)]
@@ -147,9 +147,9 @@ for n_, wd_, prev in ((17, "Siebzehn", "17"), (18, "Achtzehn", "17"), (19, "Neun
 tbk = w("s10", "leuchtet") - .1; cut(tbk, 240, 1000, 1.5); FX += [("hit", tbk, .6, .5)]; shake(tbk, 8, 12)
 # s11 Spur
 t11 = t["s11"]; cut(t11, 540, 1350, 1.0); FX += [("whoosh", t11, .3, .4)]
-J.append('tl.set("#sp", { opacity: 0 }, 0);'); tsp = w("s11", "Spur") - .1; pop("#sp", tsp, .3, "50% 50%"); cut(tsp, 540, 1350, 1.15); FX += [("hit", tsp + .1, .7, .6)]
-tkr = w("s11", "Krümel") - .05; cam(tkr, 540, 1400, 1.3, w("s11", "Zimmer") - tkr, "power1.inOut")
-tzi = w("s11", "Zimmer") - .1; cut(tzi, 800, 1250, 1.5); FX += [("riser", tzi, .3, 1.0)]
+J.append('tl.set("#sp", { opacity: 0 }, 0);'); tsp = w("s11", "Spur") - .1; pop("#sp", tsp, .3, "50% 50%"); cut(tsp, 540, 1250, 1.2); FX += [("hit", tsp + .1, .7, .6)]
+tkr = w("s11", "Krümel") - .05; cam(tkr, 540, 1250, 1.2, w("s11", "Zimmer") - tkr, "power1.inOut")
+tzi = w("s11", "Zimmer") - .1; cut(tzi, 720, 1250, 1.3); hide("#sp", tzi - .05, .05); FX += [("riser", tzi, .3, 1.0)]
 # s12 Tür
 t12 = t["s12"]; cut(t12, 540, 1000, 1.0); FX += [("wirbel", t12 - .1, .5, 1.5)]
 J.append('tl.set("#an", { opacity: 0 }, 0);'); tan = w("s12", "angelehnt") - .25; pop("#an", tan, .3, "50% 50%"); cut(tan, 540, 1000, 1.7); FX += [("hit", tan + .1, .9, .8)]; shake(tan + .1, 8, 14)
