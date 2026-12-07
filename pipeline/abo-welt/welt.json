@@ -1,7 +1,7 @@
 {
   "name": "Abo-Welt: Jeder Abonnent bekommt ein Land",
   "regel": "Nur wer auf YouTube ABONNIERT und sein Wunschland kommentiert, bekommt ein Land (ein Land pro Person; ist es vergeben, das nächstgrößere freie Nachbarland vorschlagen). Name = YouTube-Handle ohne @, max. 12 Zeichen.",
-  "tag": 13,
+  "tag": 14,
   "laender_gesamt": 195,
   "kommentare_gelesen_bis": "2026-11-18T17:09:26Z",
   "besitzer": [
@@ -239,6 +239,26 @@
         "ru"
       ],
       "hinweis": "Keine Kommentare gelesen. Besitzer unverändert. Ägypten geht an den ersten echten Abonnenten, der Ägypten kommentiert. Video 44,1 s; tools/abowelt_tag13.py"
+    },
+    {
+      "tag": 14,
+      "datum": "2026-12-07",
+      "art": "Wer bekommt JAPAN? (Japan FREI, FREI!-Stempel; Fakt über 14.000 Inseln (GSI Japan 2023: 14.125); Ladebalken 99 % + Trommelwirbel, Rundflug über 5 echte Besitzer, Noch 190 Länder frei, Loop; Abo-Aufruf am Anfang und Ende)",
+      "offen": [
+        "jp",
+        "eg",
+        "nz",
+        "es",
+        "ar",
+        "no",
+        "fr",
+        "mx",
+        "tr",
+        "it",
+        "ru"
+      ],
+      "quelle": "Inseln: Geospatial Information Authority of Japan 2023 (nicht online nachgeprüft); Karte: svg-maps (CC BY 4.0)",
+      "hinweis": "Keine Kommentare gelesen. Besitzer unverändert. Japan geht an den ersten echten Abonnenten, der Japan kommentiert. Video 41,6 s; tools/abowelt_tag14.py"
     }
   ]
 }

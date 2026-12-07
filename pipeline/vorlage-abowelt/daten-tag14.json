@@ -1,0 +1,150 @@
+{
+ "ereignis": "Wer bekommt JAPAN? – freies Land, Rundflug über die 5 echten Besitzer",
+ "tag": 14,
+ "datum": "2026-12-07",
+ "land": {
+  "code": "jp",
+  "land_de": "JAPAN",
+  "status": "frei – geht an den ersten echten Abonnenten, der Japan kommentiert"
+ },
+ "fakten": [
+  {
+   "szene": "s4",
+   "gesprochen": "Japan besteht aus über vierzehntausend Inseln!",
+   "anzeige": "14.125 INSELN",
+   "quelle": "Geospatial Information Authority of Japan (GSI), Neuzählung 2023: 14.125 Inseln"
+  }
+ ],
+ "quellenzeile": "Inseln: GSI Japan, Neuzählung 2023 (14.125) · Karte: svg-maps (CC BY 4.0)",
+ "voice": {
+  "engine": "piper",
+  "model": "omni-mann",
+  "length_scale": 0.92,
+  "sentence_silence": 0.12,
+  "tail": 0.4,
+  "lead": 0.1,
+  "scenes": [
+   {
+    "id": "s1",
+    "groups": [
+     [
+      "Wer bekommt Japan? Das Land ist noch frei!",
+      "Wer bekommt Japan? Das Land ist noch frei!"
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 0.35
+   },
+   {
+    "id": "s2",
+    "groups": [
+     [
+      "Abonnier und kommentier dein Wunschland – nur Abonnenten bekommen ein Land!",
+      "Abonnier und kommentier dein Wunschland, nur Abonnenten bekommen ein Land!"
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 0.4
+   },
+   {
+    "id": "s3",
+    "groups": [
+     [
+      "Japan, das Land der aufgehenden Sonne!",
+      "Japan, das Land der aufgehenden Sonne!"
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 0.5
+   },
+   {
+    "id": "s4",
+    "groups": [
+     [
+      "Japan besteht aus über vierzehntausend Inseln!",
+      "Japan besteht aus über vierzehntausend Inseln!"
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 0.5
+   },
+   {
+    "id": "s5",
+    "groups": [
+     [
+      "Verrückt, so viele Inseln!",
+      "Verrückt, so viele Inseln!"
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 0.5
+   },
+   {
+    "id": "s6",
+    "groups": [
+     [
+      "Wer holt sich Japan?",
+      "Wer holt sich Japan?"
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 0.4
+   },
+   {
+    "id": "s7",
+    "groups": [
+     [
+      "Und Japan geht an …",
+      "Und Japan geht an …"
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 1.6
+   },
+   {
+    "id": "s8",
+    "groups": [
+     [
+      "Kanada gehört Finny, Brasilien Fabertrans, Deutschland Låki, die USA Liam, Australien Laith.",
+      "Kanada gehört Finny, Brasilien Fabertrans, Deutschland Loki, die USA, Liam, Australien, Lais."
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 0.5
+   },
+   {
+    "id": "s9",
+    "groups": [
+     [
+      "Neuseeland, Spanien, Ägypten, Frankreich, Mexiko, Italien und Norwegen sind auch frei. Russland hat Globi!",
+      "Neuseeland, Spanien, Ägypten, Frankreich, Mexiko, Italien und Norwegen sind auch frei. Russland hat Globi!"
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 0.6
+   },
+   {
+    "id": "s10",
+    "groups": [
+     [
+      "5 von 195 vergeben. Noch 190 Länder frei!",
+      "Fünf von hundertfünfundneunzig vergeben. Noch hundertneunzig Länder frei!"
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 0.6
+   },
+   {
+    "id": "s11",
+    "groups": [
+     [
+      "Wer bekommt Japan? Abonnier und kommentier dein Wunschland, nur Abonnenten bekommen ein Land!",
+      "Wer bekommt Japan? Abonnier und kommentier dein Wunschland, nur Abonnenten bekommen ein Land!"
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 1.5
+   }
+  ]
+ }
+}
