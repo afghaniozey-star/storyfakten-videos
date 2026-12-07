@@ -1,6 +1,7 @@
 # Story-Serien „In dieser Welt …“
 
 ## Plan
+- 7.12. ENTSCHEIDUNG (Analyse, Buffer-Stand 6.12. 20:00): KEIN Teil-1-Gewinner (bester: Zu-spät IG 2.431 / TT 1.654; Schwelle TT > ~2.500 oder IG > ~3.000 verfehlt; Profil T2 brach auf IG 1.317 ein). -> 7.12. 16:30 + 23:30 = je ein NEUER Teil 1. VORPLAN Teil 2 (nur bedingt): Di 8.12. 16:30 = Zu-spät-Stadt Teil 2 NUR wenn Nachmessung TT > ~2.500 oder IG > ~3.000, sonst neuer Teil 1; Mi 9.12. 16:30 = Teil 2 nur für ein Video, das bis dahin die Schwelle schafft (sonst neuer Teil 1); 23:30 immer neuer Teil 1; max. 1 Teil 2/Tag.
 - 6.12. ERLEDIGT (Sonntag, analyse/trend-scout pausiert): Abo-Welt Tag 13 „Wer bekommt Ägypten?“ (44,2 s, YT 13:27), Ausreden-Stadt T1 (73,8 s; TT/IG 16:30, YT 7.12. 00:20; tools/ausreden1.py), Ladekabel-Stadt T1 (71,3 s; TT/IG 23:30; tools/ladekabel1.py; nach 1 Qualitäts-Sperre – Untertitel auf Gesichtern, Schlussbild abgeschnitten – repariert). Alle FREIGEGEBEN. Kein Teil 2. YouTube-24-h-Kette: 7.12. Abo-Welt frühestens 13:28, Story-YT frühestens 00:21 am 8.12. 7.12. = Montag: analyse + trend-scout laufen; Vorrat leer (Ausreden, Ladekabel, Hausaufgaben, Wichtel, Advent verbraucht) -> trend-scout liefert neuen.
 - 5.12. ERLEDIGT (Abo-Welt Tag 12): „Wer bekommt Neuseeland?“ (45,3 s, Nachbar von Australien/LAITH, Fakt Schafe > Menschen; tools/abowelt_tag12.py).
 - 5.12. ERLEDIGT (Samstag, analyse/trend-scout pausiert): Abo-Welt Tag 12 „Wer bekommt Neuseeland?“ (45,3 s, YT 13:25), Hausaufgaben-Stadt T1 (78,9 s; TT/IG 16:30, YT 6.12. 00:16; tools/hausaufgaben1.py), Wichtel-Budget-Stadt T1 (71,6 s; TT/IG 23:30; tools/wichtel1.py). Alle FREIGEGEBEN. Kein Teil 2 (Zu-spät T1 TT 1.642/IG 2.385, Geschenke ~1.709/2.011 unter Schwelle). YouTube-24-h-Kette: 6.12. Abo-Welt frühestens 13:26, Story-YT frühestens 00:17 am 7.12. 6.12.: 2 neue Teil 1 (Vorrat: Ausreden-, Ladekabel-Stadt); 7.12. Analyse.
@@ -41,16 +42,16 @@
 | Bildschirmzeit-Stadt | 29.11. 23:30 (78,4 s, tools/bildschirm1.py) | TT 1.502 (65 Likes, 4 Komm., Ø 35,1 s = 45 %), IG 1.510 (57 Likes, 5 Saves, Ø 53,7 s = 69 %) – Buffer 2.12. 01:00, ~2 Tage | **2.12. entschieden: NEIN** (TT < 2.500, IG < 2.000; nur Mittelfeld, bester IG-Halt) |
 | Profil-Stadt | 1.12. 16:30 (69,6 s, tools/profil1.py) | **IG 9.827** (225 Likes, 5 Komm., 25 Saves, 14 Shares, Reichweite 7.443; Buffer 3.12. 22:58); TT weiter 0 = unbekannt (Messung 1.12. 10:19 nie aktualisiert) | **4.12. entschieden: JA – Teil 2 am 4.12. 16:30** (IG > 4.500; bester Wert seit Sprach T1) |
 | Geschenke-Stadt (Advent) | 1.12. 23:30 (68,5 s, tools/geschenke1.py; YT 23:59) | TT 1.709 (98 Likes, 3 Shares), IG 2.011 (29 Likes, 3 Saves), YT 1.134 | 4.12.: Grenzfall (IG knapp > 2.000, TT < 2.500) – Teil 2 fruehestens 5.12. 16:30, nur nach Nachmessung (> ~2.500) |
-| Snooze-Stadt | 2.12. 16:30 (73,7 s, tools/snooze1.py) | TT 712 (66 Likes, 1 Komm.), IG 1.273 (16 Likes, 1 Save), ~1,5 Tage | 4.12.: NEIN |
-| Warenkorb-Stadt | 2.12. 23:30 (79,1 s, tools/warenkorb1.py; YT 3.12. 00:10) | TT 773 (43 Likes), IG 1.164 (27 Likes), YT 1.219, ~1,5 Tage | 4.12.: NEIN |
-| Zu-spät-Stadt | 3.12. 16:30 (76,7 s, tools/zuspaet1.py; YT 4.12. 00:12) | TT 745 (80 Likes = 107/1k, 3 Shares), IG 1.939 (46 Likes, 7 Shares, 5 Saves), YT 835, nur ~13 h | offen – Nachmessung 5.12./6.12. |
-| Flammen-Stadt | 3.12. 23:30 (77,5 s, tools/flammen1.py) | TT 37, IG 50, YT – nur ~2 h | offen – frühestens 5.12. |
-| Profil-Stadt **Teil 2** | 4.12. 16:30 (70,9 s, tools/profil2.py) | – | offen – Teil 3 nur bei starkem Teil 2 |
-| Adventskalender-Stadt | 4.12. 23:30 (75,5 s, tools/advent1.py; YT 5.12. 00:13) | – | offen – frühestens 6.12. |
-| Hausaufgaben-Stadt | 5.12. 16:30 (78,9 s, tools/hausaufgaben1.py; YT 6.12. 00:16) | – | offen |
-| Wichtel-Budget-Stadt | 5.12. 23:30 (71,6 s, tools/wichtel1.py) | – | offen |
-| Ausreden-Stadt | 6.12. 16:30 (73,8 s, tools/ausreden1.py; YT 7.12. 00:20) | – | offen |
-| Ladekabel-Stadt | 6.12. 23:30 (71,3 s, tools/ladekabel1.py) | – | offen |
+| Snooze-Stadt | 2.12. 16:30 (73,7 s, tools/snooze1.py) | 7.12.: TT 721 (66 Likes, 1 Komm.), IG 1.282 (16 Likes, 1 Save) = final; früher TT 712 (66 Likes, 1 Komm.), IG 1.273 (16 Likes, 1 Save), ~1,5 Tage | 4.12.: NEIN |
+| Warenkorb-Stadt | 2.12. 23:30 (79,1 s, tools/warenkorb1.py; YT 3.12. 00:10) | 7.12.: TT 783 (43 Likes), IG 1.180 (27 Likes) = final; früher TT 773 (43 Likes), IG 1.164 (27 Likes), YT 1.219, ~1,5 Tage | 4.12.: NEIN |
+| Zu-spät-Stadt | 3.12. 16:30 (76,7 s, tools/zuspaet1.py; YT 4.12. 00:12) | 7.12. (Buffer 6.12. 20:00): TT 1.654 (157 Likes = 95/1k, 7 Shares), IG 2.431 (58 Likes, 7 Shares, 5 Saves) = BESTER der Woche, aber unter Schwelle -> Reserve-Kandidat; früher TT 745 (80 Likes = 107/1k, 3 Shares), IG 1.939 (46 Likes, 7 Shares, 5 Saves), YT 835, nur ~13 h | offen – Nachmessung 5.12./6.12. |
+| Flammen-Stadt | 3.12. 23:30 (77,5 s, tools/flammen1.py) | 7.12.: TT 1.193 (22 Likes), IG 1.223 (22 Likes, 2 Saves) = schwach | offen – frühestens 5.12. |
+| Profil-Stadt **Teil 2** | 4.12. 16:30 (70,9 s, tools/profil2.py) | 7.12.: TT 1.723 (95 Likes), IG 1.317 (24 Likes) = IG-Einbruch gegenüber T1 9.827 (Faktor 7) | offen – Teil 3 nur bei starkem Teil 2 |
+| Adventskalender-Stadt | 4.12. 23:30 (75,5 s, tools/advent1.py; YT 5.12. 00:13) | 7.12.: TT 1.671 (69 Likes, 2 Komm.), IG 1.389 (21 Likes) = Mittelfeld; NEIN | offen – frühestens 6.12. |
+| Hausaufgaben-Stadt | 5.12. 16:30 (78,9 s, tools/hausaufgaben1.py; YT 6.12. 00:16) | 7.12.: TT 937 (44 Likes), IG 1.232 (29 Likes, 1 Komm.) = schwach; NEIN | offen |
+| Wichtel-Budget-Stadt | 5.12. 23:30 (71,6 s, tools/wichtel1.py) | 7.12.: IG 1.560 (50 Likes, 3 Saves); TT = Buffer-Messung nie aktualisiert (0 = unbekannt); NEIN | offen |
+| Ausreden-Stadt | 6.12. 16:30 (73,8 s, tools/ausreden1.py; YT 7.12. 00:20) | Frühwert ~4 h: TT 676 (73 Likes), IG 1.325 (26 Likes) | offen |
+| Ladekabel-Stadt | 6.12. 23:30 (71,3 s, tools/ladekabel1.py) | noch keine Buffer-Messung (7.12.) | offen |
 
 ## Laufende Serie
 - **Die Zahl über dem Kopf** (ABGESCHLOSSEN 25.11.) – Teil 1 fertig (21.11.): Jeder sieht über dem Kopf, wie viele Tage er noch lebt. Mia beschützt ihre Freundin Lena (Zahl 1). Um Mitternacht springt Lenas Zahl auf 22.000 – im Spiegel steht über Mias Kopf jetzt eine 1. Cliffhanger.
