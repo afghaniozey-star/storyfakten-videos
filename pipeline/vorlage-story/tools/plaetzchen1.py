@@ -64,9 +64,9 @@ S["ZAEHL"] = (kueche() + '<rect x="40" y="1380" width="1000" height="540" fill="
 # --- NACHT (s4, s9, s10)
 S["NACHT"] = (kueche(night=True) + '<rect x="40" y="1330" width="1000" height="590" fill="#5e3a22" stroke="#111" stroke-width="10"/>' + blech(700, 1400, 1.0, 6) +
               fig(ich2("i4", "smug", arm=("front", "down")), 240, 1900, 1.4) + zahl("z4", 240, ZY(1900, 1.4) + 40, 17, .85, "PLÄTZCHEN") + kruemel("k4", 240, 1000, 8, 150) +
-              sign("vb", 640, 640, 800, 170, ["VOM BLECH"], col="#fff", size=96, vis=False, rot=-3) + sign("nm1", 640, 640, 800, 170, ["NUR EINS"], col="#fff", size=96, vis=False, rot=3))
+              sign("vb", 640, 800, 800, 170, ["VOM BLECH"], col="#fff", size=96, vis=False, rot=-3) + sign("nm1", 640, 800, 800, 170, ["NUR EINS"], col="#fff", size=96, vis=False, rot=3))
 # --- BEN (s5): Mütze
-S["BEN"] = (snowbg() + fig(ben("b5", "smug", arm=("hip", "hip"), head_acc=BEAN), 540, 1800, 1.5) + zahl("z5", 540, ZY(1800, 1.5) + 30, 6, .9, "PLÄTZCHEN") + kruemel("k5", 540, 1330, 7, 170) +
+S["BEN"] = (snowbg() + fig(person("b5", "ben", "#f4d35e", "#06d6a0", skin="#c68642", exprs=("smug", "grin", "shock", "happy", "laugh"), start="smug", arm=("hip", "hip"), head_acc=BEAN), 540, 1800, 1.5) + zahl("z5", 540, ZY(1800, 1.5) - 20, 6, .9, "PLÄTZCHEN") + kruemel("k5", 540, 1330, 7, 170) +
             sign("mz", 540, 560, 800, 170, ["MÜTZE = KRÜMEL WEG"], col="#fff", size=62, vis=False, rot=-3))
 # --- KRAUSE (s6): Laubbläser
 BLOWER = '<g transform="translate(200 -330)"><rect x="-20" y="-30" width="220" height="60" rx="24" fill="#f4a261" stroke="#111" stroke-width="6"/><rect x="180" y="-20" width="70" height="40" fill="#555" stroke="#111" stroke-width="5"/><path d="M270 -20 H400 M270 0 H430 M270 20 H380" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".8"/></g>'
@@ -75,14 +75,14 @@ S["KRAUSE"] = (snowbg() + "".join(f'<rect x="{560 + k * 60}" y="{1280 + (k * 41)
                sign("lb", 760, 700, 560, 160, ["LAUBBLÄSER"], col="#fff", size=80, vis=False, rot=4))
 # --- BÜRGERMEISTER (s7): "Das ist Schnee"
 S["BM"] = (snowbg() + "".join(f'<rect x="{80 + k * 90}" y="{420 + (k * 47) % 300}" width="{16 + k % 3 * 5}" height="{16 + k % 3 * 5}" rx="4" fill="{BR}" stroke="#4a2c17" stroke-width="3"/>' for k in range(11)) +
-           fig(bgm_("bm7", "smug", arm=("up", "front")), 540, 1850, 1.5) + zahl("z7", 540, ZY(1850, 1.5) + 80, 40, .85, "PLÄTZCHEN") + bubble("bs", ["DAS IST", "SCHNEE!"], 800, 1250, 440, tail=(-1, 1), size=90))
+           fig(bgm_("bm7", "smug", arm=("up", "front")), 540, 1850, 1.5) + zahl("z7", 540, ZY(1850, 1.5) - 60, 40, .85, "PLÄTZCHEN") + bubble("bs", ["DAS IST", "SCHNEE!"], 800, 1250, 440, tail=(-1, 1), size=90))
 # --- OMA 3 (s8)
 S["OMA3"] = (kueche() + fig(oma_("o8", "happy", arm=("down", "front")), 540, 1850, 1.6) + zahl("z8", 540, ZY(1850, 1.6) + 100, 3, .9, "PLÄTZCHEN") +
              sign("j30", 540, 1450, 880, 170, ["SEIT 30 JAHREN"], col="#ffd166", size=96, vis=False, rot=-3))
 # --- SPUR (s11)
 S["SPUR"] = (room_bg("#fff0db", "#c8a27c", win=False) + lichter(90) + blech(160, 1500, .55, 6) + spurkr(1620, 220, 760, 16) +
              '<rect x="760" y="880" width="260" height="700" rx="10" fill="#6b4226" stroke="#111" stroke-width="10"/><rect x="790" y="1000" width="200" height="90" rx="8" fill="#fff" stroke="#111" stroke-width="5"/>' + txt(890, 1066, "MEIN ZIMMER", 30) +
-             fig(ich2("i11", "panic", arm=("down", "down")), 640, 1800, 1.0) + sign("sp", 400, 760, 600, 170, ["KRÜMEL-SPUR"], col="#fff", size=80, vis=False, rot=-4))
+             fig(ich2("i11", "panic", arm=("down", "down")), 640, 1800, 1.0) + sign("sp", 540, 760, 600, 170, ["KRÜMEL-SPUR"], col="#fff", size=80, vis=False, rot=-4))
 # --- TÜR (s12)
 S["TUER"] = (room_bg("#fff0db", "#c8a27c", win=False) + '<rect x="240" y="500" width="600" height="1100" rx="16" fill="#6b4226" stroke="#111" stroke-width="12"/>'
              '<rect x="480" y="520" width="90" height="1060" fill="#ffe8a3" stroke="#111" stroke-width="6" id="spalt"/>'
@@ -91,7 +91,7 @@ S["TUER"] = (room_bg("#fff0db", "#c8a27c", win=False) + '<rect x="240" y="500" w
 # --- ZETTEL (s13)
 S["ZETTEL"] = (kueche(night=True) + fig(ich2("i13", "panic", arm=("up", "up")), 230, 1850, 1.2) + zahl("z13", 230, ZY(1850, 1.2) + 30, 19, .8, "PLÄTZCHEN") +
                fig(oma_("o13", "determined", arm=("front", "front"), extra='<g transform="translate(196 -380) rotate(8)"><rect x="-70" y="-100" width="140" height="190" fill="#fff" stroke="#111" stroke-width="5"/>' + "".join(f'<path d="M-50 {-70 + k * 36} H50" stroke="#555" stroke-width="5"/>' for k in range(4)) + '</g>'), 800, 1850, 1.4) +
-               sign("n19", 800, 680, 400, 190, ["19"], col="#fff", size=150, vis=False, rot=5))
+               sign("n19", 800, 800, 400, 190, ["19"], col="#fff", size=150, vis=False, rot=5))
 # --- STADT vor der Tür (s14)
 S["STADT"] = (snowbg() + '<rect x="60" y="640" width="280" height="800" rx="12" fill="#6b4226" stroke="#111" stroke-width="10"/>' + txt(200, 720, "MEIN ZIMMER", 38, "#fff") +
               fig(ich2("i14", "shy", arm=("down", "down")), 200, 1500, 0.9) + zahl("z14", 200, ZY(1500, .9) + 20, 19, .7, "") +
@@ -101,7 +101,7 @@ S["KOENIG"] = (kueche() + fig(ich2("i15", "grin", arm=("up", "up"), head_acc=CRO
                fig(oma_("o15", "laugh", arm=("down", "front")), 830, 1850, 1.2) + blech(840, 1180, .6, 6) +
                sign("kk", 540, 560, 960, 170, ["KRÜMEL-KÖNIG"], col="#ffd166", size=100, vis=False, rot=-3))
 S["FRAGE"] = (kueche() + fig(oma_("o16", "happy", arm=("down", "front")), 230, 1880, .95) + fig(ich2("i16", "panic", arm=("up", "up")), 850, 1880, .95) + blech(540, 1300, .6, 6) +
-              sign("fr", 540, 820, 940, 330, ["WIE VIELE PLÄTZCHEN", "HEUTE GEGESSEN?"], col="#fff", size=84))
+              sign("fr", 540, 820, 940, 330, ["WIE VIELE PLÄTZCHEN", "HEUTE GEGESSEN?"], col="#fff", size=70))
 S["CTA"] = (kueche() + fig(ich2("i17", "grin", arm=("up", "front")), 540, 2050, 1.6) + sign("cta", 540, 760, 1040, 300, ["FOLG MIR UND SCHREIB", "„TEIL 2“ IN DIE KOMMENTARE,", "DANN KOMMT DIE FORTSETZUNG!"], col="#ffd166", size=54))
 
 # ---------- Zeitplan ----------
@@ -113,8 +113,8 @@ cut(c1, 540, 1500, 1.2); cam(c1 + .05, 540, 1450, 1.0, 1.4, "power1.out"); FX +=
 tv = w("s1", "vierten") - .1; J.append(f'tl.set("#z0w", {{ opacity: 0 }}, {F(tv)}); tl.set("#z0r", {{ opacity: 1 }}, {F(tv)});'); FX += [("klong", tv, .6, .6)]; shake(tv, 8, 14)
 for k in range(10): J.append(f'tl.fromTo("#rk{k}", {{ y: 0, opacity: 1 }}, {{ y: 900, opacity: 1, duration: 1.1, ease: "power1.in", repeat: 2, immediateRender: false }}, {F(tv + .1 + k * .13)});')
 # s2
-t2 = t["s2"]; cut(t2, 270, 1000, 1.45); FX += [("whoosh", t2, .3, .4), ("hit", w("s2", "siebzehn") + .2, .4, .4)]
-tom = w("s2", "Meine") - .15; cut(tom, 810, 1000, 1.45); FX += [("swoosh", tom, .4, .4), ("chime", w("s2", "drei"), .4, .5)]
+t2 = t["s2"]; cut(t2, 270, 900, 1.3); FX += [("whoosh", t2, .3, .4), ("hit", w("s2", "siebzehn") + .2, .4, .4)]
+tom = w("s2", "Meine") - .15; cut(tom, 810, 900, 1.3); FX += [("swoosh", tom, .4, .4), ("chime", w("s2", "drei"), .4, .5)]
 cut(w("s2", "drei") + .7, 540, 960, 1.0)
 # s3 Oma zählt
 t3 = t["s3"]; cut(t3, 400, 1350, 1.1); cam(t3 + .05, 400, 1300, 1.3, 2.5, "none"); FX += [("whoosh", t3, .3, .4)]
@@ -122,7 +122,7 @@ J.append('tl.set("#zb", { opacity: 0 }, 0);'); tzb = w("s3", "zählt") - .1; pop
 tbr = w("s3", "Brille") - .3; hide("#zb", tbr - .05, .05); cut(tbr, 270, 1050, 1.6); FX += [("tick", tbr, .35, .5)]
 # s4 nachts
 t4 = t["s4"]; cut(t4, 450, 1400, 1.1); FX += [("whoosh", t4, .3, .4)]
-J.append('tl.set("#vb", { opacity: 0 }, 0); tl.set("#nm1", { opacity: 0 }, 0);'); tvb = w("s4", "Direkt") - .1; pop("#vb", tvb, .3, "50% 50%"); cut(tvb, 640, 1300, 1.35); FX += [("boing", tvb, .4, .3)]
+J.append('tl.set("#vb", { opacity: 0 }, 0); tl.set("#nm1", { opacity: 0 }, 0);'); tvb = w("s4", "Direkt") - .1; pop("#vb", tvb, .3, "50% 50%"); cut(tvb, 540, 1300, 1.15); FX += [("boing", tvb, .4, .3)]
 tdk = w("s4", "Dunkeln") - .3; hide("#vb", tdk, .1); cut(tdk, 300, 1250, 1.3); FX += [("tick", tdk, .3, .5)]
 # s5 Ben
 t5 = t["s5"]; cut(t5, 540, 1150, 1.1); FX += [("whoosh", t5, .3, .4)]
@@ -138,16 +138,16 @@ t8 = t["s8"]; cut(t8, 540, 1150, 1.1); FX += [("whoosh", t8, .3, .4)]
 J.append('tl.set("#j30", { opacity: 0 }, 0);'); tj3 = w("s8", "dreißig") - .15; pop("#j30", tj3, .3, "50% 50%"); cut(tj3, 540, 1300, 1.2); FX += [("hit", tj3 + .1, .7, .6), ("chime", tj3 + .1, .4, .5)]
 # s9 schleiche
 t9 = t["s9"]; cut(t9, 400, 1300, 1.0); FX += [("whoosh", t9, .3, .4)]
-tsl = w("s9", "schleiche") - .1; cut(tsl, 300, 1350, 1.25); FX += [("tick", tsl, .35, .5)]
-tne = w("s9", "Nur") - .35; pop("#nm1", tne, .3, "50% 50%"); cut(tne, 640, 1250, 1.3); FX += [("boing", tne, .4, .3)]
+tsl = w("s9", "schleiche") - .1; cut(tsl, 400, 1350, 1.1); FX += [("tick", tsl, .35, .5)]
+tne = w("s9", "Nur") - .35; pop("#nm1", tne, .3, "50% 50%"); cut(tne, 540, 1300, 1.1); FX += [("boing", tne, .4, .3)]
 # s10 Zähler 17 -> 19
 t10 = t["s10"]; hide("#nm1", t10 - .1, .05); cut(t10, 240, 1100, 1.3); FX += [("whoosh", t10, .3, .4)]
 for n_, wd_, prev in ((17, "Siebzehn", "17"), (18, "Achtzehn", "17"), (19, "Neunzehn", "18")):
     tt = w("s10", wd_) - .05; settext("z4-t", tt, str(n_), prev); FX += [("tick", tt, .5, .5)]
-tbk = w("s10", "blinkt") - .1; cut(tbk, 240, 1000, 1.5); FX += [("hit", tbk, .6, .5)]; shake(tbk, 8, 12)
+tbk = w("s10", "leuchtet") - .1; cut(tbk, 240, 1000, 1.5); FX += [("hit", tbk, .6, .5)]; shake(tbk, 8, 12)
 # s11 Spur
 t11 = t["s11"]; cut(t11, 540, 1350, 1.0); FX += [("whoosh", t11, .3, .4)]
-J.append('tl.set("#sp", { opacity: 0 }, 0);'); tsp = w("s11", "Spur") - .1; pop("#sp", tsp, .3, "50% 50%"); cut(tsp, 400, 1350, 1.3); FX += [("hit", tsp + .1, .7, .6)]
+J.append('tl.set("#sp", { opacity: 0 }, 0);'); tsp = w("s11", "Spur") - .1; pop("#sp", tsp, .3, "50% 50%"); cut(tsp, 540, 1350, 1.15); FX += [("hit", tsp + .1, .7, .6)]
 tkr = w("s11", "Krümel") - .05; cam(tkr, 540, 1400, 1.3, w("s11", "Zimmer") - tkr, "power1.inOut")
 tzi = w("s11", "Zimmer") - .1; cut(tzi, 800, 1250, 1.5); FX += [("riser", tzi, .3, 1.0)]
 # s12 Tür
@@ -155,17 +155,17 @@ t12 = t["s12"]; cut(t12, 540, 1000, 1.0); FX += [("wirbel", t12 - .1, .5, 1.5)]
 J.append('tl.set("#an", { opacity: 0 }, 0);'); tan = w("s12", "angelehnt") - .25; pop("#an", tan, .3, "50% 50%"); cut(tan, 540, 1000, 1.7); FX += [("hit", tan + .1, .9, .8)]; shake(tan + .1, 8, 14)
 J.append(f'tl.to("#augen", {{ opacity: 1, duration: .1 }}, {F(tan + .5)});'); FX += [("blips", tan + .5, .3, .4)]
 # s13 Zettel
-t13 = t["s13"]; cut(t13, 540, 1250, 1.0); cam(t13 + .05, 540, 1250, 1.2, 2.0, "none"); FX += [("whoosh", t13, .3, .4)]
-J.append('tl.set("#n19", { opacity: 0 }, 0);'); tn19 = w("s13", "Neunzehn") - .15; pop("#n19", tn19, .3, "50% 50%"); cut(tn19, 700, 1150, 1.3); FX += [("hit", tn19 + .1, .8, .7)]; shake(tn19 + .1, 8, 14)
+t13 = t["s13"]; cut(t13, 540, 1250, 1.0); FX += [("whoosh", t13, .3, .4)]
+J.append('tl.set("#n19", { opacity: 0 }, 0);'); tn19 = w("s13", "Neunzehn") - .15; pop("#n19", tn19, .3, "50% 50%"); cut(tn19, 540, 1200, 1.0); FX += [("hit", tn19 + .1, .8, .7)]; shake(tn19 + .1, 8, 14)
 # s14 Stadt vor der Tür
 t14 = t["s14"]; cut(t14, 540, 1300, 1.0); cam(t14 + .05, 460, 1250, 1.2, 2.5, "none"); FX += [("whoosh", t14, .3, .4)]
 tzg = w("s14", "zeigen") - .1; cut(tzg, 220, 1150, 1.6); FX += [("pop", tzg, .45, .3)]
 # s15 König
 t15 = t["s15"]; cut(t15, 400, 1250, 1.1); FX += [("whoosh", t15, .3, .4)]
 J.append('tl.set("#kk", { opacity: 0 }, 0);'); tkk = w("s15", "Krümel", 1) - .1; pop("#kk", tkk, .3, "50% 50%"); cut(tkk, 540, 1000, 1.15); FX += [("chime", tkk, .5, .6), ("hit", tkk + .1, .6, .5)]
-tnb = w("s15", "Nachschub") - .3; cut(tnb, 830, 1300, 1.4); FX += [("boing", tnb, .4, .3)]
+tnb = w("s15", "neue") - .3; cut(tnb, 830, 1300, 1.4); FX += [("boing", tnb, .4, .3)]
 # s16 Frage
-t16 = t["s16"]; cut(t16, 540, 1000, 1.1); cam(t16 + .05, 540, 1000, 1.25, 1.5, "none"); FX += [("whoosh", t16, .3, .4)]
+t16 = t["s16"]; cut(t16, 540, 1000, 1.0); cam(t16 + .05, 540, 1000, 1.05, 1.5, "none"); FX += [("whoosh", t16, .3, .4)]
 J.append(f'tl.to("#fr-in", {{ scale: 1.05, transformOrigin: "50% 50%", duration: .3, yoyo: true, repeat: 5 }}, {F(t16 + .2)});')
 # s17 CTA
 t17 = t["s17"]; cut(t17, 540, 960, 1.0); FX += [("whoosh", t17, .3, .4)]
@@ -188,8 +188,8 @@ _h = open("compositions/welt.html", encoding="utf-8").read()
 _h = _h.replace("padding:14px 40px;font:900 96px/1 Inter", "padding:14px 30px;white-space:nowrap;font:900 84px/1 Inter")
 open("compositions/welt.html", "w", encoding="utf-8").write(_h)
 
-CAPTOP = {"SPLIT": 1560, "RIESEL": 1560, "ZAEHL": 1180, "NACHT": 1180, "BEN": 1180, "KRAUSE": 1180, "BM": 1180, "OMA3": 1180, "SPUR": 1180, "TUER": 1650, "ZETTEL": 1180, "STADT": 1180, "KOENIG": 1180,
-          "FRAGE": 1100, "CTA": 1040, "LOOP": 1440}
+CAPTOP = {"SPLIT": 1560, "RIESEL": 1560, "ZAEHL": 1560, "NACHT": 1560, "BEN": 1560, "KRAUSE": 1560, "BM": 1560, "OMA3": 1560, "SPUR": 1560, "TUER": 1650, "ZETTEL": 1560, "STADT": 1560, "KOENIG": 1560,
+          "FRAGE": 1180, "CTA": 1040, "LOOP": 1440}
 import re as _re
 _c = open("compositions/caps.html", encoding="utf-8").read()
 def _top(t0):
