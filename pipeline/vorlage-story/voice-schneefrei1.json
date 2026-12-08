@@ -15,7 +15,7 @@
      "In dieser Stadt gibt es ab zehn Zentimetern Schnee schulfrei. Der Zähler hängt überm Rathaus. Gerade: neun."
     ]
    ],
-   "tail": 0.8
+   "tail": 0.6
   },
   {
    "id": "s2",
@@ -25,7 +25,7 @@
      "Ich: neun Zentimeter vor meiner Tür. Herr Krause: null. Er schippt."
     ]
    ],
-   "tail": 1.0
+   "tail": 0.45
   },
   {
    "id": "s3",
@@ -35,7 +35,7 @@
      "Krause ist Hausmeister. Er schippt, kaum fällt eine Flocke. Schule fällt nie aus, sagt er."
     ]
    ],
-   "tail": 0.9
+   "tail": 0.45
   },
   {
    "id": "s4",
@@ -45,7 +45,7 @@
      "Mein Kumpel Ben hat sieben. Er betet nachts um drei Zentimeter mehr."
     ]
    ],
-   "tail": 0.9
+   "tail": 0.45
   },
   {
    "id": "s5",
@@ -55,7 +55,7 @@
      "Oma hat vier. Früher ist sie bei zwanzig Zentimetern zur Schule gelaufen. Bergauf."
     ]
    ],
-   "tail": 1.0
+   "tail": 0.45
   },
   {
    "id": "s6",
@@ -65,7 +65,7 @@
      "Und ich habe ein Geheimnis. Morgen schreiben wir Mathe, und ich habe nichts gelernt. Mir fehlt ein Zentimeter."
     ]
    ],
-   "tail": 1.0
+   "tail": 0.45
   },
   {
    "id": "s7",
@@ -75,7 +75,7 @@
      "Um Mitternacht schleiche ich zum Schulhof und schaufle heimlich Schnee dazu."
     ]
    ],
-   "tail": 1.0
+   "tail": 0.45
   },
   {
    "id": "s8",
@@ -85,7 +85,7 @@
      "Neun Komma zwei. Neun Komma sechs. Neun Komma acht. Zehn Komma null!"
     ]
    ],
-   "tail": 1.0
+   "tail": 0.45
   },
   {
    "id": "s9",
@@ -95,7 +95,7 @@
      "Schulfrei! Morgen kein Mathe! Ich tanze durch den Schnee."
     ]
    ],
-   "tail": 1.0
+   "tail": 0.45
   },
   {
    "id": "s10",
@@ -105,7 +105,7 @@
      "Da kratzt es hinter mir. Herr Krause. Mit Schaufel. Mitten in der Nacht."
     ]
    ],
-   "tail": 0.9
+   "tail": 0.45
   },
   {
    "id": "s11",
@@ -115,7 +115,7 @@
      "Er schippt direkt nach mir. Der Zähler zeigt zehn Komma null. Krause zählt: neun Komma neun neun."
     ]
    ],
-   "tail": 1.0
+   "tail": 0.45
   },
   {
    "id": "s12",
@@ -125,7 +125,7 @@
      "Schule bleibt offen. Krause hält meine Schaufel hoch. Darauf steht mein Name."
     ]
    ],
-   "tail": 1.0
+   "tail": 0.45
   },
   {
    "id": "s13",
@@ -135,7 +135,7 @@
      "Er flüstert: Morgen um sechs. Schulhof. Bring die Schaufel mit. Was hat er vor?"
     ]
    ],
-   "tail": 1.2
+   "tail": 0.9
   },
   {
    "id": "s14",
@@ -145,7 +145,7 @@
      "Wie viele Zentimeter bräuchtest du, damit die Schule ausfällt?"
     ]
    ],
-   "tail": 1.4
+   "tail": 1.1
   },
   {
    "id": "s15",
@@ -155,7 +155,7 @@
      "Folg mir und schreib Teil zwei in die Kommentare, dann kommt die Fortsetzung!"
     ]
    ],
-   "tail": 2.0
+   "tail": 1.5
   }
  ]
 }

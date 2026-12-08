@@ -30,7 +30,7 @@ def rathaus(uid, val, hot=False, night=False):
           '<path d="M140 706 L540 520 L940 706 Z" fill="#9c4f1f" stroke="#111" stroke-width="8" stroke-linejoin="round"/><path d="M240 690 L540 556 L840 690 Z" fill="#fff" opacity=".9"/>'
           '<rect x="450" y="880" width="180" height="220" rx="10" fill="#6b4226" stroke="#111" stroke-width="6"/>' +
           '<rect x="340" y="480" width="26" height="60" fill="#555"/><rect x="714" y="480" width="26" height="60" fill="#555"/>')
-    g += cmz(uid, 540, 360, val, 1.55, hot) + txt_(540, 190, "SCHNEE-ZÄHLER", 44, "#fff")
+    g += cmz(uid, 540, 400, val, 1.5, hot)
     if night: g += '<rect width="1080" height="1920" fill="#000814" opacity=".4"/>'
     return g
 def yard(night=False):
@@ -64,7 +64,7 @@ S["OMA"] = (snowbg() + '<path d="M0 1500 L1080 900 V1100 H0 Z" fill="#fff" strok
 # --- s6 Schwäche: Mathe
 S["SCHW"] = (room_bg("#ffe8d6", "#c8a27c") + '<rect x="120" y="1450" width="840" height="470" fill="#8d6e63" stroke="#111" stroke-width="10"/><rect x="330" y="1360" width="420" height="120" fill="#fff" stroke="#111" stroke-width="6"/>' +
              fig(ich_("i6", "panic", arm=("up", "up")), 540, 1500, 1.25) + cmz("z6", 540, ZY(1500, 1.25) - 10, "9 cm", .85) +
-             sign("ma", 800, 560, 540, 190, ["MATHE", "8:00"], col="#e63946", fg="#fff", size=62, vis=False, rot=5, ) + sign("nl", 250, 1020, 420, 150, ["NICHTS", "GELERNT"], col="#fff", size=44, vis=False, rot=-4))
+             sign("ma", 880, 900, 380, 190, ["MATHE", "8:00"], col="#e63946", fg="#fff", size=62, vis=False, rot=5, ) + sign("nl", 200, 760, 380, 150, ["NICHTS", "GELERNT"], col="#fff", size=44, vis=False, rot=-4))
 # --- s7 Schleichen zum Schulhof (Nacht)
 S["SCHL"] = (yard(night=True) + mound(800, 1560, 1.0) + fig(ich_("i7", "determined", arm=("front", "down"), extra=SHOVEL), 380, 1850, 1.35) + cmz("z7", 380, ZY(1850, 1.35) + 20, "9 cm", .8) +
              sign("hl", 700, 760, 700, 170, ["HEIMLICH 🤫"], col="#fff", size=84, vis=False, rot=-3))
@@ -78,10 +78,10 @@ S["HINTER"] = (yard(night=True) + fig(ich_("i10", "panic", arm=("up", "up")), 25
                sign("kr", 540, 640, 700, 170, ["KRATZ KRATZ"], col="#fff", size=80, vis=False, rot=-4))
 # --- s11 Twist: 10,0 vs 9,99
 S["TWIST"] = (rathaus("r11", "10,0 cm", hot=True, night=True) + fig(krause_("k11", "smug", arm=("up", "front"), extra=SHOVEL), 250, 1900, 1.4) +
-              bubble("b11", ["9,99 CM!"], 770, 1250, 540, tail=(-1, 1), size=92) + sign("zn", 800, 1560, 480, 140, ["ZÄHLT NICHT"], col="#e63946", fg="#fff", size=50, vis=False, rot=4))
+              bubble("b11", ["9,99 CM!"], 700, 1250, 520, tail=(-1, 1), size=92) + sign("zn", 720, 1560, 440, 140, ["ZÄHLT NICHT"], col="#e63946", fg="#fff", size=50, vis=False, rot=4))
 # --- s12 Schule offen, Schaufel mit Namen
 kids = "".join(fig(tiny(f"c{k}", k + 1, "shock", ("down", "down")), 130 + k * 190, 1600 - (k % 2) * 40, .6) for k in range(5))
-S["OFFEN"] = (yard() + kids + fig(krause_("k12", "smug", arm=("up", "front"), extra=shovel_name("ICH")), 780, 1900, 1.5) + fig(ich_("i12", "panic", arm=("down", "down")), 230, 1900, 1.2) +
+S["OFFEN"] = (yard() + kids + fig(krause_("k12", "smug", arm=("up", "front"), extra=shovel_name("ICH")), 700, 1900, 1.5) + fig(ich_("i12", "panic", arm=("down", "down")), 230, 1900, 1.2) +
               sign("so", 540, 560, 900, 190, ["SCHULE OFFEN"], col="#e63946", fg="#fff", size=110, vis=False, rot=-3) + sign("nm", 540, 900, 560, 150, ["MEIN NAME!"], col="#fff", size=70, vis=False, rot=3))
 # --- s13 Flüstern
 S["FLUE"] = (snowbg(night=True) + fig(krause_("k13", "smug", arm=("down", "front"), extra=SHOVEL), 700, 1900, 1.6) + fig(ich_("i13", "panic", arm=("down", "down")), 200, 1900, 1.0) +
@@ -120,20 +120,20 @@ tbg = w("s5", "Bergauf") - .15; hide("#zw", tbg - .05, .05); pop("#bg", tbg, .3,
 # s6 Schwäche
 t6 = t["s6"]; cut(t6, 540, 1250, 1.0); FX += [("whoosh", t6, .3, .4)]
 J.append('tl.set("#ma", { opacity: 0 }, 0); tl.set("#nl", { opacity: 0 }, 0);')
-tge = w("s6", "Geheimnis") - .1; cam(tge, 540, 1150, 1.2, 1.4, "none"); FX += [("riser", tge, .3, 1.0)]
-tma = w("s6", "Mathe") - .15; pop("#ma", tma, .3, "50% 50%"); cut(tma, 700, 1000, 1.2); FX += [("hit", tma + .1, .7, .6)]; shake(tma + .1, 8, 12)
-tni = w("s6", "nichts") - .15; hide("#ma", tni - .05, .05); pop("#nl", tni, .3, "50% 50%"); cut(tni, 400, 1100, 1.3); FX += [("boing", tni, .4, .3)]
+tge = w("s6", "Geheimnis") - .1; cam(tge, 540, 1100, 1.08, 1.4, "none"); FX += [("riser", tge, .3, 1.0)]
+tma = w("s6", "Mathe") - .15; pop("#ma", tma, .3, "50% 50%"); cut(tma, 700, 1000, 1.15); FX += [("hit", tma + .1, .7, .6)]; shake(tma + .1, 8, 12)
+tni = w("s6", "nichts") - .15; hide("#ma", tni - .05, .05); pop("#nl", tni, .3, "50% 50%"); cut(tni, 400, 900, 1.2); FX += [("boing", tni, .4, .3)]
 tfe = w("s6", "fehlt") - .1; hide("#nl", tfe - .05, .05); cut(tfe, 540, 1050, 1.5); FX += [("tick", tfe, .4, .5)]; expr("i6", "panic", "hope", tfe)
 # s7 Schleichen
 t7 = t["s7"]; cut(t7, 400, 1300, 1.0); FX += [("whoosh", t7, .3, .4)]
 J.append(f'tl.fromTo("#i7", {{ x: -200 }}, {{ x: 0, duration: 2.0, ease: "none", immediateRender: false }}, {F(t7)});')
 J.append('tl.set("#hl", { opacity: 0 }, 0);'); thl = w("s7", "heimlich") - .15; pop("#hl", thl, .3, "50% 50%"); cut(thl, 600, 1250, 1.25); FX += [("tick", thl, .35, .5)]
 # s8 Zähler
-t8 = t["s8"]; cut(t8, 540, 600, 1.1); FX += [("whoosh", t8, .3, .4)]
+t8 = t["s8"]; cut(t8, 540, 700, 1.0); FX += [("whoosh", t8, .3, .4)]
 for wd_, val, prev in (("zwei", "9,2 cm", "9,0 cm"), ("sechs", "9,6 cm", "9,2 cm"), ("acht", "9,8 cm", "9,6 cm")):
     tt = w("s8", wd_) + .05; settext("r8-t", tt, val, prev); FX += [("tick", tt, .5, .5)]
 tz = w("s8", "Zehn") - .05; settext("r8-t", tz + .5, "10,0 cm", "9,8 cm"); J.append(f'tl.set("#r8-g", {{ opacity: 1 }}, {F(tz + .5)});')
-cut(tz - .1, 540, 520, 1.5); FX += [("hit", tz + .5, .8, .8), ("chime", tz + .5, .5, .6)]; shake(tz + .5, 8, 12)
+cut(tz - .1, 540, 700, 1.0); FX += [("hit", tz + .5, .8, .8), ("chime", tz + .5, .5, .6)]; shake(tz + .5, 8, 12)
 J.append(f'tl.to("#r8-in", {{ scale: 1.1, transformOrigin: "50% 50%", duration: .2, yoyo: true, repeat: 5 }}, {F(tz + .6)});')
 # s9 Jubel
 t9 = t["s9"]; cut(t9, 540, 1250, 1.0); FX += [("whoosh", t9, .3, .4)]
@@ -149,14 +149,14 @@ tsh = w("s10", "Schaufel") - .1; cut(tsh, 900, 1400, 1.5); FX += [("tick", tsh, 
 # s11 Twist
 t11 = t["s11"]; cut(t11, 540, 1300, 1.0); FX += [("whoosh", t11, .3, .4)]
 J.append('tl.set("#b11", { opacity: 0 }, 0); tl.set("#zn", { opacity: 0 }, 0);')
-tzz = w("s11", "zehn") - .1; cut(tzz, 540, 560, 1.4); FX += [("chime", tzz, .4, .5)]
-tkz2 = w("s11", "Krause") - .1; pop("#b11", tkz2 + .2, .3, "50% 50%"); cut(tkz2, 560, 1200, 1.1); FX += [("pop", tkz2 + .2, .45, .3)]
-tn9 = w("s11", "neun", 2) - .15; cut(tn9, 560, 1100, 1.3); FX += [("klong", tn9, .6, .6)]; shake(tn9, 8, 12); pop("#zn", tn9 + .1, .3, "50% 50%")
+tzz = w("s11", "zehn") - .1; cut(tzz, 540, 700, 1.0); FX += [("chime", tzz, .4, .5)]
+tkz2 = w("s11", "Krause") - .1; pop("#b11", tkz2 + .2, .3, "50% 50%"); cut(tkz2, 540, 1200, 1.0); FX += [("pop", tkz2 + .2, .45, .3)]
+tn9 = w("s11", "neun", 2) - .15; cut(tn9, 540, 1100, 1.05); FX += [("klong", tn9, .6, .6)]; shake(tn9, 8, 12); pop("#zn", tn9 + .1, .3, "50% 50%")
 # s12 Schule offen
 t12 = t["s12"]; cut(t12, 540, 1000, 1.0); FX += [("whoosh", t12, .3, .4)]
 J.append('tl.set("#so", { opacity: 0 }, 0); tl.set("#nm", { opacity: 0 }, 0);'); pop("#so", t12 + .1, .3, "50% 50%"); FX += [("hit", t12 + .2, .8, .7)]; shake(t12 + .2, 8, 14)
-tks = w("s12", "Krause") - .1; hide("#so", tks - .05, .05); cut(tks, 780, 1250, 1.2); FX += [("swoosh", tks, .4, .4)]
-tnm = w("s12", "Name") - .2; pop("#nm", tnm, .3, "50% 50%"); cut(tnm, 700, 1150, 1.5); FX += [("klong", tnm + .1, .7, .7)]; expr("i12", "panic", "sad", tnm)
+tks = w("s12", "Krause") - .1; hide("#so", tks - .05, .05); cut(tks, 700, 1250, 1.1); FX += [("swoosh", tks, .4, .4)]
+tnm = w("s12", "Name") - .2; pop("#nm", tnm, .3, "50% 50%"); cut(tnm, 560, 1150, 1.1); FX += [("klong", tnm + .1, .7, .7)]; expr("i12", "panic", "sad", tnm)
 # s13 Flüstern
 t13 = t["s13"]; cut(t13, 700, 1250, 1.1); FX += [("whoosh", t13, .3, .4)]
 J.append('tl.set("#b13", { opacity: 0 }, 0);'); tm = w("s13", "Morgen") - .1; pop("#b13", tm, .25, "50% 50%"); cut(tm, 560, 1050, 1.25); FX += [("pop", tm, .45, .3)]
