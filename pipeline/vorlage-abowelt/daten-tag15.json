@@ -1,0 +1,150 @@
+{
+ "ereignis": "Globi schnappt sich INDIEN – „Holt es zurück!“ (Rundflug über die 5 echten Besitzer)",
+ "tag": 15,
+ "datum": "2026-12-08",
+ "land": {
+  "code": "in",
+  "land_de": "INDIEN",
+  "status": "von Globi geschnappt – zurückholen per Kommentar"
+ },
+ "fakten": [
+  {
+   "szene": "s4",
+   "gesprochen": "Hier leben über eine Milliarde vierhundert Millionen Menschen!",
+   "anzeige": "1,4 Mrd. MENSCHEN",
+   "quelle": "UN World Population Prospects 2024: Indien ca. 1,45 Mrd. Einwohner, seit 2023 bevölkerungsreichstes Land"
+  }
+ ],
+ "quellenzeile": "Einwohner: UN WPP 2024 (Indien ca. 1,45 Mrd.) · Karte: svg-maps (CC BY 4.0)",
+ "voice": {
+  "engine": "piper",
+  "model": "omni-mann",
+  "length_scale": 0.92,
+  "sentence_silence": 0.12,
+  "tail": 0.4,
+  "lead": 0.1,
+  "scenes": [
+   {
+    "id": "s1",
+    "groups": [
+     [
+      "Globi hat sich Indien geschnappt! Holt es zurück!",
+      "Globi hat sich Indien geschnappt! Holt es zurück!"
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 0.35
+   },
+   {
+    "id": "s2",
+    "groups": [
+     [
+      "Abonnier und kommentier dein Wunschland – nur Abonnenten bekommen ein Land!",
+      "Abonnier und kommentier dein Wunschland, nur Abonnenten bekommen ein Land!"
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 0.4
+   },
+   {
+    "id": "s3",
+    "groups": [
+     [
+      "Indien, das Land mit den meisten Menschen!",
+      "Indien, das Land mit den meisten Menschen!"
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 0.5
+   },
+   {
+    "id": "s4",
+    "groups": [
+     [
+      "Hier leben über eine Milliarde vierhundert Millionen Menschen!",
+      "Hier leben über eine Milliarde vierhundert Millionen Menschen!"
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 0.5
+   },
+   {
+    "id": "s5",
+    "groups": [
+     [
+      "Mehr Menschen als in jedem anderen Land!",
+      "Mehr Menschen als in jedem anderen Land!"
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 0.5
+   },
+   {
+    "id": "s6",
+    "groups": [
+     [
+      "Wer holt es sich zurück?",
+      "Wer holt es sich zurück?"
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 0.4
+   },
+   {
+    "id": "s7",
+    "groups": [
+     [
+      "Und Indien geht an …",
+      "Und Indien geht an …"
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 1.6
+   },
+   {
+    "id": "s8",
+    "groups": [
+     [
+      "Kanada gehört Finny, Brasilien Fabertrans, Deutschland Låki, die USA Liam, Australien Laith.",
+      "Kanada gehört Finny, Brasilien Fabertrans, Deutschland Loki, die USA, Liam, Australien, Lais."
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 0.5
+   },
+   {
+    "id": "s9",
+    "groups": [
+     [
+      "Japan, Neuseeland, Spanien, Ägypten, Frankreich, Mexiko und Italien sind noch frei. Russland hat Globi!",
+      "Japan, Neuseeland, Spanien, Ägypten, Frankreich, Mexiko und Italien sind noch frei. Russland hat Globi!"
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 0.6
+   },
+   {
+    "id": "s10",
+    "groups": [
+     [
+      "5 von 195 vergeben. Noch 190 Länder frei!",
+      "Fünf von hundertfünfundneunzig vergeben. Noch hundertneunzig Länder frei!"
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 0.6
+   },
+   {
+    "id": "s11",
+    "groups": [
+     [
+      "Holt Indien zurück! Abonnier und kommentier dein Wunschland, nur Abonnenten bekommen ein Land!",
+      "Holt Indien zurück! Abonnier und kommentier dein Wunschland, nur Abonnenten bekommen ein Land!"
+     ]
+    ],
+    "lead": 0.1,
+    "tail": 1.5
+   }
+  ]
+ }
+}
