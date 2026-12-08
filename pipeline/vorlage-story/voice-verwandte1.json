@@ -1,0 +1,131 @@
+{
+ "engine": "piper",
+ "model": "omni-mann",
+ "length_scale": 0.9,
+ "speed": 1.1,
+ "sentence_silence": 0.15,
+ "tail": 0.35,
+ "lead": 0.1,
+ "scenes": [
+  {
+   "id": "s1",
+   "groups": [
+    [
+     "In dieser Stadt darf man beim Weihnachtsessen jedem nur drei Fragen stellen. Ab der vierten wird man zum Lautsprecher.",
+     "In dieser Stadt darf man beim Weihnachtsessen jedem nur drei Fragen stellen. Ab der vierten wird man zum Lautsprecher."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s2",
+   "groups": [
+    [
+     "Ich: schon elf Fragen. Mein Cousin: null.",
+     "Ich: schon elf Fragen. Mein Cousin: null."
+    ]
+   ],
+   "tail": 1.0
+  },
+  {
+   "id": "s3",
+   "groups": [
+    [
+     "Tante: Und, Schule? Onkel: Freundin? Opa: Was wirst du mal? Jede Antwort schallt durch den Raum.",
+     "Tante: Und, Schule? Onkel: Freundin? Opa: Was wirst du mal? Jede Antwort schallt durch den Raum."
+    ]
+   ],
+   "tail": 0.9
+  },
+  {
+   "id": "s4",
+   "groups": [
+    [
+     "Ich habe zwei Geheimnisse. Eine Fünf in Mathe. Und eine Freundin, von der keiner weiß.",
+     "Ich habe zwei Geheimnisse. Eine Fünf in Mathe. Und eine Freundin, von der keiner weiß."
+    ]
+   ],
+   "tail": 1.0
+  },
+  {
+   "id": "s5",
+   "groups": [
+    [
+     "Tante: Und, Mathe? Der Lautsprecher dröhnt: Fünf! Alle hören auf zu kauen.",
+     "Tante: Und, Mathe? Der Lautsprecher dröhnt: Fünf! Alle hören auf zu kauen."
+    ]
+   ],
+   "tail": 1.0
+  },
+  {
+   "id": "s6",
+   "groups": [
+    [
+     "Onkel: Und, Freundin? Ich stopfe dem Lautsprecher einen Lebkuchen rein.",
+     "Onkel: Und, Freundin? Ich stopfe dem Lautsprecher einen Lebkuchen rein."
+    ]
+   ],
+   "tail": 1.0
+  },
+  {
+   "id": "s7",
+   "groups": [
+    [
+     "Mein Cousin sitzt daneben und kaut. Null Fragen, seit Stunden. Wie macht der das?",
+     "Mein Cousin sitzt daneben und kaut. Null Fragen, seit Stunden. Wie macht der das?"
+    ]
+   ],
+   "tail": 1.0
+  },
+  {
+   "id": "s8",
+   "groups": [
+    [
+     "Da sehe ich es: Er flüstert jedem zu: Fragt lieber den da, der weiß alles! Seine Fragen sind meine.",
+     "Da sehe ich es: Er flüstert jedem zu: Fragt lieber den da, der weiß alles! Seine Fragen sind meine."
+    ]
+   ],
+   "tail": 1.0
+  },
+  {
+   "id": "s9",
+   "groups": [
+    [
+     "Da steht Oma auf und räuspert sich. Frage zwölf: Und, Schatz, wie heißt sie denn?",
+     "Da steht Oma auf und räuspert sich. Frage zwölf: Und, Schatz, wie heißt sie denn?"
+    ]
+   ],
+   "tail": 1.0
+  },
+  {
+   "id": "s10",
+   "groups": [
+    [
+     "Der Lautsprecher holt tief Luft und sagt: Sie heißt",
+     "Der Lautsprecher holt tief Luft und sagt: Sie heißt"
+    ]
+   ],
+   "tail": 1.2
+  },
+  {
+   "id": "s11",
+   "groups": [
+    [
+     "Welche Frage nervt dich beim Weihnachtsessen am meisten?",
+     "Welche Frage nervt dich beim Weihnachtsessen am meisten?"
+    ]
+   ],
+   "tail": 1.4
+  },
+  {
+   "id": "s12",
+   "groups": [
+    [
+     "Folg mir und schreib Teil zwei in die Kommentare, dann kommt die Fortsetzung!",
+     "Folg mir und schreib Teil zwei in die Kommentare, dann kommt die Fortsetzung!"
+    ]
+   ],
+   "tail": 2.0
+  }
+ ]
+}

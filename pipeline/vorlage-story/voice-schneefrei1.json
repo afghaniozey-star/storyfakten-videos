@@ -1,0 +1,161 @@
+{
+ "engine": "piper",
+ "model": "omni-mann",
+ "length_scale": 0.9,
+ "speed": 1.1,
+ "sentence_silence": 0.15,
+ "tail": 0.35,
+ "lead": 0.1,
+ "scenes": [
+  {
+   "id": "s1",
+   "groups": [
+    [
+     "In dieser Stadt gibt es ab zehn Zentimetern Schnee schulfrei. Der Zähler hängt überm Rathaus. Gerade: neun.",
+     "In dieser Stadt gibt es ab zehn Zentimetern Schnee schulfrei. Der Zähler hängt überm Rathaus. Gerade: neun."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s2",
+   "groups": [
+    [
+     "Ich: neun Zentimeter vor meiner Tür. Herr Krause: null. Er schippt.",
+     "Ich: neun Zentimeter vor meiner Tür. Herr Krause: null. Er schippt."
+    ]
+   ],
+   "tail": 1.0
+  },
+  {
+   "id": "s3",
+   "groups": [
+    [
+     "Krause ist Hausmeister. Er schippt, kaum fällt eine Flocke. Schule fällt nie aus, sagt er.",
+     "Krause ist Hausmeister. Er schippt, kaum fällt eine Flocke. Schule fällt nie aus, sagt er."
+    ]
+   ],
+   "tail": 0.9
+  },
+  {
+   "id": "s4",
+   "groups": [
+    [
+     "Mein Kumpel Ben hat sieben. Er betet nachts um drei Zentimeter mehr.",
+     "Mein Kumpel Ben hat sieben. Er betet nachts um drei Zentimeter mehr."
+    ]
+   ],
+   "tail": 0.9
+  },
+  {
+   "id": "s5",
+   "groups": [
+    [
+     "Oma hat vier. Früher ist sie bei zwanzig Zentimetern zur Schule gelaufen. Bergauf.",
+     "Oma hat vier. Früher ist sie bei zwanzig Zentimetern zur Schule gelaufen. Bergauf."
+    ]
+   ],
+   "tail": 1.0
+  },
+  {
+   "id": "s6",
+   "groups": [
+    [
+     "Und ich habe ein Geheimnis. Morgen schreiben wir Mathe, und ich habe nichts gelernt. Mir fehlt ein Zentimeter.",
+     "Und ich habe ein Geheimnis. Morgen schreiben wir Mathe, und ich habe nichts gelernt. Mir fehlt ein Zentimeter."
+    ]
+   ],
+   "tail": 1.0
+  },
+  {
+   "id": "s7",
+   "groups": [
+    [
+     "Um Mitternacht schleiche ich zum Schulhof und schaufle heimlich Schnee dazu.",
+     "Um Mitternacht schleiche ich zum Schulhof und schaufle heimlich Schnee dazu."
+    ]
+   ],
+   "tail": 1.0
+  },
+  {
+   "id": "s8",
+   "groups": [
+    [
+     "Neun Komma zwei. Neun Komma sechs. Neun Komma acht. Zehn Komma null!",
+     "Neun Komma zwei. Neun Komma sechs. Neun Komma acht. Zehn Komma null!"
+    ]
+   ],
+   "tail": 1.0
+  },
+  {
+   "id": "s9",
+   "groups": [
+    [
+     "Schulfrei! Morgen kein Mathe! Ich tanze durch den Schnee.",
+     "Schulfrei! Morgen kein Mathe! Ich tanze durch den Schnee."
+    ]
+   ],
+   "tail": 1.0
+  },
+  {
+   "id": "s10",
+   "groups": [
+    [
+     "Da kratzt es hinter mir. Herr Krause. Mit Schaufel. Mitten in der Nacht.",
+     "Da kratzt es hinter mir. Herr Krause. Mit Schaufel. Mitten in der Nacht."
+    ]
+   ],
+   "tail": 0.9
+  },
+  {
+   "id": "s11",
+   "groups": [
+    [
+     "Er schippt direkt nach mir. Der Zähler zeigt zehn Komma null. Krause zählt: neun Komma neun neun.",
+     "Er schippt direkt nach mir. Der Zähler zeigt zehn Komma null. Krause zählt: neun Komma neun neun."
+    ]
+   ],
+   "tail": 1.0
+  },
+  {
+   "id": "s12",
+   "groups": [
+    [
+     "Schule bleibt offen. Krause hält meine Schaufel hoch. Darauf steht mein Name.",
+     "Schule bleibt offen. Krause hält meine Schaufel hoch. Darauf steht mein Name."
+    ]
+   ],
+   "tail": 1.0
+  },
+  {
+   "id": "s13",
+   "groups": [
+    [
+     "Er flüstert: Morgen um sechs. Schulhof. Bring die Schaufel mit. Was hat er vor?",
+     "Er flüstert: Morgen um sechs. Schulhof. Bring die Schaufel mit. Was hat er vor?"
+    ]
+   ],
+   "tail": 1.2
+  },
+  {
+   "id": "s14",
+   "groups": [
+    [
+     "Wie viele Zentimeter bräuchtest du, damit die Schule ausfällt?",
+     "Wie viele Zentimeter bräuchtest du, damit die Schule ausfällt?"
+    ]
+   ],
+   "tail": 1.4
+  },
+  {
+   "id": "s15",
+   "groups": [
+    [
+     "Folg mir und schreib Teil zwei in die Kommentare, dann kommt die Fortsetzung!",
+     "Folg mir und schreib Teil zwei in die Kommentare, dann kommt die Fortsetzung!"
+    ]
+   ],
+   "tail": 2.0
+  }
+ ]
+}
