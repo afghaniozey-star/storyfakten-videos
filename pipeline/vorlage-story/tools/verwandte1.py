@@ -59,10 +59,11 @@ S["REGEL"] = (essen() + fig(ich2("i0", "happy", arm=("up", "up")), 540, 1750, 1.
 # --- Fragen-Szenen (s3): je ein Verwandter rechts, Ich links mit 11 und Lautsprecher
 def frage_set(key, who, bub, tag):
     return (essen() + fig(ich2(f"i{key}", "panic", arm=("down", "down")), 250, 1850, 1.0) + zahl(f"z{key}", 250, ZY(1850, 1.0) - 20, 11, .75, "FRAGEN") + lsp(f"l{key}", 250, SPY(ZY(1850, 1.0) - 20, .75) - 10, .6) +
-            fig(who, 770, 1900, 1.4) + bubble(f"b{key}", bub, 650, 760, 560 if len(bub[0]) > 8 else 460, tail=(1, 1), size=80) + sign(f"t{key}", 770, 1560, 400, 120, [tag], col="#ffd166", size=60))
+            fig(who, 730, 1900, 1.4) + bubble(f"b{key}", bub, 600, 760, 560 if len(bub[0]) > 8 else 460, tail=(1, 1), size=(64 if max(map(len, bub)) > 9 else 80)) + sign(f"t{key}", 730, 1560, 360, 120, [tag], col="#ffd166", size=60))
 S["RT"] = frage_set("RT", tante("ta", "smug"), ["UND,", "SCHULE?"], "TANTE")
 S["RO"] = frage_set("RO", onkel("on", "smug"), ["FREUNDIN?"], "ONKEL")
 S["RP"] = frage_set("RP", opa("op", "smug"), ["WAS WIRST", "DU MAL?"], "OPA")
+S["RQ"] = frage_set("RQ", opa("oq", "smug"), ["UND NACH DER", "SCHULE?"], "OPA")
 # --- s4 Geheimnisse
 S["SCHW"] = (essen() + fig(ich2("i4", "panic", arm=("up", "up")), 540, 1650, 1.35) + zahl("z4", 540, ZY(1650, 1.35) - 10, 11, .85, "FRAGEN") + lsp("l4", 540, SPY(ZY(1650, 1.35) - 10, .85) - 10, .7) +
              sign("g5", 240, 1000, 440, 170, ["FÜNF IN", "MATHE"], col="#e63946", fg="#fff", size=56, vis=False, rot=-6) + sign("gf", 850, 1000, 400, 170, ["FREUNDIN", "♥"], col="#ff8fab", size=56, vis=False, rot=6))
@@ -72,7 +73,7 @@ S["MATHE"] = (essen() + crowd + fig(ich2("i5", "panic", arm=("down", "down")), 2
               fig(tante("ta5", "smug"), 800, 1900, 1.4) + bubble("b5", ["UND,", "MATHE?"], 700, 800, 460, tail=(1, 1), size=80) + sign("f5", 540, 560, 860, 300, ["FÜNF!!"], col="#e63946", fg="#fff", size=170, vis=False, rot=-4))
 # --- s6 Lebkuchen in den Lautsprecher
 S["LEB"] = (essen() + fig(ich2("i6", "determined", arm=("front", "up")), 300, 1900, 1.3) + zahl("z6", 300, ZY(1900, 1.3) - 10, 11, .8, "FRAGEN") + lsp("l6", 300, SPY(ZY(1900, 1.3) - 10, .8) - 10, .7) +
-            lebkuchen("lk", 520, 1250, 1.0) + fig(onkel("on6", "smug"), 850, 1900, 1.3) + bubble("b6", ["FREUNDIN?"], 760, 780, 460, tail=(1, 1), size=76) + sign("mm", 300, 330, 520, 130, ["MMPF!"], col="#fff", size=80, vis=False, rot=-4))
+            lebkuchen("lk", 520, 1250, 1.0) + fig(onkel("on6", "smug"), 850, 1900, 1.3) + bubble("b6", ["FREUNDIN?"], 700, 780, 460, tail=(1, 1), size=76) + sign("mm", 300, 600, 520, 130, ["MMPF!"], col="#fff", size=80, vis=False, rot=-4))
 # --- s7 Cousin kaut
 S["COUSIN"] = (essen() + fig(cousin("c7", "smug", arm=("up", "front")), 540, 1850, 1.5) + zahl("z7", 540, ZY(1850, 1.5) + 30, 0, .9, "FRAGEN") +
                sign("n0", 540, 560, 760, 170, ["0 FRAGEN"], col="#2dc653", fg="#111", size=100, vis=False, rot=3))
@@ -105,29 +106,33 @@ t2 = t["s2"]; cut(t2, 270, 900, 1.3); FX += [("whoosh", t2, .3, .4), ("hit", w("
 tco = w("s2", "Mein") - .15; cut(tco, 810, 900, 1.3); FX += [("swoosh", tco, .4, .4), ("chime", w("s2", "null"), .4, .5)]
 cut(w("s2", "null") + .7, 540, 960, 1.0)
 # s3 drei Verwandte
-t3 = t["s3"]; cut(t3, 560, 1150, 1.1); FX += [("whoosh", t3, .3, .4)]
+t3 = t["s3"]; cut(t3, 560, 1150, 1.0); FX += [("whoosh", t3, .3, .4)]
 J.append('tl.set("#bRT", { opacity: 0 }, 0); tl.set("#bRO", { opacity: 0 }, 0); tl.set("#bRP", { opacity: 0 }, 0);')
-tsc = w("s3", "Schule") - .25; pop("#bRT", tsc, .25, "50% 50%"); cut(tsc, 640, 1000, 1.25); FX += [("pop", tsc, .45, .3)]
-tok = w("s3", "Onkel") - .1; tfr = w("s3", "Freundin") - .25; pop("#bRO", tfr, .25, "50% 50%"); cut(tok, 600, 1150, 1.1); cut(tfr, 640, 1000, 1.25); FX += [("whoosh", tok, .3, .4), ("pop", tfr, .45, .3)]
-top = w("s3", "Opa") - .1; twi = w("s3", "wirst") - .25; pop("#bRP", twi, .25, "50% 50%"); cut(top, 600, 1150, 1.1); cut(twi, 640, 1000, 1.25); FX += [("whoosh", top, .3, .4), ("pop", twi, .45, .3)]
-tja = w("s3", "Jede") - .1; cut(tja, 260, 1300, 1.3); FX += [("blips", tja, .3, .5)]
+tsc = w("s3", "Schule") - .25; pop("#bRT", tsc, .25, "50% 50%"); cut(tsc, 560, 1000, 1.05); FX += [("pop", tsc, .45, .3)]
+tok = w("s3", "Onkel") - .1; tfr = w("s3", "Freundin") - .25; pop("#bRO", tfr, .25, "50% 50%"); cut(tok, 560, 1150, 1.0); cut(tfr, 560, 1000, 1.05); FX += [("whoosh", tok, .3, .4), ("pop", tfr, .45, .3)]
+top = w("s3", "Opa") - .1; twi = w("s3", "wirst") - .25; pop("#bRP", twi, .25, "50% 50%"); cut(top, 560, 1150, 1.0); cut(twi, 560, 1000, 1.05); FX += [("whoosh", top, .3, .4), ("pop", twi, .45, .3)]
+tja = w("s3", "Jede") - .1; cut(tja, 400, 1300, 1.12); FX += [("blips", tja, .3, .5)]
 # s4 Geheimnisse
 t4 = t["s4"]; cut(t4, 540, 1250, 1.05); FX += [("whoosh", t4, .3, .4)]
 J.append('tl.set("#g5", { opacity: 0 }, 0); tl.set("#gf", { opacity: 0 }, 0);')
-tge = w("s4", "Geheimnisse") - .1; cam(tge, 540, 1150, 1.25, 1.6, "none"); FX += [("riser", tge, .3, 1.0)]
-tf5 = w("s4", "Fünf") - .15; pop("#g5", tf5, .3, "50% 50%"); cut(tf5, 400, 1050, 1.3); FX += [("hit", tf5 + .1, .7, .6)]
-tfr2 = w("s4", "Freundin") - .15; pop("#gf", tfr2, .3, "50% 50%"); cut(tfr2, 700, 1050, 1.3); FX += [("boing", tfr2, .4, .3)]
+tge = w("s4", "Geheimnisse") - .1; cam(tge, 540, 1100, 1.06, 1.6, "none"); FX += [("riser", tge, .3, 1.0)]
+tf5 = w("s4", "Fünf") - .15; pop("#g5", tf5, .3, "50% 50%"); cut(tf5, 540, 1050, 1.05); FX += [("hit", tf5 + .1, .7, .6)]
+tfr2 = w("s4", "Freundin") - .15; pop("#gf", tfr2, .3, "50% 50%"); cut(tfr2, 540, 1050, 1.05); FX += [("boing", tfr2, .4, .3)]
 # s5 Mathe -> Fünf!
-t5 = t["s5"]; cut(t5, 560, 1250, 1.1); FX += [("whoosh", t5, .3, .4)]
-J.append('tl.set("#f5", { opacity: 0 }, 0);'); tma = w("s5", "Mathe") - .2; cut(tma, 700, 1050, 1.25); FX += [("pop", tma, .45, .3)]
-tfu = w("s5", "Fünf") - .15; pop("#f5", tfu, .25, "50% 50%"); cut(tfu, 540, 800, 1.2); FX += [("hit", tfu + .05, 1.0, .9)]; shake(tfu + .05, 12, 18); expr("i5", "panic", "shock", tfu)
+t5 = t["s5"]; cut(t5, 540, 1250, 1.0); FX += [("whoosh", t5, .3, .4)]
+J.append('tl.set("#f5", { opacity: 0 }, 0);'); tma = w("s5", "Mathe") - .2; cut(tma, 540, 1050, 1.05); FX += [("pop", tma, .45, .3)]
+tfu = w("s5", "Fünf") - .15; pop("#f5", tfu, .25, "50% 50%"); cut(tfu, 540, 800, 1.1); FX += [("hit", tfu + .05, 1.0, .9)]; shake(tfu + .05, 12, 18); expr("i5", "panic", "shock", tfu)
 tka = w("s5", "kauen") - .6; hide("#f5", tka, .1); cut(tka, 540, 1150, 1.15); FX += [("tick", tka, .35, .5)]
 # s6 Lebkuchen
-t6 = t["s6"]; cut(t6, 560, 1250, 1.1); FX += [("whoosh", t6, .3, .4)]
+t6 = t["s6"]; cut(t6, 540, 1250, 1.0); FX += [("whoosh", t6, .3, .4)]
 J.append('tl.set("#mm", { opacity: 0 }, 0); tl.set("#b6", { opacity: 0 }, 0); tl.set("#lk", { opacity: 0 }, 0);'); pop("#b6", w("s6", "Freundin") - .25, .25, "50% 50%")
 tst = w("s6", "stopfe") - .1; J.append(f'tl.fromTo("#lk", {{ x: 0, y: 0, opacity: 1, scale: 1 }}, {{ x: -220, y: -560, scale: .5, duration: .5, ease: "power2.in", immediateRender: false }}, {F(tst)}); tl.set("#lk", {{ opacity: 0 }}, {F(tst + .52)});')
-cut(tst, 300, 1000, 1.3); FX += [("boing", tst, .5, .3)]
+cut(tst, 440, 1100, 1.1); FX += [("boing", tst, .5, .3)]
 tre = w("s6", "rein") - .3; pop("#mm", tre + .35, .3, "50% 50%"); FX += [("pop", tre + .4, .5, .3)]
+# s6b Opa: nach der Schule
+t6b = t["s6b"]; cut(t6b, 560, 1150, 1.0); FX += [("whoosh", t6b, .3, .4)]
+J.append(f'tl.set("#bRQ", {{ opacity: 0 }}, 0);'); tsq = w("s6b", "machst") - .25; pop("#bRQ", tsq, .25, "50% 50%"); cut(tsq, 560, 1000, 1.05); FX += [("pop", tsq, .45, .3)]
+tls = w("s6b", "Lautsprecher") - .1; cut(tls, 260, 1300, 1.3); FX += [("blips", tls, .4, .5)]; expr("iRQ", "panic", "sad", w("s6b", "weiß"))
 # s7 Cousin
 t7 = t["s7"]; cut(t7, 540, 1250, 1.05); cam(t7 + .05, 540, 1250, 1.25, 2.5, "none"); FX += [("whoosh", t7, .3, .4)]
 J.append('tl.set("#n0", { opacity: 0 }, 0);'); tnu = w("s7", "Null") - .15; pop("#n0", tnu, .3, "50% 50%"); cut(tnu, 540, 1000, 1.2); FX += [("chime", tnu, .4, .5)]
@@ -138,19 +143,19 @@ J.append('tl.set("#b8", { opacity: 0 }, 0); tl.set("#s8", { opacity: 0 }, 0);')
 tfs = w("s8", "flüstert") - .1; cut(tfs, 420, 1300, 1.35); FX += [("tick", tfs, .35, .5)]
 tfa = w("s8", "Fragt") - .15; pop("#b8", tfa, .25, "50% 50%"); cut(tfa, 480, 1100, 1.25); FX += [("pop", tfa, .45, .3)]
 tse = w("s8", "Seine") - .15; hide("#b8", tse - .05, .05); cut(tse, 540, 1350, 1.0); pop("#s8", tse, .3, "50% 50%"); FX += [("hit", tse + .1, .8, .7)]; shake(tse + .1, 8, 14)
-for k in range(7): J.append(f'tl.fromTo("#qm{k}", {{ x: 0, y: 0, opacity: 1 }}, {{ x: 560, y: -50 - (k % 3) * 40, opacity: 1, duration: .9, ease: "power1.in", immediateRender: false }}, {F(tse + .1 + k * .17)}); tl.set("#qm{k}", {{ opacity: 0 }}, {F(tse + 1.05 + k * .17)});')
+for k in range(7): J.append(f'tl.fromTo("#qm{k}", {{ x: 0, y: 0, opacity: 1 }}, {{ x: 560, y: {-50 - (k % 3) * 40}, opacity: 1, duration: .9, ease: "power1.in", immediateRender: false }}, {F(tse + .1 + k * .17)}); tl.set("#qm{k}", {{ opacity: 0 }}, {F(tse + 1.05 + k * .17)});')
 for k in range(7): J.append(f'tl.set("#qm{k}", {{ opacity: 0 }}, 0);')
 tme = w("s8", "meine") - .2; expr("i8", "panic", "sad", tme)
 # s9 Oma
-t9 = t["s9"]; cut(t9, 560, 1250, 1.1); FX += [("whoosh", t9, .3, .4)]
+t9 = t["s9"]; cut(t9, 540, 1250, 1.0); FX += [("whoosh", t9, .3, .4)]
 J.append('tl.set("#b9", { opacity: 0 }, 0); tl.set("#q12", { opacity: 0 }, 0);')
 tfz = w("s9", "zwölf") - .1; pop("#q12", tfz, .3, "50% 50%"); settext("z9-t", tfz + .1, "12", "11"); cut(tfz, 540, 800, 1.2); FX += [("hit", tfz + .1, .8, .8), ("tick", tfz + .1, .5, .5)]; shake(tfz + .1, 8, 14)
-tsa = w("s9", "Schatz") - .15; hide("#q12", tsa - .05, .05); pop("#b9", tsa, .25, "50% 50%"); cut(tsa, 700, 1050, 1.3); FX += [("pop", tsa, .45, .3)]
+tsa = w("s9", "Schatz") - .15; hide("#q12", tsa - .05, .05); pop("#b9", tsa, .25, "50% 50%"); cut(tsa, 600, 1050, 1.05); FX += [("pop", tsa, .45, .3)]
 # s10 Lautsprecher
 t10 = t["s10"]; cut(t10, 540, 700, 1.0); FX += [("whoosh", t10, .3, .4)]
-J.append('tl.set("#sh", { opacity: 0 }, 0);'); tlu = w("s10", "Luft") - .1; cut(tlu, 540, 600, 1.4); FX += [("riser", tlu, .4, 1.2)]
+J.append('tl.set("#sh", { opacity: 0 }, 0);'); tlu = w("s10", "Luft") - .1; cut(tlu, 540, 700, 1.15); FX += [("riser", tlu, .4, 1.2)]
 J.append(f'tl.to("#l10-in", {{ scale: 1.12, transformOrigin: "50% 50%", duration: .2, yoyo: true, repeat: 9 }}, {F(t10)});')
-tsi = w("s10", "Sie") - .1; pop("#sh", tsi, .3, "50% 50%"); cut(tsi, 540, 1000, 1.2); FX += [("wirbel", tsi - .3, .5, 1.2), ("hit", tsi + .3, .8, .8)]; shake(tsi + .3, 10, 16)
+tsi = w("s10", "Sie") - .1; pop("#sh", tsi, .3, "50% 50%"); cut(tsi, 540, 1000, 1.05); FX += [("wirbel", tsi - .3, .5, 1.2), ("hit", tsi + .3, .8, .8)]; shake(tsi + .3, 10, 16)
 # s11 Frage
 t11 = t["s11"]; cut(t11, 540, 1000, 1.0); cam(t11 + .05, 540, 1000, 1.05, 1.5, "none"); FX += [("whoosh", t11, .3, .4)]
 J.append(f'tl.to("#fr-in", {{ scale: 1.05, transformOrigin: "50% 50%", duration: .3, yoyo: true, repeat: 5 }}, {F(t11 + .2)});')
@@ -160,7 +165,7 @@ J.append(f'tl.to("#cta-in", {{ scale: 1.05, transformOrigin: "50% 50%", duration
 tdn = w("s12", "dann") - .1
 cut(tdn, 540, 960, 1.0); FX += [("whoosh", tdn, .3, .4)]
 
-sets = [("SPLIT", 0, c1), ("REGEL", c1, t2), ("SPLIT", t2, t3), ("RT", t3, tok), ("RO", tok, top), ("RP", top, t4), ("SCHW", t4, t5), ("MATHE", t5, t6), ("LEB", t6, t7), ("COUSIN", t7, t8), ("TWIST", t8, t9),
+sets = [("SPLIT", 0, c1), ("REGEL", c1, t2), ("SPLIT", t2, t3), ("RT", t3, tok), ("RO", tok, top), ("RP", top, t4), ("SCHW", t4, t5), ("MATHE", t5, t6), ("LEB", t6, t6b), ("RQ", t6b, t7), ("COUSIN", t7, t8), ("TWIST", t8, t9),
         ("OMA", t9, t10), ("LAUT", t10, t11), ("FRAGE", t11, t12), ("CTA", t12, tdn), ("LOOP", tdn, END)]
 J.append(f'tl.to("{", ".join(BLINK)}", {{ opacity: .7, duration: .2, yoyo: true, repeat: {int(END / .2)}, ease: "steps(1)" }}, 0);') if BLINK else None
 tag = f'<div class="ui clip" data-start="0" data-duration="{F(END)}" style="right:24px;top:40px;font:900 30px Inter,sans-serif;color:#fff;background:rgba(0,0,0,.55);padding:6px 14px;border-radius:12px">TEIL 1</div>'
@@ -174,7 +179,7 @@ _h = open("compositions/welt.html", encoding="utf-8").read()
 _h = _h.replace("padding:14px 40px;font:900 96px/1 Inter", "padding:14px 30px;white-space:nowrap;font:900 84px/1 Inter")
 open("compositions/welt.html", "w", encoding="utf-8").write(_h)
 
-CAPTOP = {k: 1560 for k in ("SPLIT", "REGEL", "RT", "RO", "RP", "SCHW", "MATHE", "LEB", "COUSIN", "TWIST", "OMA", "LAUT")}
+CAPTOP = {k: 1560 for k in ("SPLIT", "REGEL", "RT", "RO", "RP", "RQ", "SCHW", "MATHE", "LEB", "COUSIN", "TWIST", "OMA", "LAUT")}
 CAPTOP.update({"FRAGE": 1180, "CTA": 1040, "LOOP": 1440})
 import re as _re
 _c = open("compositions/caps.html", encoding="utf-8").read()
