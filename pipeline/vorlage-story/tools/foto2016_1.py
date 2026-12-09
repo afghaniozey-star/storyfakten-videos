@@ -52,7 +52,7 @@ S["BEN"] = (street_bg() + night_overlay(.45) + beam(540, 260, 1750, 420) + fig(b
 S["MARA"] = (street_bg() + night_overlay(.4) + beam(540, 260, 1750, 420) + fig(mara_("m5", "happy"), 540, 1800, 1.5) + zahl("zm", 540, ZY(1800, 1.5) - 20, 3, .85, "FOTOS") +
              sign("mh", 540, 700, 800, 150, ["HASENOHREN 🐰"], col="#fff", size=66, vis=False, rot=-3) + crowd("mc", 4, "laugh", 1750, .5))
 # --- Schwäche: Ordner 2016
-S["SCHW"] = (room_bg("#ffe8d6", "#c8a27c") + phone(720, 1080, 1.1, ["IMG_0001", "IMG_0002", "IMG_0003"]) + fig(ich_("i6", "panic", arm=("up", "front")), 330, 1800, 1.3) + zahl("z6", 330, ZY(1800, 1.3) - 20, 0, .85, "FOTOS") +
+S["SCHW"] = (room_bg("#ffe8d6", "#c8a27c") + phone(720, 1080, 1.1, ["IMG_0001", "IMG_0002", "IMG_0003"]) + fig(ich_("i6", "panic", arm=("up", "front")), 400, 1800, 1.3) + zahl("z6", 400, ZY(1800, 1.3) - 20, 0, .85, "FOTOS") +
              sign("oz", 720, 700, 760, 160, ["ORDNER 2016 🤫"], col="#fff", size=66, vis=False, rot=3))
 # --- Nacht: drei Peinlichkeiten
 S["NACHT"] = (room_bg("#2b2d42", "#4a4e69") + night_overlay(.45) + phone(540, 800, 1.0, [], title="📁 2016") +
@@ -94,10 +94,10 @@ scene("s3", (540, 1250, 1.1), [dict(pop="ne", word="einziges", dt=-.2, cam=(540,
 scene("s4", (540, 1200, 1.1), [dict(pop="bs", word="Spotlight", dt=-.1, cam=(540, 900, 1.2), sfx="boing")])
 J.append(f'tl.to("#b4", {{ y: -26, duration: .22, yoyo: true, repeat: 9, ease: "sine.inOut" }}, {F(st("s4"))});')
 scene("s5", (540, 1200, 1.1), [dict(pop="mh", word="Hasenohren", dt=-.1, cam=(540, 900, 1.2), sfx="boing")])
-scene("s6", (540, 1250, 1.0), [dict(fx="riser", word="Geheimnis", vol=.3, d=1.0), dict(pop="oz", word="Ordner", dt=-.2, cam=(620, 1000, 1.25), sfx="hit", shake=1)])
+scene("s6", (540, 1250, 1.0), [dict(fx="riser", word="Geheimnis", vol=.3, d=1.0), dict(pop="oz", word="Ordner", dt=-.2, cam=(540, 1000, 1.1), sfx="hit", shake=1)])
 scene("s7", (540, 1150, 1.0), [dict(pop="n1", word="Mittelscheitel", dt=-.1, cam=(540, 800, 1.15), sfx="tick"), dict(pop="n2", word="Schiefe", dt=-.1, cam=(540, 900, 1.15), sfx="tick"),
                                dict(pop="n3", word="Schnuller", dt=-.1, cam=(540, 1000, 1.2), sfx="hit", shake=1)])
-scene("s8", (540, 1150, 1.0), [dict(pop="gp", word="gepostet", dt=-.2, cam=(540, 800, 1.25), sfx="klong", shake=1), dict(fx="riser", word="vibriert", vol=.3, d=1.0)])
+scene("s8", (540, 1150, 1.0), [dict(pop="gp", word="gepostet", dt=-.2, cam=(540, 960, 1.0), sfx="klong", shake=1), dict(fx="riser", word="vibriert", vol=.3, d=1.0)])
 scene("s9", (540, 1250, 1.0), [dict(pop="ss", word="Zehn", dt=-.15, cam=(540, 900, 1.2), sfx="chime")])
 scene("s10", (540, 1250, 1.0), [dict(pop="sf", word="bin", dt=-.1, cam=(540, 800, 1.2), sfx="hit", shake=1), dict(cam=(540, 1350, 1.1), word="klatscht", dt=-.1, fx="chime")])
 scene("s11", (700, 1300, 1.1), [dict(pop="bd", word="Badewannenfoto", dt=-.15, cam=(540, 1000, 1.2), sfx="boing")])
@@ -120,5 +120,6 @@ HOT = {"SPOTLIGHT", "ZEHN", "NULL", "EIN", "EINS", "OMA", "ALBUM", "GEHEIMNIS", 
 from clampcam import clamp_cam; clamp_cam(J)
 finish(S, sets, OBEN, FX, HOT, tag, banner=("TEIL 2?", "➕ FOLGEN"), oben_top=150, cap_top=1180, banner_top=360)
 CAPTOP = {k: 1560 for k in ("SPLIT", "REGEL", "OMA", "BEN", "MARA", "SCHW", "NACHT", "VIB", "MARKT", "TWIST", "OMAF", "ALB")}
+CAPTOP["VIB"] = 1800
 CAPTOP.update({"FRAGE": 1260, "CTA": 1040, "LOOP": 1440})
 patch_and_caps(sets, CAPTOP)
