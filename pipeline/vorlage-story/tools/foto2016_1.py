@@ -44,24 +44,24 @@ S["REGEL"] = (street_bg() + night_overlay(.45) + beam(540, 300, 1700, 360) + sae
               sign("rl", 540, 420, 960, 330, ["AB 10 JAHRE", "= SPOTLIGHT 💡"], col=GOLD, size=84, vis=True))
 # --- Oma mit Album
 S["OMA"] = (room_bg("#fff3e0", "#bc8a5f") + fig(oma_("o3", "happy", arm=("front", "front"), extra=""), 540, 1800, 1.5) + zahl("zo3", 540, ZY(1800, 1.5) + 40, 1, .85, "FOTOS") +
-            album(780, 1450, 1.0) + sign("ne", 540, 440, 900, 160, ["NUR 1 FOTO"], col="#fff", size=84, vis=False, rot=-3))
+            album(780, 1450, 1.0) + sign("ne", 540, 680, 800, 150, ["NUR 1 FOTO"], col="#fff", size=84, vis=False, rot=-3))
 # --- Ben 12
 S["BEN"] = (street_bg() + night_overlay(.45) + beam(540, 260, 1750, 420) + fig(ben("b4", "grin", ("up", "up")), 540, 1800, 1.5) + zahl("zb", 540, ZY(1800, 1.5) - 20, 12, .9, "FOTOS") +
-            sign("bs", 540, 470, 900, 160, ["SPOTLIGHT 💡 ZU OFT"], col=GOLD, size=60, vis=False, rot=2))
+            sign("bs", 540, 700, 800, 150, ["SPOTLIGHT 💡 ZU OFT"], col=GOLD, size=60, vis=False, rot=2))
 # --- Mara 3
 S["MARA"] = (street_bg() + night_overlay(.4) + beam(540, 260, 1750, 420) + fig(mara_("m5", "happy"), 540, 1800, 1.5) + zahl("zm", 540, ZY(1800, 1.5) - 20, 3, .85, "FOTOS") +
-             sign("mh", 540, 470, 900, 160, ["HASENOHREN 🐰"], col="#fff", size=66, vis=False, rot=-3) + crowd("mc", 4, "laugh", 1750, .5))
+             sign("mh", 540, 700, 800, 150, ["HASENOHREN 🐰"], col="#fff", size=66, vis=False, rot=-3) + crowd("mc", 4, "laugh", 1750, .5))
 # --- Schwäche: Ordner 2016
-S["SCHW"] = (room_bg("#ffe8d6", "#c8a27c") + phone(720, 1080, 1.1, ["IMG_0001", "IMG_0002", "IMG_0003"]) + fig(ich_("i6", "panic", arm=("up", "front")), 280, 1800, 1.5) + zahl("z6", 280, ZY(1800, 1.5) - 20, 0, .85, "FOTOS") +
-             sign("oz", 720, 420, 760, 160, ["ORDNER 2016 🤫"], col="#fff", size=66, vis=False, rot=3))
+S["SCHW"] = (room_bg("#ffe8d6", "#c8a27c") + phone(720, 1080, 1.1, ["IMG_0001", "IMG_0002", "IMG_0003"]) + fig(ich_("i6", "panic", arm=("up", "front")), 330, 1800, 1.3) + zahl("z6", 330, ZY(1800, 1.3) - 20, 0, .85, "FOTOS") +
+             sign("oz", 720, 700, 760, 160, ["ORDNER 2016 🤫"], col="#fff", size=66, vis=False, rot=3))
 # --- Nacht: drei Peinlichkeiten
-S["NACHT"] = (room_bg("#2b2d42", "#4a4e69") + night_overlay(.45) + phone(540, 1150, 1.15, [], title="📁 2016") +
-              sign("n1", 540, 380, 900, 140, ["MITTELSCHEITEL"], col=RED, fg="#fff", size=64, vis=False, rot=-2) +
-              sign("n2", 540, 560, 900, 140, ["SCHIEFE KAPPE"], col=RED, fg="#fff", size=64, vis=False, rot=2) +
-              sign("n3", 540, 740, 900, 140, ["SCHNULLER-LOOK"], col=RED, fg="#fff", size=64, vis=False, rot=-2) +
-              fig(ich_("i7", "squint", arm=("front", "front")), 540, 2100, 1.2))
+S["NACHT"] = (room_bg("#2b2d42", "#4a4e69") + night_overlay(.45) + phone(540, 800, 1.0, [], title="📁 2016") +
+              sign("n1", 540, 480, 900, 140, ["MITTELSCHEITEL"], col=RED, fg="#fff", size=64, vis=False, rot=-2) +
+              sign("n2", 540, 650, 900, 140, ["SCHIEFE KAPPE"], col=RED, fg="#fff", size=64, vis=False, rot=2) +
+              sign("n3", 540, 820, 900, 140, ["SCHNULLER-LOOK"], col=RED, fg="#fff", size=64, vis=False, rot=-2) +
+              fig(ich_("i7", "squint", arm=("front", "front")), 540, 1650, 1.1))
 # --- Handy vibriert
-S["VIB"] = (room_bg("#ffe8d6", "#c8a27c") + phone(540, 1050, 1.2, [], title="OMA 🔔") + fig(ich_("i8", "shock", arm=("up", "up")), 190, 1900, 1.0) +
+S["VIB"] = (room_bg("#ffe8d6", "#c8a27c") + phone(540, 1050, 1.2, [], title="OMA 🔔") + fig(ich_("i8", "shock", arm=("up", "up")), 330, 1750, 1.0) +
             bubble("gp", ["OMA HAT", "GEPOSTET!"], 540, 400, 700, tail=(0, 1), size=80))
 # --- Marktplatz: alle Säulen leuchten
 S["MARKT"] = (street_bg(night=True) + beam(180, 300, 1750, 300) + beam(540, 300, 1750, 300) + beam(900, 300, 1750, 300) +
@@ -70,15 +70,15 @@ S["MARKT"] = (street_bg(night=True) + beam(180, 300, 1750, 300) + beam(540, 300,
 # --- Twist: Foto mit mir
 photo = (f'<g transform="translate(540 1060)"><rect x="-330" y="-470" width="660" height="940" rx="24" fill="#fff" stroke="#111" stroke-width="10"/><rect x="-290" y="-430" width="580" height="740" fill="#a8dadc" stroke="#111" stroke-width="5"/>'
          f'<g transform="translate(0 280) scale(1.15)">{ich_("i10p", "happy", arm=("up", "up"), head_acc=SCHNULLER)}</g>{txt(0, 400, "2016", 90, "#111")}</g>')
-S["TWIST"] = (street_bg() + night_overlay(.5) + beam(540, 100, 1750, 480) + photo + crowd("tc", 5, "happy", 1850, .6) +
+S["TWIST"] = (street_bg() + night_overlay(.5) + beam(540, 100, 1750, 480) + photo + crowd("tc", 5, "happy", 1900, .55) +
               sign("sf", 540, 330, 900, 150, ["DAS BIN ICH 😱"], col=RED, fg="#fff", size=74, vis=False, rot=-3))
 # --- Oma flüstert
-S["OMAF"] = (room_bg("#fff3e0", "#bc8a5f") + fig(oma_("o11", "grin", arm=("front", "front")), 760, 1900, 1.5) + fig(ich_("i11", "panic", arm=("down", "down")), 220, 1900, 1.2) + album(760, 1250, .8) +
+S["OMAF"] = (room_bg("#fff3e0", "#bc8a5f") + fig(oma_("o11", "grin", arm=("front", "front")), 760, 1900, 1.5) + fig(ich_("i11", "panic", arm=("down", "down")), 220, 1900, 1.2) +
              bubble("bw", ["NOCH 500", "SEITEN!"], 480, 520, 600, tail=(1, 1), size=80) + sign("bd", 540, 860, 860, 150, ["BADEWANNEN-FOTO 🛁"], col=GOLD, size=56, vis=False, rot=3))
 S["ALB"] = (room_bg("#fff3e0", "#bc8a5f") + album(540, 1250, 1.8) + fig(ich_("i12", "panic", arm=("up", "up")), 220, 1900, 1.1) + fig(oma_("o12", "laugh", arm=("down", "front")), 860, 1900, 1.1) +
             sign("wn", 540, 520, 920, 280, ["WAS IST NOCH", "VON MIR DRIN?"], col="#fff", size=74, vis=False, rot=-2))
 S["FRAGE"] = (street_bg() + fig(oma_("o13", "happy", arm=("down", "front")), 830, 1880, 1.0) + fig(ich_("i13", "panic", arm=("up", "up")), 250, 1880, 1.0) +
-              sign("fr", 540, 760, 960, 430, ["POSTEN 2016-FOTO?", "1 = JA", "0 = NEIN"], col="#fff", size=76))
+              sign("fr", 540, 760, 960, 330, ["POSTEN 2016-FOTO?", "1 = JA", "0 = NEIN"], col="#fff", size=76))
 S["CTA"] = (street_bg() + fig(ich_("i14", "grin", arm=("up", "front")), 540, 2050, 1.6) + sign("cta", 540, 760, 1040, 300, ["FOLG MIR UND SCHREIB", "„TEIL 2“ IN DIE KOMMENTARE,", "DANN KOMMT DIE FORTSETZUNG!"], col=GOLD, size=54))
 
 # ---------- Zeitplan ----------

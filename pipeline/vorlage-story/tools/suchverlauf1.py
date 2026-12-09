@@ -34,17 +34,17 @@ S["PAPA"] = (room_bg("#e3f2fd", "#a98467") + desk(1500) + laptop(300, 1330, .55,
              sign("nw", 360, 700, 600, 150, ["NUR WETTER ☀"], col="#fff", size=62, vis=False, rot=-4))
 # --- Ben 4
 S["BEN"] = (street_bg() + fig(ben_("b4", "shock", ("up", "front")), 540, 1800, 1.5) + zahl("zb", 540, ZY(1800, 1.5) - 20, 4, .9, "SUCHEN") +
-            sign("bs", 540, 480, 960, 270, ["WIE LANGE KOCHT", "MAN NUDELN?"], col=RED, fg="#fff", size=74, vis=False, rot=-2))
+            sign("bs", 540, 520, 800, 230, ["WIE LANGE KOCHT", "MAN NUDELN?"], col=RED, fg="#fff", size=62, vis=False, rot=-2))
 # --- Oma 6
 S["OMA"] = (street_bg() + fig(oma_("o5", "happy", arm=("down", "front")), 480, 1800, 1.5) + zahl("zo", 480, ZY(1800, 1.5) + 40, 6, .85, "SUCHEN") +
-            sign("os", 560, 440, 980, 270, ["WIE VERSCHICKE", "ICH EIN HERZ?"], col=RED, fg="#fff", size=74, vis=False, rot=2))
+            sign("os", 540, 540, 800, 230, ["WIE VERSCHICKE", "ICH EIN HERZ?"], col=RED, fg="#fff", size=62, vis=False, rot=2))
 # --- Schwäche: Laptop offen
 S["SCHW"] = (room_bg("#ffe8d6", "#c8a27c") + desk(1500) + laptop(700, 1320, .6, ["VERLAUF", "· · · · · · · ·", "· · · · · · ·"], col="#fff3bf", scr_w=620, scr_h=380) +
              fig(ich_("i6", "panic", arm=("up", "up")), 300, 1800, 1.4) + zahl("z6", 300, ZY(1800, 1.4) - 20, 9, .85, "SUCHEN") +
              sign("lo", 700, 720, 700, 160, ["LAPTOP OFFEN 😬"], col="#fff", size=66, vis=False, rot=4))
 # --- Nacht: drei Suchen
 S["NACHT"] = (room_bg("#2b2d42", "#4a4e69").replace('fill="#8ecae6"', 'fill="#14213d"') + '<rect width="1080" height="1920" fill="#000814" opacity=".35"/>' + desk(1500, "#5c4033") +
-              laptop(540, 1320, .7, [], col="#e0fbfc", scr_w=620, scr_h=380) + fig(ich_("i7", "determined", arm=("front", "front")), 540, 1920, 1.2) +
+              laptop(540, 820, .7, [], col="#e0fbfc", scr_w=620, scr_h=380) + fig(ich_("i7", "determined", arm=("front", "front")), 540, 1650, 1.1) +
               sign("n1", 540, 380, 900, 140, ["WIE KÜSST MAN?"], col=RED, fg="#fff", size=64, vis=False, rot=-2) +
               sign("n2", 540, 560, 900, 140, ["BIN ICH PEINLICH?"], col=RED, fg="#fff", size=64, vis=False, rot=2) +
               sign("n3", 540, 740, 900, 140, ["HAARAUSFALL MIT 14"], col=RED, fg="#fff", size=64, vis=False, rot=-2))
@@ -55,20 +55,20 @@ S["COUNT"] = (street_bg() + crowd("cr", 5, "laugh", 1700, .6) + fig(ich_("i8", "
 S["LACH"] = (street_bg() + crowd("lc", 3, "laugh", 1450, .5) + fig(ich_("i9", "sad", arm=("down", "down")), 250, 1800, 1.3) + zahl("z9", 250, ZY(1800, 1.3) - 20, 9, .8) +
              fig(papa_("p9", "neutral", arm=("down", "down")), 800, 1800, 1.3) + zahl("zp9", 800, ZY(1800, 1.3) - 20, 0, .8))
 # --- Twist: Inkognito-Schild
-S["INKO"] = (room_bg("#e3f2fd", "#a98467") + fig(papa_("p10", "smug", arm=("up", "front"), head_acc=SUN), 540, 1900, 1.6) + zahl("zp10", 540, ZY(1900, 1.6) - 20, 0, .85) +
+S["INKO"] = (room_bg("#e3f2fd", "#a98467") + fig(papa_("p10", "smug", arm=("up", "front"), head_acc=SUN), 540, 1800, 1.4) + zahl("zp10", 540, ZY(1800, 1.4) - 20, 0, .85) +
              sign("ik", 540, 330, 760, 150, ["INKOGNITO 🕶"], col="#111", fg="#fff", size=74, vis=False, rot=-3) +
              ghost("gh", 540, 560, 960, 300, ["WIE LÖSCHE ICH", "DEN VERLAUF?"], 70, 2))
 # --- Bildschirm mit meinem Verlauf
 S["BILD"] = (room_bg("#e3f2fd", "#a98467") + desk(1560) +
-             laptop(540, 1090, 1.2, ["VERLAUF VON: ICH", "1  WIE KÜSST MAN?", "2  BIN ICH PEINLICH?", "3  HAARAUSFALL MIT 14", "… 9 SUCHEN"], title="9 SUCHEN", col="#fff3bf", scr_w=620, scr_h=400) +
-             fig(papa_("p11", "smug", arm=("down", "front")), 880, 1900, 1.0) + fig(ich_("i11", "panic", arm=("up", "up")), 190, 1900, 1.0) +
-             bubble("rd", ["WIR MÜSSEN", "REDEN."], 800, 380, 560, tail=(0, 1), size=70))
+             laptop(540, 800, 1.1, ["VERLAUF VON: ICH", "1  WIE KÜSST MAN?", "2  BIN ICH PEINLICH?", "3  HAARAUSFALL MIT 14", "… 9 SUCHEN"], title="9 SUCHEN", col="#fff3bf", scr_w=620, scr_h=400) +
+             fig(papa_("p11", "smug", arm=("down", "front")), 880, 1750, 1.0) + fig(ich_("i11", "panic", arm=("up", "up")), 190, 1750, 1.0) +
+             bubble("rd", ["WIR MÜSSEN", "REDEN."], 800, 1250, 560, tail=(0, 1), size=70))
 # --- Frühstück-Drohung
 S["FRUEH"] = (room_bg("#fff3e0", "#bc8a5f") + desk(1500, "#a47551") + '<rect x="200" y="1380" width="130" height="120" rx="20" fill="#fff" stroke="#111" stroke-width="6"/><rect x="740" y="1370" width="150" height="130" rx="20" fill="#ffd166" stroke="#111" stroke-width="6"/>' +
               fig(papa_("p12", "smug", arm=("front", "front")), 800, 1900, 1.3) + fig(ich_("i12", "panic", arm=("down", "down")), 260, 1900, 1.3) +
-              sign("fb", 540, 480, 900, 280, ["MORGEN · FRÜHSTÜCK", "+ HANDY MITBRINGEN"], col=RED, fg="#fff", size=62, vis=False, rot=-2))
+              sign("fb", 540, 700, 900, 260, ["FRÜHSTÜCK 8 UHR", "+ HANDY MITBRINGEN"], col=RED, fg="#fff", size=56, vis=False, rot=-2))
 S["FRAGE"] = (street_bg() + fig(papa_("p13", "smug", arm=("down", "front")), 830, 1880, 1.0) + fig(ich_("i13", "panic", arm=("up", "up")), 250, 1880, 1.0) +
-              sign("fr", 540, 760, 960, 430, ["WAS HAST DU", "HEIMLICH GEGOOGELT?", "WIE VIELE HEUTE?"], col="#fff", size=70))
+              sign("fr", 540, 760, 960, 330, ["WAS HAST DU", "HEIMLICH GEGOOGELT?", "WIE VIELE HEUTE?"], col="#fff", size=64))
 S["CTA"] = (street_bg() + fig(ich_("i14", "grin", arm=("up", "front")), 540, 2050, 1.6) + sign("cta", 540, 760, 1040, 300, ["FOLG MIR UND SCHREIB", "„TEIL 2“ IN DIE KOMMENTARE,", "DANN KOMMT DIE FORTSETZUNG!"], col="#ffd166", size=54))
 
 # ---------- Zeitplan ----------
@@ -80,7 +80,7 @@ J.append('tl.set("#rl", { opacity: 0 }, 0);'); pop("#rl", c1 + .05, .3, "50% 50%
 cut(c1, 540, 900, 1.15); cam(c1 + .05, 540, 900, 1.3, 2.4, "power1.out")
 scene("s2", (270, 900, 1.3), [dict(cam=(810, 900, 1.3), word="Papa", dt=-.15, fx="swoosh")], sfx=("whoosh", .3, .4))
 FX.append(("hit", w("s2", "neun") + .1, .4, .4)); FX.append(("chime", w("s2", "null"), .4, .5)); cut(w("s2", "null") + .8, 540, 960, 1.0)
-scene("s3", (760, 1300, 1.1), [dict(pop="nw", word="Wetter", cam=(540, 1100, 1.2), sfx="boing")])
+scene("s3", (760, 1300, 1.1), [dict(pop="nw", word="sucht", cam=(540, 1100, 1.2), sfx="boing")])
 scene("s4", (540, 1200, 1.1), [dict(pop="bs", word="Schild", dt=-.1, cam=(540, 900, 1.2), sfx="boing")])
 scene("s5", (480, 1250, 1.1), [dict(pop="os", word="steht", dt=-.1, cam=(540, 950, 1.2), sfx="boing")])
 scene("s6", (540, 1250, 1.0), [dict(fx="riser", word="Geheimnis", vol=.3, d=1.0), dict(pop="lo", word="offen", cam=(620, 1150, 1.25), sfx="hit", shake=1),
