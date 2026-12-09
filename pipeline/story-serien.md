@@ -1,6 +1,8 @@
 # Story-Serien „In dieser Welt …“
 
 ## Plan
+- 9.12. ENTSCHEIDUNG (Analyse, Buffer-Stand 8.12. 19:20/20:00): KEIN Teil-1-Gewinner (bester IG: Wichtel 1.605; bester TT: Winter-Arc 1.579; Schwelle TT > ~2.500 oder IG > ~3.000 verfehlt, Kommentare 0-2). -> Mi 9.12. 16:30 + 23:30 = je ein NEUER Teil 1 (Ausschlaf-Stadt, Jahresrückblick-Stadt laut Vorrat). KEIN Teil 2 heute.
+- VORPLAN bis Fr 11.12. (nächster Analyse-Tag): Do 10.12. 16:30 + 23:30 = je neuer Teil 1 (Themen aus Vorrat bzw. Alltag; trend-scout ist Fr wieder dran). Teil 2 am 10.12. NUR wenn Schneefrei oder Verwandten-Fragen (Nachmessung 10.12.) TT > ~2.500 oder IG > ~3.000 UND echte Kommentare; sonst nein. Fr 11.12.: analyse + trend-scout laufen, Entscheidung dann.
 - 8.12. ERLEDIGT (Dienstag, analyse/trend-scout pausiert): Abo-Welt Tag 15 „Globi schnappt sich Indien“ (44,5 s, YT 13:30, Ereignis, keine neuen Wünsche), Schneefrei-Stadt T1 (72,2 s; TT/IG 16:30, YT 9.12. 00:25; tools/schneefrei1.py), Verwandten-Fragen-Stadt T1 (68,6 s; TT/IG 23:30; tools/verwandte1.py). Alle FREIGEGEBEN. Kein Teil 2 (kein Gewinner laut Stand 7.12.). YouTube-24-h-Kette: 9.12. Abo-Welt frühestens 13:31, Story-YT frühestens 00:26 am 10.12. 9.12. = Mittwoch: analyse + trend-scout laufen. Vorrat: Ausschlaf-Stadt, Jahresrückblick-Stadt.
 - 7.12. ERLEDIGT (Montag, analyse/trend-scout liefen): Abo-Welt Tag 14 „Wer bekommt Japan?“ (41,6 s, YT 13:28, Ereignis, keine neuen Wünsche), Winter-Arc-Stadt T1 (75,7 s; TT/IG 16:30, YT 8.12. 00:22; tools/winter1.py), Plätzchen-Stadt T1 (72,9 s; TT/IG 23:30; tools/plaetzchen1.py; nach 1 Qualitäts-Sperre – Schilder in Spur-Szene abgeschnitten – repariert). Alle FREIGEGEBEN. Kein Teil 2. YouTube-24-h-Kette: 8.12. Abo-Welt frühestens 13:29, Story-YT frühestens 00:23 am 9.12. Vorrat: Schneefrei, Verwandten-Fragen, Ausschlaf, Jahresrückblick. Hinweis: Stimm-Synthese dauert bei zwei parallelen Läufen ~3 h – nur EINE Synthese gleichzeitig starten, früh beginnen.
 - 7.12. ENTSCHEIDUNG (Analyse, Buffer-Stand 6.12. 20:00): KEIN Teil-1-Gewinner (bester: Zu-spät IG 2.431 / TT 1.654; Schwelle TT > ~2.500 oder IG > ~3.000 verfehlt; Profil T2 brach auf IG 1.317 ein). -> 7.12. 16:30 + 23:30 = je ein NEUER Teil 1. VORPLAN Teil 2 (nur bedingt): Di 8.12. 16:30 = Zu-spät-Stadt Teil 2 NUR wenn Nachmessung TT > ~2.500 oder IG > ~3.000, sonst neuer Teil 1; Mi 9.12. 16:30 = Teil 2 nur für ein Video, das bis dahin die Schwelle schafft (sonst neuer Teil 1); 23:30 immer neuer Teil 1; max. 1 Teil 2/Tag.
@@ -50,12 +52,14 @@
 | Flammen-Stadt | 3.12. 23:30 (77,5 s, tools/flammen1.py) | 7.12.: TT 1.193 (22 Likes), IG 1.223 (22 Likes, 2 Saves) = schwach | offen – frühestens 5.12. |
 | Profil-Stadt **Teil 2** | 4.12. 16:30 (70,9 s, tools/profil2.py) | 7.12.: TT 1.723 (95 Likes), IG 1.317 (24 Likes) = IG-Einbruch gegenüber T1 9.827 (Faktor 7) | offen – Teil 3 nur bei starkem Teil 2 |
 | Adventskalender-Stadt | 4.12. 23:30 (75,5 s, tools/advent1.py; YT 5.12. 00:13) | 7.12.: TT 1.671 (69 Likes, 2 Komm.), IG 1.389 (21 Likes) = Mittelfeld; NEIN | offen – frühestens 6.12. |
-| Hausaufgaben-Stadt | 5.12. 16:30 (78,9 s, tools/hausaufgaben1.py; YT 6.12. 00:16) | 7.12.: TT 937 (44 Likes), IG 1.232 (29 Likes, 1 Komm.) = schwach; NEIN | offen |
-| Wichtel-Budget-Stadt | 5.12. 23:30 (71,6 s, tools/wichtel1.py) | 7.12.: IG 1.560 (50 Likes, 3 Saves); TT = Buffer-Messung nie aktualisiert (0 = unbekannt); NEIN | offen |
-| Ausreden-Stadt | 6.12. 16:30 (73,8 s, tools/ausreden1.py; YT 7.12. 00:20) | Frühwert ~4 h: TT 676 (73 Likes), IG 1.325 (26 Likes) | offen |
-| Ladekabel-Stadt | 6.12. 23:30 (71,3 s, tools/ladekabel1.py) | noch keine Buffer-Messung (7.12.) | offen |
-| Schneefrei-Stadt | 8.12. 16:30 (72,2 s, tools/schneefrei1.py; YT 9.12. 00:25) | noch keine Messung | offen |
-| Verwandten-Fragen-Stadt | 8.12. 23:30 (68,6 s, tools/verwandte1.py) | noch keine Messung | offen |
+| Hausaufgaben-Stadt | 5.12. 16:30 (78,9 s, tools/hausaufgaben1.py; YT 6.12. 00:16) | 8.12. (Buffer 8.12. 20:00): TT 942 (44 Likes, 2 Shares), IG 1.237 (29 Likes, 1 Komm., Ø 29 s) = schwach | NEIN |
+| Wichtel-Budget-Stadt | 5.12. 23:30 (71,6 s, tools/wichtel1.py) | 8.12.: IG 1.605 (51 Likes, 4 Saves, Ø 47,9 s = 67 %); TT Buffer-Messung nie aktualisiert (0 = unbekannt) | NEIN (IG < 3.000) |
+| Ausreden-Stadt | 6.12. 16:30 (73,8 s, tools/ausreden1.py; YT 7.12. 00:20) | 8.12.: TT 730 (78 Likes = 107/1k, 1 Share), IG 1.350 (26 Likes, 3 Saves) | NEIN |
+| Ladekabel-Stadt | 6.12. 23:30 (71,3 s, tools/ladekabel1.py) | 8.12.: TT 684 (17 Likes), IG 1.274 (20 Likes, 1 Share), 0 Komm. | NEIN |
+| Winter-Arc-Stadt | 7.12. 16:30 (75,7 s, tools/winter1.py; YT 8.12. 00:22) | 8.12.: TT 1.579 (63 Likes = 40/1k, 2 Komm., Ø 20 s), IG 1.163 (19 Likes, 0 Saves) | NEIN (TT < 2.500, IG < 3.000) |
+| Plätzchen-Stadt | 7.12. 23:30 (72,9 s, tools/plaetzchen1.py) | 8.12.: TT 662 (27 Likes), IG 1.224 (11 Likes, 1 Save), 0 Komm. | NEIN |
+| Schneefrei-Stadt | 8.12. 16:30 (72,2 s, tools/schneefrei1.py; YT 9.12. 00:25) | 8.12. 20:00 (nur ~3,5 h): TT 293 (8 Likes, 1 Komm.), IG 1.296 (26 Likes, 1 Komm., Ø 35 s) = Frühwert | offen - Nachmessung 10.12./11.12. |
+| Verwandten-Fragen-Stadt | 8.12. 23:30 (68,6 s, tools/verwandte1.py) | 8.12. 20:00: TT 0 und IG ohne Daten (erst ~20 min gelaufen, Buffer hinkt) | offen - Nachmessung 10.12./11.12. |
 
 ## Laufende Serie
 - **Die Zahl über dem Kopf** (ABGESCHLOSSEN 25.11.) – Teil 1 fertig (21.11.): Jeder sieht über dem Kopf, wie viele Tage er noch lebt. Mia beschützt ihre Freundin Lena (Zahl 1). Um Mitternacht springt Lenas Zahl auf 22.000 – im Spiegel steht über Mias Kopf jetzt eine 1. Cliffhanger.
