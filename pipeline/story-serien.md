@@ -1,6 +1,7 @@
 # Story-Serien „In dieser Welt …“
 
 ## Plan
+- 9.12. GEBAUT, ABER NICHT EINGEPLANT (Buffer-Connector ohne Upload-Rechte / neu anmelden): Abo-Welt Tag 16 „Duell um Mexiko“ (42,9 s, geplant YT 13:32), Suchverlauf-Stadt T1 (73,6 s; TT/IG 16:30; tools/suchverlauf1.py), 2016-Foto-Stadt T1 (72,3 s; TT/IG 23:30; tools/foto2016_1.py; nach 1 Sperre repariert). Alle FREIGEGEBEN. Dateien im Zweig videos. NACH Buffer-Neuverbindung einplanen (nie in der Vergangenheit; YT-Kette: Abo-Welt frühestens 13:31). Kein Teil 2.
 - 9.12. ENTSCHEIDUNG (Analyse, Buffer-Stand 8.12. 19:20/20:00): KEIN Teil-1-Gewinner (bester IG: Wichtel 1.605; bester TT: Winter-Arc 1.579; Schwelle TT > ~2.500 oder IG > ~3.000 verfehlt, Kommentare 0-2). -> Mi 9.12. 16:30 + 23:30 = je ein NEUER Teil 1 (Ausschlaf-Stadt, Jahresrückblick-Stadt laut Vorrat). KEIN Teil 2 heute.
 - VORPLAN bis Fr 11.12. (nächster Analyse-Tag): Do 10.12. 16:30 + 23:30 = je neuer Teil 1 (Themen aus Vorrat bzw. Alltag; trend-scout ist Fr wieder dran). Teil 2 am 10.12. NUR wenn Schneefrei oder Verwandten-Fragen (Nachmessung 10.12.) TT > ~2.500 oder IG > ~3.000 UND echte Kommentare; sonst nein. Fr 11.12.: analyse + trend-scout laufen, Entscheidung dann.
 - 8.12. ERLEDIGT (Dienstag, analyse/trend-scout pausiert): Abo-Welt Tag 15 „Globi schnappt sich Indien“ (44,5 s, YT 13:30, Ereignis, keine neuen Wünsche), Schneefrei-Stadt T1 (72,2 s; TT/IG 16:30, YT 9.12. 00:25; tools/schneefrei1.py), Verwandten-Fragen-Stadt T1 (68,6 s; TT/IG 23:30; tools/verwandte1.py). Alle FREIGEGEBEN. Kein Teil 2 (kein Gewinner laut Stand 7.12.). YouTube-24-h-Kette: 9.12. Abo-Welt frühestens 13:31, Story-YT frühestens 00:26 am 10.12. 9.12. = Mittwoch: analyse + trend-scout laufen. Vorrat: Ausschlaf-Stadt, Jahresrückblick-Stadt.
@@ -60,6 +61,8 @@
 | Plätzchen-Stadt | 7.12. 23:30 (72,9 s, tools/plaetzchen1.py) | 8.12.: TT 662 (27 Likes), IG 1.224 (11 Likes, 1 Save), 0 Komm. | NEIN |
 | Schneefrei-Stadt | 8.12. 16:30 (72,2 s, tools/schneefrei1.py; YT 9.12. 00:25) | 8.12. 20:00 (nur ~3,5 h): TT 293 (8 Likes, 1 Komm.), IG 1.296 (26 Likes, 1 Komm., Ø 35 s) = Frühwert | offen - Nachmessung 10.12./11.12. |
 | Verwandten-Fragen-Stadt | 8.12. 23:30 (68,6 s, tools/verwandte1.py) | 8.12. 20:00: TT 0 und IG ohne Daten (erst ~20 min gelaufen, Buffer hinkt) | offen - Nachmessung 10.12./11.12. |
+| Suchverlauf-Stadt | 9.12. 16:30 geplant (73,6 s, tools/suchverlauf1.py) | noch keine Messung | offen |
+| 2016-Foto-Stadt | 9.12. 23:30 geplant (72,3 s, tools/foto2016_1.py) | noch keine Messung | offen |
 
 ## Laufende Serie
 - **Die Zahl über dem Kopf** (ABGESCHLOSSEN 25.11.) – Teil 1 fertig (21.11.): Jeder sieht über dem Kopf, wie viele Tage er noch lebt. Mia beschützt ihre Freundin Lena (Zahl 1). Um Mitternacht springt Lenas Zahl auf 22.000 – im Spiegel steht über Mias Kopf jetzt eine 1. Cliffhanger.
