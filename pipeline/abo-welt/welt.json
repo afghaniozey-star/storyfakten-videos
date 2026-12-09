@@ -1,7 +1,7 @@
 {
   "name": "Abo-Welt: Jeder Abonnent bekommt ein Land",
   "regel": "Nur wer auf YouTube ABONNIERT und sein Wunschland kommentiert, bekommt ein Land (ein Land pro Person; ist es vergeben, das nächstgrößere freie Nachbarland vorschlagen). Name = YouTube-Handle ohne @, max. 12 Zeichen.",
-  "tag": 15,
+  "tag": 16,
   "laender_gesamt": 195,
   "kommentare_gelesen_bis": "2026-11-18T17:09:26Z",
   "besitzer": [
@@ -281,6 +281,22 @@
         "in"
       ],
       "quelle": "UN World Population Prospects 2024; Karte: svg-maps (CC BY 4.0)"
+    },
+    {
+      "tag": 16,
+      "datum": "2026-12-09",
+      "art": "Länder-Duell: FINNY (Kanada) gegen LIAM (USA) um MEXIKO (Mexiko FREI, Abstimmung per Kommentar; Fakt Mexiko-Stadt ca. 2.200 m hoch, fast doppelt so hoch wie der Brocken)",
+      "offen": [
+        "jp",
+        "eg",
+        "nz",
+        "es",
+        "no",
+        "fr",
+        "mx",
+        "it"
+      ],
+      "hinweis": "Keine Kommentare gelesen (vidIQ nicht verfügbar). Besitzer unverändert."
     }
   ]
 }
