@@ -9,6 +9,12 @@ bash pipeline/setup.sh > ~/setup.log 2>&1; echo FERTIG >> ~/setup.log
 Fertig, wenn `~/setup.log` "FERTIG" und "bereit" enthält. Danach gibt es `/opt/omni/venv` (OmniVoice), `piper`, `faster-whisper`, `ffmpeg`, `npx hyperframes`.
 Scheitert es (z. B. gesperrte Adresse), dem Nutzer sofort per Push-Nachricht melden, mit der genauen Fehlermeldung.
 
+
+## NEU ab 11.12.2026: KLOTZ-LOOK für TikTok/Instagram (Wunsch des Nutzers, dauerhaft)
+Alle TT/IG-Story-Videos werden mit `pipeline/vorlage-klotz` gebaut (siehe README dort): 3D-Klötzchen-Figuren im Spiele-Stil (eigenes Design),
+Stimme höher/süßer/schneller (rubberband pitch 1.3, tempo 1.12, formant shifted – NUR auf die Stimme), Hintergrundmusik in normaler Geschwindigkeit.
+Ideen: sehr kreativ und lustig für Kinder und Jugendliche ab ca. 10. Die alten Vorlage-Story-Figuren nicht mehr für TT/IG verwenden.
+
 ## 1. Drei Videos pro Tag – Aufgaben an die Helfer-Agenten verteilen
 Es gibt fünf Helfer (Ordner `.claude/agents/` im Zweig `main`, als Subagent über das Agent-Werkzeug aufrufen), in dieser Reihenfolge:
 1. **`analyse`** – wertet die letzten Videos über Buffer aus (Aufrufe, Likes, Kommentare pro Uhrzeit/Thema/Format) und schreibt Regeln in `pipeline/erkenntnisse.md`.
