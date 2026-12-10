@@ -21,7 +21,7 @@ Alles kostenlos: keine bezahlten Tools; vidIQ-Credits NUR für die YouTube-Komme
 
 Pro Tag (ab 22.11.2026 – Wunsch des Nutzers: ALLE Videos im Story-Format „In dieser Welt …“, jedes über 1 Minute):
 - **TEIL-1-STRATEGIE TikTok + Instagram (Nutzer, 27.11.2026 – dauerhaft):**
-  - Jeden Tag 2 Videos (16:30 und 23:30). Normalerweise sind BEIDE ein **neuer Teil 1 mit neuem Thema**.
+  - Jeden Tag 2 Videos (**15:00 und 21:00** – Wunsch des Nutzers vom 10.12.2026, dauerhaft; vorher 16:30/23:30). Normalerweise sind BEIDE ein **neuer Teil 1 mit neuem Thema**.
   - Jedes Teil-1-Video endet gesprochen + eingeblendet mit: **„Folg mir und schreib ‚Teil 2‘ in die Kommentare, dann kommt die Fortsetzung!“**
   - **Teil 2 nur für die besten Teil-1-Videos** (meiste Aufrufe/Kommentare nach 2–3 Tagen; analyse entscheidet), frühestens 2 Tage nach Teil 1, höchstens 1 Teil 2 pro Tag – er ersetzt dann einen der beiden Teil-1-Slots (bevorzugt 16:30). Schwache Teil-1-Videos bekommen KEINEN Teil 2.
   - Liste in `pipeline/story-serien.md` („Teil-1-Liste“) pflegen: welcher Teil 1 wann lief, Aufrufe, ob Teil 2 kommt.
@@ -107,10 +107,10 @@ Zweig `videos`: `videos/JJJJ-MM-TT-<thema>.mp4` committen und pushen. Link siehe
 Der Nutzer will KEIN „ok“ mehr geben müssen: Sind beide Videos fertig und geprüft, sofort in Buffer einplanen (Abschnitt 6).
 Nur wenn eine Prüfung scheitert (Fakt nicht belegbar, Stimme falsch, Video kaputt, Link nicht 200), das betroffene Video NICHT einplanen.
 Danach Push-Nachricht an den Nutzer: was wann wo eingeplant ist, Thema, Hook-Satz, Quellen, Videos als Anhang (SendUserFile) – und was ggf. nicht geklappt hat.
-Wird 16:30 knapp, Video 1 zum nächsten freien Termin am selben Tag einplanen (nie in der Vergangenheit).
+Wird 15:00 knapp, Video 1 zum nächsten freien Termin am selben Tag einplanen (nie in der Vergangenheit).
 
 ## 6. Einplanen in Buffer (Organisation „My organization“, Zeitzone Europe/Berlin)
-- **TikTok + Instagram:** 16:30 und 23:30 – je ein neuer Teil 1 (oder an einem der Slots ein Teil 2 für einen Gewinner, siehe Teil-1-Strategie).
+- **TikTok + Instagram:** **15:00 und 21:00** (ab 10.12.2026; Nutzerwunsch, dauerhaft) – je ein neuer Teil 1 (oder an einem der Slots ein Teil 2 für einen Gewinner, siehe Teil-1-Strategie).
 - **YouTube:** Wunsch des Nutzers = 3 pro Tag (Stadt + Story A + Story B). YouTube lässt über Buffer aber nur **2 Posts je 24 h (gleitend)** zu (mehrfach Fehler „daily posting limit“).
   Solange der Nutzer nicht meldet, dass der Kanal per Telefon verifiziert ist: **Abo-Welt 13:20 + Story A 23:59** (nie 3 Posts in 24 h – vorher die gesendeten YouTube-Posts der letzten 24 h prüfen und notfalls ein paar Minuten später planen).
   Nach Verifizierung: Abo-Welt 10:00, Story A 16:30, Story B 23:30 versuchen; scheitert ein Post am Limit, zurück auf 2 und dem Nutzer melden.
@@ -133,3 +133,7 @@ Kurze Zusammenfassung an den Nutzer. Nach 3 Wochen (ab 06.12.2026) bessere Uhrze
 - `tools/piper_flow.py` schreibt Zwischendateien nach `/tmp/s1.wav` usw. → bei Parallelbetrieb in einen Projektordner umleiten.
 - **Buffer/YouTube-Limit:** Buffer lässt für YouTube nur **2 geplante Posts pro Tag** zu („maximum number of posts YouTube allows in a day (2)“). Drei YouTube-Videos am Tag gehen so nicht – Nutzer entscheidet, welches Video auf YouTube entfällt.
 - **Vermutlich rollierende 24 h (21.11.):** Stadt Tag 1 (19.11. 13:00) und Tag 2 (20.11. 13:00) scheiterten mit „daily posting limit“, weil am Vortag schon 16:30 + 23:30 auf YouTube liefen. Seit 20.11. läuft YouTube nur 13:00 + ca. 23:30 – dann passt es. Nie 16:30 auf YouTube. Den YouTube-Spätpost einige Minuten NACH dem Vortags-Spätpost (+24 h) legen (z. B. 23:45). Nach dem Senden Fehlerstatus prüfen.
+
+
+## 9. VOR dem Einplanen: Doppelte vermeiden (Lehre 10.12.2026)
+Vor JEDEM Einplanen `list_posts` (scheduled UND sent, letzte 3 Tage) prüfen und Dateinamen/Dauer der Videos abgleichen: Was schon gesendet oder geplant ist, nie nochmal einplanen. Plan-Notizen in story-serien.md nach dem Einplanen sofort auf ERLEDIGT setzen (mit Uhrzeit).
