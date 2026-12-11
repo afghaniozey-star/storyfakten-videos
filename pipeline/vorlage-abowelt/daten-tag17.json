@@ -1,0 +1,19 @@
+{
+ "ereignis": "Rundflug über alle echten Besitzer + Noch 190 frei; Frankreich frei (kein Duell)",
+ "tag": 17,
+ "datum": "2026-12-11",
+ "land": {
+  "code": "fr",
+  "land_de": "FRANKREICH",
+  "status": "frei"
+ },
+ "fakten": [
+  {
+   "szene": "s4/s5",
+   "gesprochen": "Jedes Jahr kommen rund hundert Millionen Urlauber! Frankreich ist das meistbesuchte Land der Welt!",
+   "anzeige": "ca. 100 Mio.",
+   "quelle": "UN Tourism (UNWTO) World Tourism Barometer: Frankreich Platz 1 der internationalen Ankünfte, rund 100 Mio. (2023/2024)"
+  }
+ ],
+ "quellenzeile": "Urlauber: UN Tourism, Frankreich ca. 100 Mio./Jahr · Karte: svg-maps (CC BY 4.0)"
+}

@@ -1,0 +1,151 @@
+{
+ "engine": "piper",
+ "model": "omni-mann",
+ "length_scale": 0.9,
+ "speed": 1.1,
+ "sentence_silence": 0.15,
+ "tail": 0.35,
+ "lead": 0.1,
+ "scenes": [
+  {
+   "id": "s1",
+   "groups": [
+    [
+     "Ab fünfhundert Mal gehört spielt der Stadtlautsprecher deinen Lieblingssong. Für alle!",
+     "Ab fünfhundert Mal gehört spielt der Stadtlautsprecher deinen Lieblingssong. Für alle!"
+    ]
+   ],
+   "tail": 0.6
+  },
+  {
+   "id": "s2",
+   "groups": [
+    [
+     "Ich: 1.247 Mal, aber mit Kopfhörern. Oma: dreimal.",
+     "Ich: tausendzweihundertsiebenundvierzig Mal, aber mit Kopfhörern. Oma: dreimal."
+    ]
+   ],
+   "tail": 0.45
+  },
+  {
+   "id": "s3",
+   "groups": [
+    [
+     "Mein Song ist peinlich. Ich trage Kopfhörer immer. Sogar im Bett.",
+     "Mein Song ist peinlich. Ich trage Kopfhörer immer. Sogar im Bett."
+    ]
+   ],
+   "tail": 0.45
+  },
+  {
+   "id": "s4",
+   "groups": [
+    [
+     "Mein Kumpel Ben hat 499. Er drückt nie wieder auf Play.",
+     "Mein Kumpel Ben hat vierhundertneunundneunzig. Er drückt nie wieder auf Play."
+    ]
+   ],
+   "tail": 0.45
+  },
+  {
+   "id": "s5",
+   "groups": [
+    [
+     "Der Bürgermeister hat 512. Sein Lied dröhnt über den Marktplatz. Alle tanzen. Er kriegt einen Orden.",
+     "Der Bürgermeister hat fünfhundertzwölf. Sein Lied dröhnt über den Marktplatz. Alle tanzen. Er kriegt einen Orden."
+    ]
+   ],
+   "tail": 0.45
+  },
+  {
+   "id": "s5b",
+   "groups": [
+    [
+     "Meine Lehrerin hat sechshundertdrei. In der Pause spielt der Lautsprecher ihren Song. Die ganze Schule macht Polonaise.",
+     "Meine Lehrerin hat sechshundertdrei. In der Pause spielt der Lautsprecher ihren Song. Die ganze Schule macht Polonaise."
+    ]
+   ],
+   "tail": 0.45
+  },
+  {
+   "id": "s6",
+   "groups": [
+    [
+     "Oma hat nur drei. Ihr Hochzeitslied. Sie summt es, und die ganze Stadt singt mit.",
+     "Oma hat nur drei. Ihr Hochzeitslied. Sie summt es, und die ganze Stadt singt mit."
+    ]
+   ],
+   "tail": 0.45
+  },
+  {
+   "id": "s7",
+   "groups": [
+    [
+     "Da klingelt Omas Handy. Klingelton: mein Song! Auf voller Lautstärke, über die ganze Stadt.",
+     "Da klingelt Omas Handy. Klingelton: mein Song! Auf voller Lautstärke, über die ganze Stadt."
+    ]
+   ],
+   "tail": 0.45
+  },
+  {
+   "id": "s8",
+   "groups": [
+    [
+     "Oma lächelt: Schatz, ich zähle mit. 1.247 Mal. Die Wände sind dünn.",
+     "Oma lächelt: Schatz, ich zähle mit. Tausendzweihundertsiebenundvierzig Mal. Die Wände sind dünn."
+    ]
+   ],
+   "tail": 0.45
+  },
+  {
+   "id": "s9",
+   "groups": [
+    [
+     "Die ganze Stadt starrt mich an. Ben lacht sich tot. Ich nehme die Kopfhörer ab.",
+     "Die ganze Stadt starrt mich an. Ben lacht sich tot. Ich nehme die Kopfhörer ab."
+    ]
+   ],
+   "tail": 0.45
+  },
+  {
+   "id": "s9b",
+   "groups": [
+    [
+     "Und jetzt hört wirklich jeder meinen Song. Zum zweiten Mal. Die Stadt singt mit.",
+     "Und jetzt hört wirklich jeder meinen Song. Zum zweiten Mal. Die Stadt singt mit."
+    ]
+   ],
+   "tail": 0.45
+  },
+  {
+   "id": "s10",
+   "groups": [
+    [
+     "Dann knackt der Lautsprecher. Der nächste Song gehört Papa. Seine Zahl: 4.200!",
+     "Dann knackt der Lautsprecher. Der nächste Song gehört Papa. Seine Zahl: viertausendzweihundert!"
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s11",
+   "groups": [
+    [
+     "Wie oft hast du deinen Lieblingssong gehört? Schreib die Zahl in die Kommentare!",
+     "Wie oft hast du deinen Lieblingssong gehört? Schreib die Zahl in die Kommentare!"
+    ]
+   ],
+   "tail": 1.1
+  },
+  {
+   "id": "s12",
+   "groups": [
+    [
+     "Folg mir und schreib Teil zwei in die Kommentare, dann kommt die Fortsetzung!",
+     "Folg mir und schreib Teil zwei in die Kommentare, dann kommt die Fortsetzung!"
+    ]
+   ],
+   "tail": 1.5
+  }
+ ]
+}

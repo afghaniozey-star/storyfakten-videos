@@ -1,7 +1,7 @@
 {
   "name": "Abo-Welt: Jeder Abonnent bekommt ein Land",
   "regel": "Nur wer auf YouTube ABONNIERT und sein Wunschland kommentiert, bekommt ein Land (ein Land pro Person; ist es vergeben, das nächstgrößere freie Nachbarland vorschlagen). Name = YouTube-Handle ohne @, max. 12 Zeichen.",
-  "tag": 16,
+  "tag": 17,
   "laender_gesamt": 195,
   "kommentare_gelesen_bis": "2026-11-18T17:09:26Z",
   "besitzer": [
@@ -297,6 +297,22 @@
         "it"
       ],
       "hinweis": "Keine Kommentare gelesen (vidIQ nicht verfügbar). Besitzer unverändert."
+    },
+    {
+      "tag": 17,
+      "datum": "2026-12-11",
+      "art": "Rundflug über alle 5 echten Besitzer + Noch 190 frei; Frankreich frei (Fakt: meistbesuchtes Land, ca. 100 Mio. Urlauber/Jahr, UN Tourism)",
+      "offen": [
+        "jp",
+        "eg",
+        "nz",
+        "es",
+        "no",
+        "fr",
+        "mx",
+        "it"
+      ],
+      "hinweis": "Keine neuen Wünsche gelesen, keine erfundenen Namen. Besitzer unverändert."
     }
   ]
 }

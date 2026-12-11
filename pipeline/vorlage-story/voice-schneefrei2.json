@@ -1,0 +1,141 @@
+{
+ "engine": "piper",
+ "model": "omni-mann",
+ "length_scale": 0.9,
+ "speed": 1.1,
+ "sentence_silence": 0.15,
+ "tail": 0.35,
+ "lead": 0.1,
+ "scenes": [
+  {
+   "id": "s1",
+   "groups": [
+    [
+     "Ab zehn Zentimetern ist schulfrei! Und Krause verpetzt mich nicht. Er stellt mich ein!",
+     "Ab zehn Zentimetern ist schulfrei! Und Krause verpetzt mich nicht. Er stellt mich ein!"
+    ]
+   ],
+   "tail": 0.6
+  },
+  {
+   "id": "s2",
+   "groups": [
+    [
+     "Was bisher geschah: Ich schaufle zehn Zentimeter, Krause zählt neun Komma neun neun, die Schule bleibt offen.",
+     "Was bisher geschah: Ich schaufle zehn Zentimeter, Krause zählt neun Komma neun neun, die Schule bleibt offen."
+    ]
+   ],
+   "tail": 0.45
+  },
+  {
+   "id": "s3",
+   "groups": [
+    [
+     "Sechs Uhr, Schulhof. Krause hängt mir ein Schild um: Hilfshausmeister. Dabei kann ich nur eins nicht: Mathe.",
+     "Sechs Uhr, Schulhof. Krause hängt mir ein Schild um: Hilfshausmeister. Dabei kann ich nur eins nicht: Mathe."
+    ]
+   ],
+   "tail": 0.45
+  },
+  {
+   "id": "s4",
+   "groups": [
+    [
+     "Mein Kumpel Ben hat sieben Zentimeter und lacht sich tot. Oma hat vier und schippt schneller als ich.",
+     "Mein Kumpel Ben hat sieben Zentimeter und lacht sich tot. Oma hat vier und schippt schneller als ich."
+    ]
+   ],
+   "tail": 0.45
+  },
+  {
+   "id": "s5",
+   "groups": [
+    [
+     "Dann kommt Neuschnee. Zehn Komma zwei. Elf. Zwölf Komma fünf!",
+     "Dann kommt Neuschnee. Zehn Komma zwei. Elf. Zwölf Komma fünf!"
+    ]
+   ],
+   "tail": 0.45
+  },
+  {
+   "id": "s6",
+   "groups": [
+    [
+     "Schulfrei! Diesmal kann Krause nichts machen. Die ganze Stadt tanzt im Schnee.",
+     "Schulfrei! Diesmal kann Krause nichts machen. Die ganze Stadt tanzt im Schnee."
+    ]
+   ],
+   "tail": 0.45
+  },
+  {
+   "id": "s7",
+   "groups": [
+    [
+     "Da ruft der Lautsprecher. Der Bürgermeister: Schulfrei, aber Mathe wird heute nachgeholt. Auf dem Schulhof.",
+     "Da ruft der Lautsprecher. Der Bürgermeister: Schulfrei, aber Mathe wird heute nachgeholt. Auf dem Schulhof."
+    ]
+   ],
+   "tail": 0.45
+  },
+  {
+   "id": "s8",
+   "groups": [
+    [
+     "Krause hat die Aufgaben in den Schnee geschippt. Aufgabe eins: Neun Komma neun neun plus null Komma null eins.",
+     "Krause hat die Aufgaben in den Schnee geschippt. Aufgabe eins: Neun Komma neun neun plus null Komma null eins."
+    ]
+   ],
+   "tail": 0.5
+  },
+  {
+   "id": "s9",
+   "groups": [
+    [
+     "Ich schreibe: Zehn! Das ist das Einzige, was ich kann.",
+     "Ich schreibe: Zehn! Das ist das Einzige, was ich kann."
+    ]
+   ],
+   "tail": 0.45
+  },
+  {
+   "id": "s10",
+   "groups": [
+    [
+     "Krause korrigiert mit der Schaufel. Meine Punktzahl: neun Komma neun neun. Bestanden ist ab zehn.",
+     "Krause korrigiert mit der Schaufel. Meine Punktzahl: neun Komma neun neun. Bestanden ist ab zehn."
+    ]
+   ],
+   "tail": 0.45
+  },
+  {
+   "id": "s11",
+   "groups": [
+    [
+     "Nachsitzen! Morgen, sechs Uhr, Schulhof. Krause hat zwei Schaufeln dabei. Für wen ist die zweite?",
+     "Nachsitzen! Morgen, sechs Uhr, Schulhof. Krause hat zwei Schaufeln dabei. Für wen ist die zweite?"
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s12",
+   "groups": [
+    [
+     "Wie viel ist neun Komma neun neun plus null Komma null eins? Schreib die Zahl in die Kommentare!",
+     "Wie viel ist neun Komma neun neun plus null Komma null eins? Schreib die Zahl in die Kommentare!"
+    ]
+   ],
+   "tail": 1.1
+  },
+  {
+   "id": "s13",
+   "groups": [
+    [
+     "Folg mir und schreib Teil drei in die Kommentare, dann kommt die Fortsetzung!",
+     "Folg mir und schreib Teil drei in die Kommentare, dann kommt die Fortsetzung!"
+    ]
+   ],
+   "tail": 1.5
+  }
+ ]
+}
