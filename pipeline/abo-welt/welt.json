@@ -1,7 +1,7 @@
 {
   "name": "Abo-Welt: Jeder Abonnent bekommt ein Land",
   "regel": "Nur wer auf YouTube ABONNIERT und sein Wunschland kommentiert, bekommt ein Land (ein Land pro Person; ist es vergeben, das nächstgrößere freie Nachbarland vorschlagen). Name = YouTube-Handle ohne @, max. 12 Zeichen.",
-  "tag": 17,
+  "tag": 18,
   "laender_gesamt": 195,
   "kommentare_gelesen_bis": "2026-11-18T17:09:26Z",
   "besitzer": [
@@ -313,6 +313,26 @@
         "it"
       ],
       "hinweis": "Keine neuen Wünsche gelesen, keine erfundenen Namen. Besitzer unverändert."
+    },
+    {
+      "tag": 18,
+      "datum": "2026-12-12",
+      "art": "Länder-Duell: LAITH (Australien) gegen FINNY (Kanada) um NEUSEELAND (frei, Abstimmung per Kommentar; Fakt: mehr als 4 Mal so viele Schafe wie Menschen, über 20 Mio. Schafe, Stats NZ, nicht online nachgeprüft)",
+      "offen": [
+        "jp",
+        "eg",
+        "nz",
+        "es",
+        "no",
+        "fr",
+        "mx",
+        "it"
+      ],
+      "globi": [
+        "ru",
+        "in"
+      ],
+      "hinweis": "Keine Kommentare gelesen. Besitzer unverändert. Video 43,4 s; tools/abowelt_tag18.py"
     }
   ]
 }

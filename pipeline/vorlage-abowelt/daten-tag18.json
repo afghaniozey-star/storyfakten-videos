@@ -1,0 +1,19 @@
+{
+ "ereignis": "Länder-Duell: LAITH (Australien) gegen FINNY (Kanada) um NEUSEELAND",
+ "tag": 18,
+ "datum": "2026-12-12",
+ "land": {
+  "code": "nz",
+  "land_de": "NEUSEELAND",
+  "status": "frei – Duell per Kommentar"
+ },
+ "fakten": [
+  {
+   "szene": "s4/s5",
+   "gesprochen": "Neuseeland hat mehr als vier Mal so viele Schafe wie Menschen! Über zwanzig Millionen Schafe!",
+   "anzeige": "> 4 Schafe pro Mensch",
+   "quelle": "Stats NZ (Landwirtschaftserhebung: ca. 23-25 Mio. Schafe 2023/24; Einwohner ca. 5,2-5,3 Mio.) – nicht online nachgeprüft"
+  }
+ ],
+ "quellenzeile": "Schafe: Stats NZ, ca. 23-25 Mio. · Karte: svg-maps (CC BY 4.0)"
+}
