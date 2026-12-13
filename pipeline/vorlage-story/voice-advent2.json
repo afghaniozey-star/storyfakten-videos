@@ -1,0 +1,141 @@
+{
+ "engine": "piper",
+ "model": "omni-mann",
+ "length_scale": 0.9,
+ "speed": 1.1,
+ "sentence_silence": 0.15,
+ "tail": 0.35,
+ "lead": 0.1,
+ "scenes": [
+  {
+   "id": "s1",
+   "groups": [
+    [
+     "Ab 2 Türchen: Schokospur! In dieser Stadt darf man nur 1 Türchen am Tag öffnen. Wer mehr öffnet, zieht eine Spur aus Schokolade hinter sich her.",
+     "Ab zwei Türchen: Schokospur! In dieser Stadt darf man nur ein Türchen am Tag öffnen. Wer mehr öffnet, zieht eine Spur aus Schokolade hinter sich her."
+    ]
+   ],
+   "tail": 0.6
+  },
+  {
+   "id": "s2",
+   "groups": [
+    [
+     "Ich: 11 Türchen. Heute. Vor dem Frühstück. Oma: 1. Wie jeden Tag.",
+     "Ich: elf Türchen. Heute. Vor dem Frühstück. Oma: eins. Wie jeden Tag."
+    ]
+   ],
+   "tail": 0.45
+  },
+  {
+   "id": "s3",
+   "groups": [
+    [
+     "Mein Trick: Ich laufe rückwärts und esse meine Spur einfach selbst auf. Nur nachts hab ich ein Problem. Ich schlafwandle.",
+     "Mein Trick: Ich laufe rückwärts und esse meine Spur einfach selbst auf. Nur nachts hab ich ein Problem. Ich schlafwandle."
+    ]
+   ],
+   "tail": 0.45
+  },
+  {
+   "id": "s4",
+   "groups": [
+    [
+     "Mein Kumpel Ben hat 3 geöffnet. Ihm folgen jetzt 2 Tauben und ein Dackel.",
+     "Mein Kumpel Ben hat drei geöffnet. Ihm folgen jetzt zwei Tauben und ein Dackel."
+    ]
+   ],
+   "tail": 0.45
+  },
+  {
+   "id": "s5",
+   "groups": [
+    [
+     "Der Bürgermeister hat alle 24 aufgerissen. Seine Spur reicht bis ins Nachbardorf. Er nennt das: Weihnachtsmarkt.",
+     "Der Bürgermeister hat alle vierundzwanzig aufgerissen. Seine Spur reicht bis ins Nachbardorf. Er nennt das: Weihnachtsmarkt."
+    ]
+   ],
+   "tail": 0.45
+  },
+  {
+   "id": "s6",
+   "groups": [
+    [
+     "Und Oma? Keine Spur. Ihr Kalender hat 24 Türchen. Auf jedem steht eine 1. Sie sagt: Ich öffne immer nur die Eins.",
+     "Und Oma? Keine Spur. Ihr Kalender hat vierundzwanzig Türchen. Auf jedem steht eine Eins. Sie sagt: Ich öffne immer nur die Eins."
+    ]
+   ],
+   "tail": 0.45
+  },
+  {
+   "id": "s7",
+   "groups": [
+    [
+     "Heute Morgen wache ich auf. Meine Füße sind braun. Mein Kissen riecht nach Nougat.",
+     "Heute Morgen wache ich auf. Meine Füße sind braun. Mein Kissen riecht nach Nougat."
+    ]
+   ],
+   "tail": 0.45
+  },
+  {
+   "id": "s8",
+   "groups": [
+    [
+     "Draußen: eine riesige Schokospur. Quer durch die ganze Stadt. Alle folgen ihr. Der Dackel ganz vorne.",
+     "Draußen: eine riesige Schokospur. Quer durch die ganze Stadt. Alle folgen ihr. Der Dackel ganz vorne."
+    ]
+   ],
+   "tail": 0.45
+  },
+  {
+   "id": "s9",
+   "groups": [
+    [
+     "Die Spur beginnt bei Omas Kalender. Alle 24 Türchen: leer.",
+     "Die Spur beginnt bei Omas Kalender. Alle vierundzwanzig Türchen: leer."
+    ]
+   ],
+   "tail": 0.5
+  },
+  {
+   "id": "s10",
+   "groups": [
+    [
+     "Und sie endet an meinem Bett. Über meinem Kopf: 35.",
+     "Und sie endet an meinem Bett. Über meinem Kopf: fünfunddreißig."
+    ]
+   ],
+   "tail": 0.6
+  },
+  {
+   "id": "s11",
+   "groups": [
+    [
+     "Oma grinst und stellt eine Kamera auf. Heute Nacht wird gefilmt.",
+     "Oma grinst und stellt eine Kamera auf. Heute Nacht wird gefilmt."
+    ]
+   ],
+   "tail": 0.9
+  },
+  {
+   "id": "s12",
+   "groups": [
+    [
+     "Wie viele Türchen sind bei dir schon offen?",
+     "Wie viele Türchen sind bei dir schon offen?"
+    ]
+   ],
+   "tail": 1.1
+  },
+  {
+   "id": "s13",
+   "groups": [
+    [
+     "Folg mir und schreib „Teil 2“ in die Kommentare, dann kommt die Fortsetzung!",
+     "Folg mir und schreib Teil zwei in die Kommentare, dann kommt die Fortsetzung!"
+    ]
+   ],
+   "tail": 1.5
+  }
+ ]
+}

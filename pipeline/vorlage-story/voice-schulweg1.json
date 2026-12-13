@@ -1,0 +1,141 @@
+{
+ "engine": "piper",
+ "model": "omni-mann",
+ "length_scale": 0.9,
+ "speed": 1.1,
+ "sentence_silence": 0.15,
+ "tail": 0.35,
+ "lead": 0.1,
+ "scenes": [
+  {
+   "id": "s1",
+   "groups": [
+    [
+     "Ab 3 Minuten: Eisfigur! In dieser Stadt friert man an der Bushaltestelle fest, wenn man länger als 3 Minuten wartet.",
+     "Ab drei Minuten: Eisfigur! In dieser Stadt friert man an der Bushaltestelle fest, wenn man länger als drei Minuten wartet."
+    ]
+   ],
+   "tail": 0.6
+  },
+  {
+   "id": "s2",
+   "groups": [
+    [
+     "Ich: 11 Minuten. Jeden Morgen. Mama: 0. Sie fährt Auto.",
+     "Ich: elf Minuten. Jeden Morgen. Mama: null. Sie fährt Auto."
+    ]
+   ],
+   "tail": 0.45
+  },
+  {
+   "id": "s3",
+   "groups": [
+    [
+     "Mein Geheimnis: Ich will einfrieren. Eisfiguren müssen nicht in die Schule. Gilt als entschuldigt.",
+     "Mein Geheimnis: Ich will einfrieren. Eisfiguren müssen nicht in die Schule. Gilt als entschuldigt."
+    ]
+   ],
+   "tail": 0.45
+  },
+  {
+   "id": "s4",
+   "groups": [
+    [
+     "Mein Kumpel Ben wartet 4 Minuten. Nur seine Haare sind gefroren. Die stehen seit Dienstag.",
+     "Mein Kumpel Ben wartet vier Minuten. Nur seine Haare sind gefroren. Die stehen seit Dienstag."
+    ]
+   ],
+   "tail": 0.45
+  },
+  {
+   "id": "s5",
+   "groups": [
+    [
+     "Der Bürgermeister wartet 20 Minuten. Die Tauben halten ihn für ein Denkmal. Er hat jetzt ein eigenes Schild.",
+     "Der Bürgermeister wartet zwanzig Minuten. Die Tauben halten ihn für ein Denkmal. Er hat jetzt ein eigenes Schild."
+    ]
+   ],
+   "tail": 0.45
+  },
+  {
+   "id": "s6",
+   "groups": [
+    [
+     "Und Mama? 0 Minuten. Sie fährt im warmen Auto vorbei und winkt. Mit Sitzheizung.",
+     "Und Mama? Null Minuten. Sie fährt im warmen Auto vorbei und winkt. Mit Sitzheizung."
+    ]
+   ],
+   "tail": 0.45
+  },
+  {
+   "id": "s7",
+   "groups": [
+    [
+     "Heute stehe ich wieder da. 3 Minuten. 5. 11! Ich bin ein Eisblock. Schule fällt aus. Perfekt.",
+     "Heute stehe ich wieder da. Drei Minuten. Fünf. Elf! Ich bin ein Eisblock. Schule fällt aus. Perfekt."
+    ]
+   ],
+   "tail": 0.45
+  },
+  {
+   "id": "s8",
+   "groups": [
+    [
+     "Da hupt es. Der Schulbus. Am Steuer sitzt: Mama.",
+     "Da hupt es. Der Schulbus. Am Steuer sitzt: Mama."
+    ]
+   ],
+   "tail": 0.5
+  },
+  {
+   "id": "s9",
+   "groups": [
+    [
+     "Sie ist seit heute Busfahrerin. Sie holt einen Föhn raus und taut mich auf. Vor der ganzen Klasse.",
+     "Sie ist seit heute Busfahrerin. Sie holt einen Föhn raus und taut mich auf. Vor der ganzen Klasse."
+    ]
+   ],
+   "tail": 0.45
+  },
+  {
+   "id": "s10",
+   "groups": [
+    [
+     "Alle lachen. Mama sagt: Ab morgen hält der Bus direkt vor deiner Haustür. 0 Minuten Warten.",
+     "Alle lachen. Mama sagt: Ab morgen hält der Bus direkt vor deiner Haustür. Null Minuten Warten."
+    ]
+   ],
+   "tail": 0.5
+  },
+  {
+   "id": "s11",
+   "groups": [
+    [
+     "Nur eins verstehe ich nicht: Warum kam ihr Bus heute genau 11 Minuten zu spät?",
+     "Nur eins verstehe ich nicht: Warum kam ihr Bus heute genau elf Minuten zu spät?"
+    ]
+   ],
+   "tail": 0.9
+  },
+  {
+   "id": "s12",
+   "groups": [
+    [
+     "Wie lange wartest du morgens auf den Bus?",
+     "Wie lange wartest du morgens auf den Bus?"
+    ]
+   ],
+   "tail": 1.1
+  },
+  {
+   "id": "s13",
+   "groups": [
+    [
+     "Folg mir und schreib „Teil 2“ in die Kommentare, dann kommt die Fortsetzung!",
+     "Folg mir und schreib Teil zwei in die Kommentare, dann kommt die Fortsetzung!"
+    ]
+   ],
+   "tail": 1.5
+  }
+ ]
+}
