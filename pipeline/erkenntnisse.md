@@ -564,3 +564,37 @@ Beibehalten: Türme-Grundformat (stabile ~3.000 Aufrufe), Schlussfrage im Text, 
 - Alle anderen: Verwandten-Fragen TT 504 / IG 940, Suchverlauf TT 621 / IG 1.339 (TT Ø 14,7 s = 22 %), 2016-Foto TT 1.192 / IG 1.167 (TT Ø 14,8 s = 21 %). Ausschlaf (TT 471 / IG 168) und Schulwoche (keine Daten) noch zu früh für Schlüsse.
 - Muster (n=1, nur Hinweis): Schneefrei = konkreter Schul-Wunsch (schulfrei) mit Zahlenfrage "Wie viele cm?"; Peinlichkeits-Themen (Suchverlauf, 2016-Foto) halten auf TT nur ~21 % der Länge. Konkrete Wunsch-/Schul-Themen mit eigener Zahl zur Antwort weiter testen. TT und IG streuen stark auseinander (Schneefrei 6.130 vs. 1.324), Plattformen einzeln bewerten.
 - Daten-Lücken: Kommentartexte liefert Buffer nicht (nur Anzahl), Teil-2-Bezug auf echte Kommentare daher nicht prüfbar.
+
+#### Trend-Scout 13.12.2026 (Themen-/Trendvorrat bis Mi 16.12.; je 5 Ideen pro Tag; Screenshot-Stadt liegt schon im Vorrat)
+- Web (1x): wieder keine belastbaren DE-Dez.-2026-Trendlisten (nur Vorjahres-Charts, Jahresrueckblicke, Wochenlisten ohne Inhalt). Anlass daher: 3. Advent, letzte Schulwoche, Ferienstart, Weihnachten, Silvester, Winter. Format unveraendert: Zahlengrenze in den ersten 2 s, Split Ich vs. Person, Twist ab ~25 s, Frage mit Zahl. Winkel: konkrete Alltags-/Schulwuensche mit eigener Zahl (Schneefrei-Muster) plus Peinlichkeit.
+- So 13.12. (3. Advent):
+  1) **Adventskalender-Stadt (TAGES-TREND HEUTE):** max 1 Tuerchen pro Tag, wer am 13. schon Tuerchen 24 geoeffnet hat, dem laeuft eine Schokospur nach (Stadt zeigt auf ihn). Grenze "AB 2 TUERCHEN = SPUR". Ich 11 vs. Oma 1. Twist: Omas Kalender hat 24 gleiche Tuerchen, Schokospur fuehrt zu mir. Frage: Wie viele Tuerchen sind bei dir schon offen?
+  2) Lichterketten-Stadt: max 2 Lichterketten pro Fenster, ab der 3. blendet das Haus Passanten. Ich 9 vs. Opa 1 (Kerze). Twist: Opas Kerze sieht man am weitesten.
+  3) Zimtstern-Stadt: max 5 Plaetzchen vor dem Essen, ab dem 6. Teller kippt. Ich 14 vs. Papa 0 (Diaet). Twist: Papa hat sie versteckt.
+  4) Handschuh-Stadt: max 1 verlorener Handschuh pro Winter, ab dem 2. haengt er an jedem Zaun. Ich 6 vs. Mama 0.
+  5) Mueze-Stadt: max 3 Muetzen pro Kopf, ab der 4. wird der Kopf Kugel. Ich 7 vs. Opa 1 (Strickmuetze von Oma).
+- Mo 14.12.:
+  1) Schulweg-Kaelte-Stadt: ab 3 Min Warten an der Bushaltestelle friert man als Eisfigur fest. Ich 11 Min vs. Mama 0 (faehrt Auto). Twist: Bus kommt, Eisfigur rennt trotzdem hinterher.
+  2) Zeugnis-Stadt: ab 3 Vieren leuchtet der Rucksack rot. Ich 2 vs. Cousin 4. Twist: Cousin hat ein Zeugnis von 2016.
+  3) Akku-Stadt: unter 10 % piept die Person. Ich 3 % vs. Papa 100 % (Handy aus). 
+  4) Hausschuh-Stadt: max 2 Paar Hausschuhe, ab dem 3. laufen sie allein. Ich 5 vs. Oma 1.
+  5) Pausenbrot-Stadt: Brot tauschen max 1x, ab dem 2. Tausch kommt Brotpolizei. Ich 4 vs. Freund 0. Twist: Das Brot war meins.
+- Di 15.12.:
+  1) Wichtelgeschenk-Stadt: Geschenk max 5 Euro, ab 6 Euro Alarm "ZU TEUER". Ich 12 vs. Klassenkamerad 0,50. Twist: sein Geschenk gewinnt.
+  2) Geschenkpapier-Stadt: max 2 Lagen, ab der 3. rollt das Paket davon. Ich 8 vs. Opa 1 (Zeitung).
+  3) Sofa-Stadt: ab 4 Std am Stueck Liegen waechst die Couch fest. Ich 9 vs. Papa 12 (schnarcht).
+  4) Wunschzettel-Stadt (aus Reserve 11.12.).
+  5) Glitzer-Stadt: max 1 Glitzerkarte, ab der 2. glitzert man bis Ostern. Ich 6 vs. Oma 0.
+- Mi 16.12.:
+  1) Ferien-Countdown-Stadt: letzter Schultag, ab 2 Tage vor Ferien stoppen die Uhren der Schule. Ich zaehle 48 Std vs. Lehrerin 0. Twist: Ihre Uhr geht rueckwaerts.
+  2) Silvester-Wachbleib-Stadt: ab 24 Uhr max 1 Gaehnen, ab dem 2. schlaeft die Stadt ein. Ich 0 (schwoert) vs. Oma 5.
+  3) Schlitten-Stadt: max 3 Fahrten pro Huegel, ab der 4. Hang zieht Dich zurueck nach oben. Ich 17 vs. Opa 1.
+  4) Raclette-Stadt: max 2 Pfaennchen, ab dem 3. Kaesefaden bis ins Wohnzimmer. Ich 9 vs. Mama 2.
+  5) Schneemann-Stadt: Schneemann max 3 Kugeln, ab der 4. dreht er sich zu Dir um. Ich 6 Kugeln vs. Opa 3 mit Mohrruebe.
+- Tages-Trend heute (So 13.12.): Adventskalender-Stadt (Anlass 3. Advent, eigene Zahl "Wie viele Tuerchen offen?").
+
+## Stand 13.12.2026 (Analyse, Buffer-Stand 12.12. 14:07 TT / 19:29 IG; Kennzahlen hinken ~24 h; n = 6 Teil-1-Videos 10.-12.12. + Schneefrei T2)
+- Kein neuer Gewinner: Jahresrückblick IG 1.316 / TT 197 (Frühwert), Ausschlaf TT 635 / IG 408, Schulwoche TT 644 / IG 211, Kontaktnamen IG 1.105 (TT unbekannt), Stalk nur ~4 h (TT 211 / IG 318). Schneefrei T1 (TT 6.229) bleibt der einzige Ausreißer seit Profil T1 (n=1).
+- Teil 2 bricht erneut ein bzw. ist unklar: Schneefrei T2 IG 2.335 (besser als T1 1.330, 7 Saves), TT-Messung 215 nach ~1 Tag stehengeblieben (Reach 0) = unbekannt, nicht schlecht belegt. Auf IG trägt der Teil 2 also eher als auf TT; Teil 3 erst nach TT-Nachmessung.
+- Halt vs. Reichweite: Jahresrückblick hält auf IG Ø 45,9 s (62 %), Ausschlaf/Peinlichkeits-Themen auf TT nur ~15-20 s (Hook-Verlust in den ersten 3 s). Ausschlaf TT hat Like-Rate 104/1k + 3 Komm. bei kleiner Reichweite -> Interesse da, Verbreitung fehlt. Kommentare bleiben 0-3 pro Video; Kommentartexte liefert Buffer nicht.
+- Daten-Lücken: TT-Werte für Kontaktnamen = 0 (unbekannt), Stalk/Jahresrückblick-TT nur Frühwerte; Nachmessung 14.12.
