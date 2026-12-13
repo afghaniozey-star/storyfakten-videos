@@ -64,7 +64,7 @@ S = {}
 def split(sfx):
     L = (winter_street() + haltestelle(110, 1540, .9) + fig(ich_(f"i{sfx}", "grin", arm=("down", "down")), 300, 1540, 1.0) + eis(300, 1540, 1.0) +
          zahl(f"zi{sfx}", 300, ZY(1540, 1.0) - 50, 11, .8, "MINUTEN") + sign(f"zr{sfx}", 270, 1640, 440, 110, ["ICH"], col="#fff", size=70))
-    R = (winter_street().replace("#8ecae6", "#ffe5b4") + auto(830, 1560, .75, driver=fig(mama_(f"o{sfx}", "happy", arm=("down", "front")), 20, -150, .5)) +
+    R = (winter_street().replace("#8ecae6", "#ffe5b4") + auto(830, 1560, .75, driver=fig(mama_(f"o{sfx}", "happy", arm=("down", "front")), 20, -50, .5)) +
          zahl(f"zo{sfx}", 810, 1110, 0, .8, "MINUTEN") + sign(f"zs{sfx}", 810, 1640, 440, 110, ["MAMA"], col=GOLD, size=70))
     return (f'<defs><clipPath id="cl{sfx}"><rect width="540" height="1920"/></clipPath><clipPath id="cr{sfx}"><rect x="540" width="540" height="1920"/></clipPath></defs>'
             f'<g clip-path="url(#cl{sfx})">{L}</g><g clip-path="url(#cr{sfx})">{R}</g><rect x="532" width="16" height="1920" fill="#fff" stroke="#111" stroke-width="4"/>' +
@@ -72,38 +72,38 @@ def split(sfx):
 S["SPLIT"] = split("a"); S["LOOP"] = split("z")
 # --- s3 Geheimnis: ich will einfrieren
 S["GEHEIM"] = (winter_street() + haltestelle(860, 1850, 1.1) + fig(ich_("i3", "grin", arm=("up", "up")), 460, 1850, 1.4) + eis(460, 1850, 1.4, "e3", vis=False) +
-               sign("ew", 540, 470, 960, 150, ["ICH WILL EINFRIEREN 🧊"], col="#fff", size=64, vis=False, rot=-3) +
-               sign("en", 540, 680, 900, 150, ["= ENTSCHULDIGT ✅"], col=GOLD, size=72, vis=False, rot=3))
+               sign("ew", 540, 700, 960, 150, ["ICH WILL EINFRIEREN 🧊"], col="#fff", size=64, vis=False, rot=-3) +
+               sign("en", 540, 900, 900, 150, ["= ENTSCHULDIGT ✅"], col=GOLD, size=72, vis=False, rot=3))
 # --- s4 Ben 4 Min, Haare gefroren
 S["BEN"] = (winter_street() + fig(person("b4", "ben", "#a2d2ff", "#06d6a0", skin="#c68642", exprs=("smug", "grin", "shock"), start="grin", arm=("hip", "hip")), 540, 1820, 1.5) +
-            zahl("zb", 540, ZY(1820, 1.5) - 70, 4, .85, "MINUTEN") + sign("hg", 540, 1000, 900, 150, ["HAARE GEFROREN 🥶"], col="#fff", size=72, vis=False, rot=-3) +
-            sign("sd", 540, 1000, 900, 150, ["SEIT DIENSTAG 📅"], col=GOLD, size=76, vis=False, rot=3))
+            zahl("zb", 540, ZY(1820, 1.5) - 70, 4, .85, "MINUTEN") + sign("hg", 540, 1480, 900, 150, ["HAARE GEFROREN 🥶"], col="#fff", size=72, vis=False, rot=-3) +
+            sign("sd", 540, 1480, 900, 150, ["SEIT DIENSTAG 📅"], col=GOLD, size=76, vis=False, rot=3))
 # --- s5 Bürgermeister 20 Min = Denkmal mit Tauben + eigenem Schild
 S["BGM"] = (winter_street() + fig(bgm_("m5", "smug", arm=("up", "front")), 640, 1750, 1.25) + eis(640, 1750, 1.25) +
             f'<g id="tb5" opacity="0">{taube(560, 1060, .9)}{taube(760, 1080, .8, True)}</g>' + zahl("z5", 640, 640, 20, .8, "MINUTEN") +
-            sign("dm", 540, 330, 900, 150, ["DENKMAL? 🗿"], col="#fff", size=80, vis=False, rot=-3) +
+            sign("dm", 540, 560, 900, 150, ["DENKMAL? 🗿"], col="#fff", size=80, vis=False, rot=-3) +
             f'<g id="ps" opacity="0">{haltestelle(190, 1820, .9)}</g>' + sign("es", 220, 1160, 380, 110, ["BÜRGERMEISTER"], col="#2dc653", fg="#fff", size=40, vis=False, rot=0))
 # --- s6 Mama 0 Min im warmen Auto
-S["MAMA"] = (winter_street() + haltestelle(120, 1700, .9) + auto(600, 1760, 1.2, driver=fig(mama_("m6", "happy", arm=("up", "front")), 20, -150, .5)) +
-             zahl("z6", 600, 900, 0, .9, "MINUTEN") + sign("wi", 540, 380, 900, 150, ["👋 WINKT"], col="#fff", size=80, vis=False, rot=-3) +
-             sign("sh", 540, 380, 900, 150, ["SITZHEIZUNG 🔥"], col=RED, fg="#fff", size=80, vis=False, rot=3))
+S["MAMA"] = (winter_street() + haltestelle(120, 1700, .9) + auto(600, 1760, 1.2, driver=fig(mama_("m6", "happy", arm=("up", "front")), 20, -50, .5)) +
+             zahl("z6", 600, 900, 0, .9, "MINUTEN") + sign("wi", 540, 600, 900, 150, ["👋 WINKT"], col="#fff", size=80, vis=False, rot=-3) +
+             sign("sh", 540, 600, 900, 150, ["SITZHEIZUNG 🔥"], col=RED, fg="#fff", size=80, vis=False, rot=3))
 # --- s7 Heute: 3 … 5 … 11 Minuten, Eisblock, perfekt
 S["HEUTE"] = (winter_street() + haltestelle(870, 1850, 1.1) + fig(ich_("i7", "determined", arm=("down", "down"), exprs=EXI), 440, 1850, 1.35) + eis(440, 1850, 1.35, "e7", vis=False) +
-              rotzahl("z7", 440, 560, 3, .9, "MINUTEN") + sign("pf", 540, 330, 900, 150, ["PERFEKT 😎"], col=GOLD, size=84, vis=False, rot=-3))
+              rotzahl("z7", 440, 560, 3, .9, "MINUTEN") + sign("pf", 540, 600, 900, 150, ["PERFEKT 😎"], col=GOLD, size=84, vis=False, rot=-3))
 # --- s8 Hupen, Schulbus, am Steuer Mama
 S["BUS"] = (winter_street() + fig(ich_("i8", "grin", arm=("down", "down")), 170, 1850, .95) + eis(170, 1850, .95) +
-            f'<g id="bus8">{bus(660, 1800, 1.0, driver=fig(mama_("m8", "shock", arm=("down", "front"), exprs=("smug", "shock")), -385, -150, .55), kids=bkids("8"))}</g>' +
-            sign("hp", 540, 400, 700, 150, ["HUUUP! 📢"], col="#fff", size=90, vis=False, rot=-3) + sign("st8", 540, 600, 960, 150, ["AM STEUER: MAMA 😱"], col=RED, fg="#fff", size=70, vis=False, rot=3))
+            f'<g id="bus8">{bus(660, 1800, 1.0, driver=fig(mama_("m8", "shock", arm=("down", "front")), -385, -150, .55), kids=bkids("8"))}</g>' +
+            sign("hp", 540, 700, 700, 150, ["HUUUP! 📢"], col="#fff", size=90, vis=False, rot=-3) + sign("st8", 540, 900, 960, 150, ["AM STEUER: MAMA 😱"], col=RED, fg="#fff", size=70, vis=False, rot=3))
 # --- s9 Busfahrerin mit Föhn taut mich auf, vor der Klasse
 S["FOEHN"] = (winter_street() + bus(700, 1480, .8, kids=bkids("9")) + fig(mama_("m9", "grin", arm=("down", "front"), extra=""), 760, 1880, 1.15) +
               f'<g id="fo">{foehn(820, 1440, .85, 180)}</g>' + fig(ich_("i9", "panic", arm=("down", "down")), 240, 1880, 1.15) + eis(240, 1880, 1.15, "e9") +
-              sign("bf", 540, 330, 960, 150, ["BUSFAHRERIN 🚌"], col=GOLD, size=80, vis=False, rot=-3) + sign("fh", 540, 330, 900, 150, ["FÖHN AN 💨"], col="#fff", size=84, vis=False, rot=3) +
-              sign("vk", 540, 520, 960, 150, ["VOR DER GANZEN KLASSE 😳"], col=RED, fg="#fff", size=56, vis=False, rot=-2))
+              sign("bf", 540, 650, 960, 150, ["BUSFAHRERIN 🚌"], col=GOLD, size=80, vis=False, rot=-3) + sign("fh", 540, 650, 900, 150, ["FÖHN AN 💨"], col="#fff", size=84, vis=False, rot=3) +
+              sign("vk", 540, 850, 960, 150, ["VOR DER GANZEN KLASSE 😳"], col=RED, fg="#fff", size=56, vis=False, rot=-2))
 # --- s10 Alle lachen, Bus ab morgen vor der Haustür
 S["LACH"] = (room_bg("#ffe8d6", "#c8a27c", win=False) + '<rect x="160" y="560" width="300" height="640" rx="12" fill="#6b4226" stroke="#111" stroke-width="10"/><circle cx="420" cy="900" r="18" fill="#ffd166" stroke="#111" stroke-width="4"/>' +
              f'<g id="bus10" opacity="0">{bus(760, 1640, .6, kids=bkids("10"))}</g>' + fig(mama_("m10", "smug", arm=("hip", "front")), 820, 1900, 1.0) +
              fig(ich_("i10", "panic", arm=("up", "up")), 300, 1900, 1.1) +
-             sign("al", 540, 330, 900, 150, ["ALLE LACHEN 😂"], col="#fff", size=80, vis=False, rot=-3) + sign("ht", 540, 330, 1000, 150, ["🚪 VOR DER HAUSTÜR"], col=GOLD, size=70, vis=False, rot=3) +
+             sign("al", 540, 560, 900, 150, ["ALLE LACHEN 😂"], col="#fff", size=80, vis=False, rot=-3) + sign("ht", 540, 560, 1000, 150, ["🚪 VOR DER HAUSTÜR"], col=GOLD, size=70, vis=False, rot=3) +
              zahl("z10", 540, 1200, 0, .8, "MINUTEN", vis=False))
 # --- s11 Offenes Ende: Warum 11 Minuten zu spät?
 S["OFFEN"] = (winter_street() + fig(mama_("m11", "smug", arm=("down", "front")), 780, 1880, 1.35) + fig(ich_("i11", "squint", arm=("down", "front")), 260, 1880, 1.1) +
@@ -129,7 +129,7 @@ cut(w("s2", "fährt") - .1, 540, 960, 1.0)
 scene("s3", (460, 1300, 1.05), [dict(pop="ew", word="einfrieren", dt=-.25, cam=(540, 900, 1.15), sfx="boing"), dict(pop="e3", word="Eisfiguren", dt=-.2, cam=(460, 1400, 1.2), sfx="klong", shake=1),
                                 dict(pop="en", word="entschuldigt", dt=-.25, hide="ew", cam=(540, 1000, 1.1), sfx="chime")])
 # s4 Ben
-scene("s4", (540, 1250, 1.05), [dict(pop="hg", word="Haare", dt=-.15, cam=(540, 1000, 1.25), sfx="boing"), dict(pop="sd", word="Dienstag", dt=-.25, hide="hg", cam=(540, 1100, 1.1), sfx="pop")])
+scene("s4", (540, 1250, 1.05), [dict(pop="hg", word="Haare", dt=-.15, cam=(540, 1150, 1.15), sfx="boing"), dict(pop="sd", word="Dienstag", dt=-.25, hide="hg", cam=(540, 1100, 1.1), sfx="pop")])
 J.append(f'tl.to("#b4", {{ y: -18, duration: .2, yoyo: true, repeat: 9, ease: "sine.inOut" }}, {F(t["s4"])});')
 # s5 Bürgermeister
 scene("s5", (640, 1250, 1.0), [dict(pop="tb5", word="Tauben", dt=-.2, cam=(640, 1000, 1.3), sfx="pop"), dict(pop="dm", word="Denkmal", dt=-.2, cam=(540, 900, 1.05), sfx="boing"),
