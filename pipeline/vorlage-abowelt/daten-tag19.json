@@ -1,0 +1,19 @@
+{
+ "ereignis": "Globi schnappt sich SÜDAFRIKA – „Holt es zurück!“ (Rundflug über die 5 echten Besitzer)",
+ "tag": 19,
+ "datum": "2026-12-13",
+ "land": {
+  "code": "za",
+  "land_de": "SÜDAFRIKA",
+  "status": "von Globi geschnappt – zurückholen per Kommentar"
+ },
+ "fakten": [
+  {
+   "szene": "s4/s5",
+   "gesprochen": "Südafrika hat gleich drei Hauptstädte! Pretoria, Kapstadt und Bloemfontein!",
+   "anzeige": "3 HAUPTSTÄDTE",
+   "quelle": "Regierung Südafrikas (gov.za): Pretoria = Regierungssitz, Kapstadt = Parlament, Bloemfontein = Oberstes Berufungsgericht; CIA World Factbook"
+  }
+ ],
+ "quellenzeile": "Hauptstädte: gov.za / CIA World Factbook · Karte: svg-maps (CC BY 4.0)"
+}
