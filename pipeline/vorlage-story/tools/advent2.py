@@ -63,35 +63,35 @@ def split(sfx):
 S["SPLIT"] = split("a"); S["LOOP"] = split("z")
 # --- s3 Trick: rückwärts laufen + Spur aufessen, Schlafwandler
 S["TRICK"] = (street_bg() + spur("M1080 1700 Q900 1620 760 1700 Q640 1760 560 1700", 54) + fig(ich_("i3", "grin", arm=("down", "front")), 430, 1850, 1.3) +
-              sign("rw", 540, 520, 900, 150, ["⬅ RÜCKWÄRTS"], col="#fff", size=84, vis=False, rot=-3) + sign("ea", 540, 520, 940, 150, ["ICH ESS SIE AUF 😋"], col=GOLD, size=70, vis=False, rot=3) +
-              sign("sw", 540, 760, 900, 160, ["😴 SCHLAFWANDLER"], col="#3a0ca3", fg="#fff", size=76, vis=False, rot=-2))
+              sign("rw", 540, 700, 900, 150, ["⬅ RÜCKWÄRTS"], col="#fff", size=84, vis=False, rot=-3) + sign("ea", 540, 700, 940, 150, ["ICH ESS SIE AUF 😋"], col=GOLD, size=70, vis=False, rot=3) +
+              sign("sw", 540, 920, 900, 160, ["😴 SCHLAFWANDLER"], col="#3a0ca3", fg="#fff", size=76, vis=False, rot=-2))
 # --- s4 Ben 3 Türchen, 2 Tauben + Dackel folgen
 S["BEN"] = (street_bg() + spur("M1080 1760 Q800 1700 560 1780 Q380 1830 250 1760", 44) + fig(ben("b4", "grin", ("up", "up")), 300, 1800, 1.3) + zahl("zb", 300, ZY(1800, 1.3) - 20, 3, .9, "TÜRCHEN") +
             f'<g id="tb" opacity="0">{taube(620, 1760, 1.2, True)}{taube(780, 1720, 1.0, True)}</g><g id="dk" opacity="0">{dackel(900, 1860, 1.0, True)}</g>' +
-            sign("tbs", 540, 560, 900, 150, ["+ 2 TAUBEN 🐦"], col="#fff", size=80, vis=False, rot=-3) + sign("dks", 540, 760, 900, 150, ["+ 1 DACKEL 🐶"], col=GOLD, size=80, vis=False, rot=3))
+            sign("tbs", 600, 820, 900, 150, ["+ 2 TAUBEN 🐦"], col="#fff", size=80, vis=False, rot=-3) + sign("dks", 600, 1000, 900, 150, ["+ 1 DACKEL 🐶"], col=GOLD, size=80, vis=False, rot=3))
 # --- s5 Bürgermeister 24, Spur bis ins Nachbardorf
 S["BGM"] = (street_bg() + spur("M640 1820 Q400 1640 200 1460 Q80 1340 -40 1310", 60) + fig(bgm_("m5", "smug", arm=("up", "front")), 700, 1850, 1.4) + zahl("z5", 700, ZY(1850, 1.4) - 20, 24, .9, "TÜRCHEN") +
-            sign("nd", 300, 1180, 520, 130, ["➡ NACHBARDORF"], col="#fff", size=52, vis=False, rot=-4) + sign("wm", 540, 520, 980, 160, ["🎄 WEIHNACHTSMARKT"], col=GOLD, size=72, vis=False, rot=3))
+            sign("nd", 300, 1180, 520, 130, ["➡ NACHBARDORF"], col="#fff", size=52, vis=False, rot=-4) + sign("wm", 540, 700, 980, 160, ["🎄 WEIHNACHTSMARKT"], col=GOLD, size=72, vis=False, rot=3))
 # --- s6 Oma: keine Spur, Kalender mit 24 Einsen
 S["OMA"] = (room_bg("#fff3e0", "#bc8a5f") + fig(oma_("o6", "happy", arm=("down", "front")), 260, 1850, 1.3) + zahl("z6", 260, ZY(1850, 1.3) - 20, 1, .8, "TÜRCHEN") +
-            kalender(700, 1050, .55, opened=(1,), ones=True, uid="ka6") + sign("ks", 540, 380, 900, 150, ["KEINE SPUR ✨"], col="#fff", size=80, vis=False, rot=-3) +
+            kalender(700, 1050, .55, opened=(1,), ones=True, uid="ka6") + sign("ks", 540, 480, 900, 150, ["KEINE SPUR ✨"], col="#fff", size=80, vis=False, rot=-3) +
             sign("ee", 700, 1380, 560, 130, ["24 × „1“ 🤔"], col=GOLD, size=72, vis=False, rot=3))
 # --- s7 Aufwachen: braune Füße, Nougat-Kissen
 S["BETT"] = (room_bg("#cdb4db", "#c8a27c") + bett(540, 1500, 1.15, choc=True) +
              fig(ich_("i7", "shock", arm=("up", "up")), 540, 1500, .9) +
              '<g id="fu" opacity="0"><rect x="240" y="1590" width="120" height="70" rx="24" fill="#5c3317" stroke="#111" stroke-width="6"/><rect x="380" y="1590" width="120" height="70" rx="24" fill="#5c3317" stroke="#111" stroke-width="6"/></g>' +
-             sign("bf", 540, 420, 900, 150, ["BRAUNE FÜSSE 😳"], col="#fff", size=76, vis=False, rot=-3) + sign("nk", 540, 640, 900, 150, ["KISSEN = NOUGAT 🍫"], col=GOLD, size=66, vis=False, rot=3))
+             sign("bf", 540, 500, 900, 150, ["BRAUNE FÜSSE 😳"], col="#fff", size=76, vis=False, rot=-3) + sign("nk", 540, 700, 900, 150, ["KISSEN = NOUGAT 🍫"], col=GOLD, size=66, vis=False, rot=3))
 # --- s8 Riesen-Spur quer durch die Stadt, alle folgen, Dackel vorne
 S["SPUR"] = (street_bg() + spur("M-60 1400 Q300 1250 540 1420 Q800 1600 1140 1450", 90) + crowd("sc", 5, "shock", 1820, .55, ("front", "front")) +
-             dackel(860, 1640, .8) + sign("rs", 540, 470, 940, 160, ["RIESEN-SPUR 🍫"], col="#fff", size=86, vis=False, rot=-3) +
-             sign("af", 540, 700, 900, 150, ["ALLE FOLGEN 👀"], col=GOLD, size=80, vis=False, rot=3))
+             dackel(860, 1640, .8) + sign("rs", 540, 800, 940, 160, ["RIESEN-SPUR 🍫"], col="#fff", size=86, vis=False, rot=-3) +
+             sign("af", 540, 1000, 900, 150, ["ALLE FOLGEN 👀"], col=GOLD, size=80, vis=False, rot=3))
 # --- s9 Omas Kalender: alle 24 leer
 S["KAL"] = (room_bg("#fff3e0", "#bc8a5f") + kalender(540, 1000, 1.25, empty=True, uid="ka9") + spur("M540 1330 Q600 1500 500 1650 Q420 1780 560 1920", 60) +
-            sign("ol", 540, 330, 900, 150, ["OMAS KALENDER"], col="#fff", size=76, vis=False, rot=-3) + sign("le", 540, 1450, 900, 170, ["ALLE 24 LEER 😱"], col=RED, fg="#fff", size=84, vis=False, rot=3))
+            sign("ol", 540, 1450, 900, 150, ["HIER BEGINNT SIE 🍫"], col="#fff", size=76, vis=False, rot=-3) + sign("le", 540, 1450, 900, 170, ["ALLE 24 LEER 😱"], col=RED, fg="#fff", size=84, vis=False, rot=3))
 # --- s10 Twist: Spur endet an meinem Bett, 35 über dem Kopf
 S["TWIST"] = (room_bg("#cdb4db", "#c8a27c") + spur("M1100 1800 Q900 1700 760 1600", 60) + bett(540, 1600, 1.1, choc=True) +
               fig(ich_("i10", "panic", arm=("up", "up")), 400, 1560, 1.0) + zahl("z10", 400, ZY(1560, 1.0) - 30, 35, .95, "TÜRCHEN", vis=False) +
-              sign("mb", 540, 360, 900, 150, ["MEIN BETT 🛏️"], col="#fff", size=84, vis=False, rot=-3))
+              sign("mb", 540, 620, 900, 150, ["MEIN BETT 🛏️"], col="#fff", size=84, vis=False, rot=-3))
 # --- s11 Oma grinst, Kamera
 S["CAM"] = (room_bg("#fff3e0", "#bc8a5f") + fig(oma_("o11", "grin", arm=("down", "front")), 330, 1850, 1.35) + f'<g id="kam" opacity="0">{kamera(800, 1800, 1.3)}</g>' +
             sign("hn", 540, 420, 960, 160, ["📹 HEUTE NACHT"], col=RED, fg="#fff", size=80, vis=False, rot=-3))
@@ -112,7 +112,7 @@ t2 = t["s2"]; J.append(f'tl.set("#lma", {{ opacity: 0 }}, {F(t2)});'); cut(t2, 2
 to2 = w("s2", "Oma") - .15; cut(to2, 810, 1100, 1.15); FX += [("swoosh", to2, .4, .4), ("chime", w("s2", "eins"), .4, .5)]
 cut(w("s2", "jeden") - .1, 540, 960, 1.0)
 # s3 Trick
-scene("s3", (540, 1300, 1.05), [dict(pop="rw", word="rückwärts", dt=-.15, cam=(540, 900, 1.2), sfx="boing"), dict(pop="ea", word="esse", dt=-.15, hide="rw", cam=(700, 1500, 1.3), sfx="pop"),
+scene("s3", (540, 1300, 1.05), [dict(pop="rw", word="rückwärts", dt=-.15, cam=(540, 900, 1.2), sfx="boing"), dict(pop="ea", word="esse", dt=-.15, hide="rw", cam=(620, 1300, 1.15), sfx="pop"),
                                 dict(pop="sw", word="schlafwandle", dt=-.2, hide="ea", cam=(540, 1000, 1.15), sfx="klong", shake=1)])
 expr("i3", "grin", "panic", w("s3", "Problem") - .1)
 # s4 Ben
