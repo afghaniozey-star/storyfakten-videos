@@ -1,0 +1,121 @@
+{
+ "engine": "piper",
+ "model": "omni-mann",
+ "length_scale": 0.9,
+ "speed": 1.1,
+ "sentence_silence": 0.15,
+ "tail": 0.35,
+ "lead": 0.1,
+ "scenes": [
+  {
+   "id": "s1",
+   "groups": [
+    [
+     "In dieser Stadt darf man höchstens 10-mal am Tag fragen: Wann ist endlich Weihnachten? Bei der 11. Frage rückt Heiligabend einen Tag nach hinten.",
+     "In dieser Stadt darf man höchstens zehnmal am Tag fragen: Wann ist endlich Weihnachten? Bei der elften Frage rückt Heiligabend einen Tag nach hinten."
+    ]
+   ],
+   "tail": 0.5
+  },
+  {
+   "id": "s2",
+   "groups": [
+    [
+     "Ich: 47 Fragen. Oma: 0.",
+     "Ich: siebenundvierzig Fragen. Oma: null."
+    ]
+   ],
+   "tail": 0.4
+  },
+  {
+   "id": "s3",
+   "groups": [
+    [
+     "Mein Geheimnis: Ich kann nicht aufhören. Auch im Schlaf.",
+     "Mein Geheimnis: Ich kann nicht aufhören. Auch im Schlaf."
+    ]
+   ],
+   "tail": 0.4
+  },
+  {
+   "id": "s4",
+   "groups": [
+    [
+     "Heute wieder: 10 Fragen. 11. 47! Da piept der Stadt-Kalender: Heiligabend ist jetzt am 3. Februar. Wegen mir.",
+     "Heute wieder: zehn Fragen. Elf. Siebenundvierzig! Da piept der Stadt-Kalender: Heiligabend ist jetzt am dritten Februar. Wegen mir."
+    ]
+   ],
+   "tail": 0.5
+  },
+  {
+   "id": "s5",
+   "groups": [
+    [
+     "Die ganze Stadt starrt mich an. Mein Kumpel Ben heult: Ich habe schon alle Geschenke gegessen! Die Kinder rufen: Gib uns Weihnachten zurück!",
+     "Die ganze Stadt starrt mich an. Mein Kumpel Ben heult: Ich habe schon alle Geschenke gegessen! Die Kinder rufen: Gib uns Weihnachten zurück!"
+    ]
+   ],
+   "tail": 0.45
+  },
+  {
+   "id": "s6",
+   "groups": [
+    [
+     "Der Bürgermeister steht im Schnee, mit Mütze und Lametta. Er hat den Weihnachtsbaum schon im November aufgestellt. Jetzt muss er ihn bis Februar gießen.",
+     "Der Bürgermeister steht im Schnee, mit Mütze und Lametta. Er hat den Weihnachtsbaum schon im November aufgestellt. Jetzt muss er ihn bis Februar gießen."
+    ]
+   ],
+   "tail": 0.45
+  },
+  {
+   "id": "s7",
+   "groups": [
+    [
+     "Meine Strafe: Ich muss bis Februar jeden Tag Weihnachtslieder singen. Auf dem Marktplatz. Mit Mikrofon. Die Leute werfen Lebkuchen nach mir. Ich trage einen Helm.",
+     "Meine Strafe: Ich muss bis Februar jeden Tag Weihnachtslieder singen. Auf dem Marktplatz. Mit Mikrofon. Die Leute werfen Lebkuchen nach mir. Ich trage einen Helm."
+    ]
+   ],
+   "tail": 0.45
+  },
+  {
+   "id": "s8",
+   "groups": [
+    [
+     "Und Oma? Null Fragen. Sie backt ganz ruhig Plätzchen. Sogar die Zimtsterne sind fertig. Für Februar.",
+     "Und Oma? Null Fragen. Sie backt ganz ruhig Plätzchen. Sogar die Zimtsterne sind fertig. Für Februar."
+    ]
+   ],
+   "tail": 0.5
+  },
+  {
+   "id": "s9",
+   "groups": [
+    [
+     "Nur eins verstehe ich nicht: Warum hing Omas Kalender schon im Oktober auf dem 3. Februar?",
+     "Nur eins verstehe ich nicht: Warum hing Omas Kalender schon im Oktober auf dem dritten Februar?"
+    ]
+   ],
+   "tail": 0.9
+  },
+  {
+   "id": "s10",
+   "groups": [
+    [
+     "Wie oft hast du heute gefragt: Wann ist endlich Weihnachten?",
+     "Wie oft hast du heute gefragt: Wann ist endlich Weihnachten?"
+    ]
+   ],
+   "tail": 1.1
+  },
+  {
+   "id": "s11",
+   "groups": [
+    [
+     "Folg mir und schreib „Teil 2“ in die Kommentare, dann kommt die Fortsetzung!",
+     "Folg mir und schreib Teil zwei in die Kommentare, dann kommt die Fortsetzung!"
+    ]
+   ],
+   "tail": 1.5
+  }
+ ]
+}
