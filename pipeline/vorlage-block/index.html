@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+html,body{margin:0;background:#000;overflow:hidden}
+#sub{position:absolute;left:0;right:0;z-index:10;text-align:center;font:900 96px "DejaVu Sans","Liberation Sans",sans-serif;
+ color:#fff;-webkit-text-stroke:15px #000;paint-order:stroke fill;letter-spacing:1px;text-shadow:0 6px 0 rgba(0,0,0,.5);line-height:1}
+#sub.key{color:#ffe600}
+.badge{position:absolute;z-index:9;font:900 70px "DejaVu Sans","Liberation Sans",sans-serif;color:#fff;-webkit-text-stroke:12px #000;paint-order:stroke fill;text-shadow:0 6px 0 rgba(0,0,0,.45);text-align:center}
+</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script>
+</head><body>
+<div id="sub"></div><div id="badges"></div>
+<script type="module">
+import * as THREE from 'three';
+const Q=new URLSearchParams(location.search);
+const W=+(Q.get('w')||720),H=+(Q.get('h')||1280),K=W/720; // K = Skalierung für Overlay
+const renderer=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});
+renderer.setSize(W,H);renderer.setPixelRatio(1);
+renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.05;
+renderer.outputColorSpace=THREE.SRGBColorSpace;
+document.body.appendChild(renderer.domElement);
+Object.assign(renderer.domElement.style,{position:'absolute',left:'0',top:'0'});
+const subEl=document.getElementById('sub');subEl.style.bottom=(250*K)+'px';subEl.style.fontSize=(96*K)+'px';subEl.style.webkitTextStrokeWidth=(15*K)+'px';
+const badgesEl=document.getElementById('badges');
+const scene=new THREE.Scene();scene.background=new THREE.Color(0x9fb4c8);
+const cam=new THREE.PerspectiveCamera(42,W/H,0.1,300);
+
+const mat=(c,o={})=>new THREE.MeshStandardMaterial({color:c,roughness:.85,metalness:0,...o});
+const emis=(c,i=1)=>new THREE.MeshStandardMaterial({color:c,emissive:c,emissiveIntensity:i,roughness:.6});
+const box=(w,h,d,m,x=0,y=0,z=0,sh=true)=>{const b=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),m);b.position.set(x,y,z);b.castShadow=sh;b.receiveShadow=true;return b;};
+const lerp=(a,b,t)=>a+(b-a)*t, clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const ease=x=>{x=clamp(x);return x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2};
+const V=(x,y,z)=>new THREE.Vector3(x,y,z);
+
+// ---------------- Licht ----------------
+const hemi=new THREE.HemisphereLight(0xffffff,0x998877,1.0);scene.add(hemi);
+const sun=new THREE.DirectionalLight(0xffffff,1.4);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);
+Object.assign(sun.shadow.camera,{left:-14,right:14,top:14,bottom:-14,near:1,far:60});sun.shadow.bias=-0.0006;
+scene.add(sun);scene.add(sun.target);
+const warm=new THREE.PointLight(0xffb060,0,40,1.6);scene.add(warm);
+const tvl=new THREE.PointLight(0x7aa8ff,0,30,1.6);scene.add(tvl);
+const MOOD={
+ street:{bg:0x9ec1e6,hemi:[0xffffff,0x9a8f80,1.05],sun:[0xfff1dc,1.5,[8,14,10]],warm:0,tv:0,exp:1.05},
+ night:{bg:0x0b1230,hemi:[0x9aa8e8,0x3a3550,1.5],sun:[0x9fb4ff,1.2,[-6,10,8]],warm:[1.6],tv:0,exp:1.2},
+ living:{bg:0x3a2f45,hemi:[0xffe8cf,0x6a5a50,0.95],sun:[0xffe0b0,0.6,[4,12,10]],warm:[0.9],tv:[1.1],exp:1.1},
+};
+function setMood(n){const m=MOOD[n];scene.background.setHex(m.bg);hemi.color.setHex(m.hemi[0]);hemi.groundColor.setHex(m.hemi[1]);hemi.intensity=m.hemi[2];
+ sun.color.setHex(m.sun[0]);sun.intensity=m.sun[1];renderer.toneMappingExposure=m.exp;}
+const OFF={street:V(-120,0,0),night:V(0,0,0),living:V(120,0,0)};
+const G={};for(const k in OFF){G[k]=new THREE.Group();G[k].position.copy(OFF[k]);scene.add(G[k]);}
+
+// ---------------- Canvas-Texturen ----------------
+function ctex(w,h,fn){const c=document.createElement('canvas');c.width=w;c.height=h;fn(c.getContext('2d'),w,h);const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=4;return t;}
+function winTex(base,cols=4,rows=5,lit=0.35){return ctex(256,320,(g,w,h)=>{g.fillStyle=base;g.fillRect(0,0,w,h);const cw=w/cols,rh=h/rows;
+ for(let r=0;r<rows;r++)for(let c=0;c<cols;c++){const on=((r*7+c*13)%10)/10<lit;g.fillStyle=on?'#ffe9a8':'#35516b';g.fillRect(c*cw+cw*.2,r*rh+rh*.2,cw*.6,rh*.6);g.fillStyle='rgba(0,0,0,.25)';g.fillRect(c*cw+cw*.2,r*rh+rh*.5,cw*.6,3);}});}
+
+// ---------------- Figuren ----------------
+function makeFigure(o){
+ const g=new THREE.Group();const skin=mat(o.skin);
+ const fc=document.createElement('canvas');fc.width=256;fc.height=256;const ftex=new THREE.CanvasTexture(fc);ftex.colorSpace=THREE.SRGBColorSpace;
+ const faceM=new THREE.MeshStandardMaterial({map:ftex,roughness:.9});
+ const head=new THREE.Mesh(new THREE.BoxGeometry(.95,.95,.95),[skin,skin,skin,skin,faceM,skin]);head.castShadow=true;head.receiveShadow=true;
+ const hp=new THREE.Group();hp.add(head);const hm=mat(o.hair);
+ if(o.hairStyle==='messy'){hp.add(box(1.02,.28,1.02,hm,0,.55,0));hp.add(box(1.02,.7,.22,hm,0,.15,-.4));hp.add(box(.4,.22,.4,hm,-.2,.78,.1));hp.add(box(.35,.2,.35,hm,.25,.76,-.1));hp.add(box(.3,.18,.3,hm,0,.74,.3));hp.add(box(1.02,.18,.2,hm,0,.46,.45));}
+ else if(o.hairStyle==='short'){hp.add(box(1.02,.26,1.02,hm,0,.55,0));hp.add(box(1.02,.6,.2,hm,0,.2,-.42));hp.add(box(1.02,.14,.2,hm,0,.47,.45));}
+ else if(o.hairStyle==='bald'){hp.add(box(.1,.45,.9,hm,-.5,.05,-.05));hp.add(box(.1,.45,.9,hm,.5,.05,-.05));hp.add(box(.9,.3,.1,hm,0,.1,-.48));}
+ const torso=box(1.15,1.15,.6,mat(o.shirt),0,0,0);
+ if(o.hood){torso.add(box(1.0,.3,.2,mat(o.shirt),0,.45,-.35));torso.add(box(.7,.35,.05,mat(o.shirtDark||o.shirt),0,-.25,.33));}
+ const mkArm=side=>{const p=new THREE.Group();const up=new THREE.Mesh(new THREE.BoxGeometry(.38,1.05,.38),mat(o.shirt));up.position.y=-.4;up.castShadow=true;p.add(up);p.add(box(.36,.3,.36,skin,0,-1.0,0));return p;};
+ const armL=mkArm(),armR=mkArm();
+ const mkLeg=()=>{const p=new THREE.Group();const l=new THREE.Mesh(new THREE.BoxGeometry(.5,1.25,.5),mat(o.pants));l.position.y=-.62;l.castShadow=true;p.add(l);p.add(box(.52,.2,.7,mat(o.shoe||0xf2f2f2),0,-1.2,.08));return p;};
+ const legL=mkLeg(),legR=mkLeg();
+ const hipY=1.3;torso.position.set(0,hipY+.575,0);hp.position.set(0,hipY+1.63,0);
+ armL.position.set(-.78,hipY+1.02,0);armR.position.set(.78,hipY+1.02,0);legL.position.set(-.3,hipY,0);legR.position.set(.3,hipY,0);
+ g.add(torso,hp,armL,armR,legL,legR);g.userData={head:hp,armL,armR,legL,legR,fc,ftex,o,torso};scene.add(g);return g;}
+function face(f,t,st){const {fc,ftex,o}=f.userData;const c=fc.getContext('2d');c.fillStyle='#'+o.skin.toString(16).padStart(6,'0');c.fillRect(0,0,256,256);
+ const blink=((t*1000+(o.skin%700))%3300)<130;c.fillStyle='#1b1b1f';
+ if(blink){c.fillRect(58,128,40,8);c.fillRect(158,128,40,8);}
+ else if(st.eye==='wide'){c.beginPath();c.ellipse(78,120,20,27,0,0,7);c.ellipse(178,120,20,27,0,0,7);c.fill();c.fillStyle='#fff';c.beginPath();c.arc(84,112,7,0,7);c.arc(184,112,7,0,7);c.fill();}
+ else{c.beginPath();c.ellipse(78,124,14,20,0,0,7);c.ellipse(178,124,14,20,0,0,7);c.fill();c.fillStyle='#fff';c.beginPath();c.arc(83,117,5,0,7);c.arc(183,117,5,0,7);c.fill();}
+ c.strokeStyle='#2a1c12';c.lineWidth=11;c.lineCap='round';const br=st.brow||0;
+ c.beginPath();c.moveTo(48,84-(br>0?-10:0)+(br<0?-4:0));c.lineTo(104,84-br*8);c.moveTo(208,84-(br>0?-10:0)+(br<0?-4:0));c.lineTo(152,84-br*8);c.stroke();
+ c.strokeStyle='#4a1f1f';c.fillStyle='#5a1f26';c.lineWidth=9;
+ if(st.talk){const o2=(Math.sin(t*22)+1)/2;c.beginPath();c.ellipse(128,190,26,8+o2*20,0,0,7);c.fill();}
+ else if(st.mouth==='frown'){c.beginPath();c.arc(128,215,34,Math.PI*1.15,Math.PI*1.85);c.stroke();}
+ else if(st.mouth==='smile'){c.beginPath();c.arc(128,170,40,Math.PI*.15,Math.PI*.85);c.stroke();}
+ else if(st.mouth==='o'){c.beginPath();c.ellipse(128,196,16,22,0,0,7);c.fill();}
+ else{c.beginPath();c.moveTo(100,194);c.lineTo(156,194);c.stroke();}
+ ftex.needsUpdate=true;}
+
+// Monster: flauschig, lila, 5 Augen (eigenes Design)
+function makeMonster(){
+ const g=new THREE.Group();const fur=[mat(0x7b3fb5,{emissive:0x341260}),mat(0x8a4fc6,{emissive:0x3a1670}),mat(0x6a2fa0,{emissive:0x2a0e52})];
+ const body=new THREE.Group();
+ for(let i=0;i<14;i++){const a=i*2.1;body.add(box(2.6-(i%3)*.12,1.0,1.9-(i%2)*.1,fur[i%3],Math.sin(a)*.12,.55+i*.2,Math.cos(a)*.08));}
+ body.position.y=.9;g.add(body);
+ g.add(box(2.4,.9,1.6,mat(0xe6d3f7),0,2.0,.55)); // heller Bauch
+ const hp=new THREE.Group();hp.position.set(0,4.55,0);
+ for(let i=0;i<8;i++)hp.add(box(2.4-(i%2)*.15,.42,2.0-(i%3)*.1,fur[i%3],Math.sin(i)*.08,-.5+i*.28,0));
+ // Hörner
+ hp.add(box(.35,.9,.35,mat(0xf2e6a0),-.85,1.85,0));hp.add(box(.35,.9,.35,mat(0xf2e6a0),.85,1.85,0));hp.add(box(.2,.4,.2,mat(0xf2e6a0),-.85,2.45,0));hp.add(box(.2,.4,.2,mat(0xf2e6a0),.85,2.45,0));
+ // Augen
+ const eyes=[];[[-.8,.6],[-.4,.95],[0,.62],[.4,.95],[.8,.6]].forEach(([x,y],i)=>{const e=new THREE.Group();
+  e.add(box(.38,.38,.12,mat(0xffffff,{roughness:.3}),0,0,0,false));const p=box(.17,.2,.08,mat(0x111111),0,0,.08,false);e.add(p);e.userData.p=p;
+  e.position.set(x,y,1.03);hp.add(e);eyes.push(e);});
+ // Mund mit Zähnen
+ const mouth=new THREE.Group();mouth.position.set(0,-.1,1.03);
+ const dark=box(1.5,.35,.1,mat(0x2a0a2e),0,0,0,false);mouth.add(dark);
+ for(let i=0;i<5;i++)mouth.add(box(.2,.14,.06,mat(0xffffff),-.55+i*.275,.12,.06,false));
+ hp.add(mouth);g.add(hp);
+ // Arme + Pfoten
+ const mkArm=s=>{const a=new THREE.Group();a.add(box(.9,2.0,.9,fur[1],0,-.9,0));a.add(box(1.1,.7,1.1,fur[2],0,-2.05,0));
+  for(let k=-1;k<=1;k++)a.add(box(.18,.35,.2,mat(0xf2e6a0),k*.3,-2.5,.5,false));a.position.set(s*1.75,3.7,0);return a;};
+ const aL=mkArm(-1),aR=mkArm(1);g.add(aL,aR);
+ // Beine
+ const lL=box(1.0,.9,1.1,fur[2],-.7,.45,.15),lR=box(1.0,.9,1.1,fur[2],.7,.45,.15);g.add(lL,lR);
+ g.userData={head:hp,eyes,mouth,armL:aL,armR:aR,body,legL:lL,legR:lR};scene.add(g);return g;}
+function monsterPose(m,t,o){ // o: talk, open(0..1 Augen), blink[5], look
+ const u=m.userData;u.eyes.forEach((e,i)=>{const bl=o.blink?o.blink[i]:0;const op=clamp((o.open===undefined?1:o.open)*(1-bl));e.scale.y=Math.max(.08,op);
+  e.userData.p.position.x=(o.look||0)*.1;});
+ u.mouth.scale.y=o.talk?(0.7+0.9*Math.abs(Math.sin(t*14))):(o.grin?1.4:0.5);u.mouth.scale.x=o.grin?1.25:1;}
+
+// ---------------- SET: Straße / Rathaus ----------------
+let counterMat;
+(function(){const S=G.street;
+ S.add(box(120,0.2,80,mat(0x5d6168),0,-.1,0,false));
+ S.add(box(120,0.25,10,mat(0xc9c3b5),0,0,6,false)); // Gehweg vorn
+ S.add(box(120,0.01,0.5,mat(0xf0e08a),0,.2,-4,false));
+ // Rathaus
+ const rm=mat(0xb5453a);S.add(box(16,9,6,rm,0,4.5,-16));S.add(box(2.6,4,.4,mat(0x3b2a22),0,2,-12.9));
+ for(let i=0;i<5;i++){if(i===2)continue;S.add(box(1.4,2.2,.3,mat(0xf4e7b4,{emissive:0x332200}),-6+i*3,5.6,-12.9));}
+ S.add(box(4.5,13,4.5,rm,0,6.5,-16));S.add(box(5.2,.7,5.2,mat(0x6a2c27),0,13.3,-16));
+ const cl=new THREE.Mesh(new THREE.CylinderGeometry(1.3,1.3,.2,24),mat(0xfafafa));cl.rotation.x=Math.PI/2;cl.position.set(0,10.8,-13.7);S.add(cl);
+ S.add(box(.12,.9,.1,mat(0x111),0,11.0,-13.55));S.add(box(.7,.12,.1,mat(0x111),.3,10.8,-13.55));
+ for(let i=0;i<9;i++)S.add(box(.9,.6,.9,mat(0x6a2c27),-7.2+i*1.8,9.3,-13.0)); // Zinnen
+ // Dach-Plattform für das schlafende Monster
+ 
+ // Zähler-Schild über dem Eingang
+ counterMat=new THREE.MeshBasicMaterial();
+ const sign=new THREE.Mesh(new THREE.PlaneGeometry(3.6,2.2),counterMat);sign.position.set(0,6.6,-12.7);S.add(sign);
+ S.add(box(3.9,2.5,.15,mat(0x222222),0,6.6,-12.85));
+ // Häuserreihen
+ const cols=[0xe8c870,0x9bbcd8,0xd89b9b,0xa8d8a0,0xd8b4e0,0xf0a860];
+ for(let i=0;i<7;i++){const h=7+((i*5)%6),w=7;const m=new THREE.MeshStandardMaterial({map:winTex('#'+cols[i%6].toString(16).padStart(6,'0')),roughness:.9});
+  const b=box(w,h,7,m,-34+i*11,h/2,-20);S.add(b);}
+ for(let i=0;i<3;i++){const h=8+i*2;const m=new THREE.MeshStandardMaterial({map:winTex('#'+cols[(i+2)%6].toString(16).padStart(6,'0')),roughness:.9});
+  S.add(box(7,h,12,m,-24,h/2,-4-i*13));S.add(box(7,h,12,m,24,h/2,-4-i*13));}
+ // Laternen & Bäume
+ for(let i=-3;i<=3;i++){S.add(box(.25,5,.25,mat(0x333a40),i*7+3.5,2.5,5));S.add(box(.9,.5,.9,emis(0xffe9a0,.8),i*7+3.5,5.1,5));}
+ for(const x of [-18,-9,-6.5,8,12,20]){S.add(box(.6,2,.6,mat(0x6b4a2b),x,1,5.5));S.add(box(2.6,2.6,2.6,mat(0x3d8c4a),x,3.2,5.5));}
+})();
+function drawCounter(txt,col){const t=ctex(512,320,(g,w,h)=>{g.fillStyle='#101418';g.fillRect(0,0,w,h);g.strokeStyle='#ffd400';g.lineWidth=10;g.strokeRect(10,10,w-20,h-20);
+ g.fillStyle='#ff4040';g.font='bold 40px "DejaVu Sans"';g.textAlign='center';g.fillText('SIGMA-ZÄHLER',w/2,70);g.fillStyle=col;g.font='bold 170px "DejaVu Sans"';g.fillText(txt,w/2,250);});
+ if(counterMat.map)counterMat.map.dispose();counterMat.map=t;counterMat.needsUpdate=true;}
+drawCounter('3 / 3','#7cff7c');
+
+// ---------------- SET: Kinderzimmer (Nacht) ----------------
+let wardrobeDoorL,wardrobeDoorR,wardEyes=[],moonMat;
+(function(){const S=G.night;
+ const wall=new THREE.MeshStandardMaterial({map:ctex(256,256,(g,w,h)=>{g.fillStyle='#3b4a8f';g.fillRect(0,0,w,h);g.fillStyle='#4a5aa8';for(let i=0;i<8;i++)g.fillRect(i*32,0,16,h);g.fillStyle='rgba(255,255,255,.12)';for(let i=0;i<14;i++){g.beginPath();g.arc((i*53)%256,(i*97)%256,3,0,7);g.fill();}}),roughness:.95});
+ wall.map.wrapS=wall.map.wrapT=THREE.RepeatWrapping;wall.map.repeat.set(2,1);
+ S.add(box(16,.2,16,mat(0x6b4a33),0,-.1,0,false));S.add(box(7,.05,5,mat(0xd25a6a),1.5,.05,2.5,false)); // Boden + Teppich
+ S.add(box(16,7,.3,wall,0,3.5,-6.2,false));S.add(box(.3,7,16,wall,-7,3.5,0,false));S.add(box(.3,7,16,wall,7,3.5,0,false));
+ // Fenster mit Mond
+ moonMat=new THREE.MeshBasicMaterial({map:ctex(256,320,(g,w,h)=>{const gr=g.createLinearGradient(0,0,0,h);gr.addColorStop(0,'#0b1a4a');gr.addColorStop(1,'#243a7a');g.fillStyle=gr;g.fillRect(0,0,w,h);g.fillStyle='#fff';for(let i=0;i<25;i++)g.fillRect((i*71)%w,(i*43)%h,3,3);g.fillStyle='#fff6c8';g.beginPath();g.arc(170,90,48,0,7);g.fill();g.fillStyle='#243a7a';g.beginPath();g.arc(190,80,42,0,7);g.fill();})});
+ const win=new THREE.Mesh(new THREE.PlaneGeometry(3.2,4),moonMat);win.position.set(-1.8,4,-6.02);S.add(win);
+ S.add(box(3.6,.25,.3,mat(0xe9e2d0),-1.8,6.1,-6),box(3.6,.25,.3,mat(0xe9e2d0),-1.8,1.9,-5.95),box(.25,4.4,.3,mat(0xe9e2d0),-3.5,4,-6),box(.25,4.4,.3,mat(0xe9e2d0),-.1,4,-6),box(.12,4,.15,mat(0xe9e2d0),-1.8,4,-6));
+ // Bett (an linker Wand)
+ S.add(box(3.4,.7,5.6,mat(0x8a5a2b),-4.9,.5,-3.3));S.add(box(3.2,.9,5.4,mat(0xeceff4),-4.9,1.3,-3.3));S.add(box(3.4,2.6,.3,mat(0x8a5a2b),-4.9,1.9,-6));
+ S.add(box(2.4,.4,1.2,mat(0xfff4b0),-4.9,1.95,-5.1)); // Kissen
+ S.add(box(3.25,.4,2.5,mat(0x3a8f6a),-4.9,1.9,-1.6)); // Decke
+ // Nachttisch + Lampe
+ S.add(box(1.4,1.6,1.4,mat(0x6b4a2b),-6.1,.8,-0.2));S.add(box(.2,.8,.2,mat(0xddd),-6.1,2.0,-0.2));S.add(box(1.0,.8,1.0,emis(0xffd890,.9),-6.1,2.7,-0.2,false));
+ // Kleiderschrank
+ const wm=mat(0x8b5a34);S.add(box(5.2,7,.4,wm,3.6,3.5,-6.7*0+-5.8+.2)); // Rückwand-Platte
+ S.add(box(.4,6.2,1.6,wm,1.1,3.1,-5.2));S.add(box(.4,6.2,1.6,wm,6.1,3.1,-5.2));S.add(box(5.4,.4,1.6,wm,3.6,6.3,-5.2));S.add(box(5.4,.4,1.6,wm,3.6,-0.1+.2,-5.2));
+ S.add(box(4.6,5.8,.2,mat(0x0a0a0f),3.6,3.1,-5.75,false)); // dunkles Innere
+ wardrobeDoorL=new THREE.Group();wardrobeDoorL.position.set(1.3,3.1,-4.4);wardrobeDoorL.add(box(2.3,5.8,.25,mat(0xa5703f),1.15,0,0));wardrobeDoorL.add(box(.18,.5,.2,mat(0xddc070),2.0,0,.2));S.add(wardrobeDoorL);
+ wardrobeDoorR=new THREE.Group();wardrobeDoorR.position.set(5.9,3.1,-4.4);wardrobeDoorR.add(box(2.3,5.8,.25,mat(0xa5703f),-1.15,0,0));wardrobeDoorR.add(box(.18,.5,.2,mat(0xddc070),-2.0,0,.2));S.add(wardrobeDoorR);
+ // glühende Augen im Schrank
+ for(let i=0;i<7;i++){const x=2.4+(i%4)*.85+(i>3?.4:0),y=(i>3?2.7:3.7);const e=emis(0xffee33,2.0);const a=box(.38,.3,.08,e,x,y,-5.6,false);S.add(a);wardEyes.push(a);}
+ // Poster
+ S.add(box(2,2.6,.1,mat(0xf0e0a0),-6.85,4.6,-3));
+ // Spielzeug
+ S.add(box(.9,.9,.9,mat(0xff7a2f),2.4,.45,0.6));S.add(box(.9,.9,.9,mat(0x3fa0ff),3.4,.45,1.0));S.add(box(.9,.9,.9,mat(0xffd23f),2.9,1.3,0.8));
+})();
+
+// ---------------- SET: Wohnzimmer ----------------
+let tvScreenMat,bowl;
+(function(){const S=G.living;
+ S.add(box(18,.2,16,mat(0xa57a52),0,-.1,0,false));S.add(box(9,.05,6,mat(0x3d6fb0),0,.05,1.5,false));
+ const wall=mat(0xe6cf9b);S.add(box(18,7,.3,wall,0,3.5,-7,false));S.add(box(.3,7,16,wall,-8,3.5,0,false));S.add(box(.3,7,16,wall,8,3.5,0,false));
+ // Sofa an der Rückwand, Blick zur Kamera
+ const sm=mat(0x2f8f8a);S.add(box(9.2,1.4,2.4,sm,0,.7,-4.4));S.add(box(9.2,2.2,.8,sm,0,2.4,-5.4));S.add(box(.9,2.0,2.4,sm,-4.55,1.5,-4.4));S.add(box(.9,2.0,2.4,sm,4.55,1.5,-4.4));
+ for(let i=0;i<3;i++)S.add(box(2.7,.4,2.0,mat(0x39a8a2),-3+i*3,1.6,-4.2));
+ // Tisch + Schüssel
+ S.add(box(4.2,.3,2.2,mat(0x7a4f2a),0,1.35,-1.2));[[-1.8,-.9],[1.8,-.9],[-1.8,-1.5],[1.8,-1.5]].forEach(([x,z])=>S.add(box(.25,1.2,.25,mat(0x5a3a1f),x,.6,z-.3+.3)));
+ bowl=new THREE.Group();bowl.add(box(1.4,.5,1.4,mat(0xf5f5f5),0,0,0));bowl.add(box(1.2,.2,1.2,mat(0xe0a63a),0,.3,0));bowl.position.set(.2,1.75,-1.2);S.add(bowl);
+ S.add(box(.9,.15,.9,mat(0xf5d060),-1.6,1.57,-1.1)); // Chips
+ // Bilder, Lampe, Pflanze
+ S.add(box(2.4,1.8,.1,mat(0x2a2a2a),-4.5,4.8,-6.8));S.add(box(2.2,1.6,.05,mat(0x4aa860),-4.5,4.8,-6.72));
+ S.add(box(1.6,2.4,.1,mat(0x2a2a2a),4.5,4.6,-6.8));S.add(box(1.4,2.2,.05,mat(0xd0605a),4.5,4.6,-6.72));
+ S.add(box(.9,.9,.9,mat(0x8a4b2b),-6.8,.45,-5.5));S.add(box(1.6,1.6,1.6,mat(0x3d8c4a),-6.8,1.7,-5.5));
+ // Fernseher vorn (nur Licht auf den Gesichtern + Schein am Boden)
+ tvScreenMat=null;
+})();
+
+// ---------------- Figuren-Besetzung ----------------
+const narr=makeFigure({skin:0xf0c9a0,shirt:0x253a6b,shirtDark:0x1d2d54,pants:0x2b2b33,hair:0x6b4426,hairStyle:'messy',hood:true});
+const ben=makeFigure({skin:0xd8a878,shirt:0x2f9a5a,pants:0x3a3f55,hair:0x1c1410,hairStyle:'short'});
+const papa=makeFigure({skin:0xe2b48a,shirt:0xc77a2f,pants:0x2f3340,hair:0x3a2a1c,hairStyle:'bald',shoe:0x333});
+const mon=makeMonster();
+[narr,ben,papa,mon].forEach(o=>o.visible=false);
+
+// kleine "Z"-Wolken für das schlafende Monster
+const zs=[];for(let i=0;i<3;i++){const z=new THREE.Mesh(new THREE.PlaneGeometry(1.1,1.1),new THREE.MeshBasicMaterial({map:ctex(64,64,g=>{g.fillStyle='rgba(0,0,0,0)';g.font='bold 56px "DejaVu Sans"';g.fillStyle='#ffffff';g.strokeStyle='#223';g.lineWidth=6;g.strokeText('Z',16,52);g.fillText('Z',16,52);}),transparent:true}));z.visible=false;scene.add(z);zs.push(z);}
+function zzz(t,x,y,z,on=true){zs.forEach((q,i)=>{q.visible=on;const p=((t*.5+i/3)%1);q.position.set(x+p*1.6,y+p*2.4,z+1.5);q.scale.setScalar(.5+p*.9);q.material.opacity=1-p;q.lookAt(cam.position);});}
+
+// ---------------- Daten ----------------
+let STORY=null,TM=null,SCN=[],WORDS=[],TOTAL=0;
+const KEY=new Set(['sigma','monster','aura','rizz','ohio','null','nein','wer','teil','folg','alle','fast']);
+const norm=s=>s.toLowerCase().replace(/[^a-zäöüß0-9]/g,'');
+function prep(story,tm){STORY=story;TM=tm;
+ (story.keywords||[]).forEach(k=>KEY.add(norm(k)));
+ SCN=story.scenes.map(sc=>({...sc,...tm[sc.id]}));TOTAL=SCN[SCN.length-1].start+SCN[SCN.length-1].slot;WORDS=[];
+ for(const sc of SCN){sc.words.forEach((w,i)=>{let who=sc.speaker||'narr';const q=sc.quote;if(q&&i>=q.from&&i<=q.to)who=q.who;
+  WORDS.push({w:w.w,s:sc.start+w.s,e:sc.start+w.e,sid:sc.id,who});});}}
+function scAt(t){for(const s of SCN)if(t>=s.start&&t<s.start+s.slot)return s;return SCN[SCN.length-1];}
+
+// ---------------- Regie (datengetrieben) ----------------
+const cams=(u,A,B)=>{const e=ease(u);cam.position.set(lerp(A[0],B[0],e),lerp(A[1],B[1],e),lerp(A[2],B[2],e));cam.lookAt(lerp(A[3],B[3],e),lerp(A[4],B[4],e),lerp(A[5],B[5],e));};
+const BADGES=[];
+const FIG={narr,ben,papa};
+// Plätze je Set: [x,y,z,drehung]
+const SLOTS={
+ street:{L:[-3,.25,2.5,.25],C:[0,.25,2.5,0],R:[3,.25,2.5,-.25],L2:[-1.5,.25,2.5,.15],R2:[1.5,.25,2.5,-.15]},
+ night:{bed:[-4.9,.35,-3.9,0],L:[-1.5,0,.8,.4],C:[1,0,1,0],R:[3.6,0,.8,-.4],R2:[3.2,0,1,-1.2]},
+ living:{couchL:[-2.9,.35,-4.4,0],couchC:[.35,.35,-4.4,0],couchR:[3.7,.35,-4.4,0],L:[-2.5,0,.5,.3],C:[0,0,1,0],R:[2.5,0,.5,-.3]},
+};
+const MSLOTS={ // Monster-Plätze: [x,y,z,rotY,scale]
+ street:{roof:[-5.2,9,-14.2,.25,.85],L:[-3,.25,2.5,.2,.75],C:[0,.25,1.5,0,.75],R:[3.5,.25,2.5,-.2,.75]},
+ night:{L:[-1.6,0,-.6,-.7,.75],C:[-.5,0,.3,0,.75],R:[2.6,0,-.6,.6,.75],near:[-1.6,0,-.6,-.7,.75]},
+ living:{couchC:[.35,.4,-4.4,0,.62],L:[-2.5,0,.5,.3,.7],C:[0,0,1,0,.75]},
+};
+// Kameras: [x,y,z, lx,ly,lz] relativ zum Set (Start) -> Ende
+const SHOTS={
+ street:{
+  wide:[[.2,3.9,15.5,0,3,2],[.1,3.6,13.2,0,3,2]],
+  medium:[[0,3.6,10,0,3,2.5],[0,3.4,8,0,3,2.5]],
+  closeL:[[-2,3.4,8,-3,3,2.5],[-2.6,3.3,6.5,-3,3.2,2.5]],
+  closeR:[[2,3.4,8,3,3,2.5],[2.6,3.3,6.5,3,3.2,2.5]],
+  roof:[[3,5.2,13,-1.5,6.2,-14],[-2,8.5,9,-4.2,10.5,-14]],
+  roofclose:[[-3.6,11.4,-2.5,-5.2,11.6,-14.2],[-4.6,11.6,-6.6,-5.2,11.8,-14.2]],
+  hall:[[2,5,10,0,6.3,-13],[.5,5.8,7,0,6.5,-13]]},
+ night:{
+  wide:[[1,4.8,13.5,-.5,2.8,-.5],[.5,4.5,12,-.5,2.8,-.5]],
+  bed:[[-.8,4.4,7,-4.4,2.8,-3.5],[-2.4,3.8,3.4,-4.9,2.8,-3.9]],
+  mid:[[1.5,4.8,10.8,-2,3,-2.2],[-.5,4.4,8.6,-2.6,3.2,-2.4]],
+  duo:[[-.2,3.9,8.4,-3.1,3.1,-2.3],[-1.2,4.2,6.4,-3,3.4,-2]],
+  close:[[-.4,4.1,8.2,-3.2,3.1,-2.6],[-1.6,3.9,6.2,-3.6,3.2,-3]],
+  wardrobe:[[-1.2,4.2,7,1.6,3.4,-4.6],[1.2,3.7,3.2,3.4,3.2,-5.6]],
+  wardrobewide:[[-1.2,4.4,11,1.2,3.3,-4.6],[.4,4.2,9,2.4,3.3,-4.8]]},
+ living:{
+  wide:[[.4,4.2,14,.4,2.6,-4.4],[.4,4,12.5,.4,2.7,-4.4]],
+  mid:[[.4,3.9,10,.4,2.7,-4.4],[.4,3.7,8.5,.4,2.8,-4.4]],
+  close:[[.2,3.4,3.8,.3,2.8,-4.4],[.2,3.3,2.8,.3,2.8,-4.4]],
+  floor:[[.5,4.4,9,0,2.5,0],[.3,4.2,7.5,0,2.5,0]]},
+};
+function pose(f,t,u,p,speaking,set,o){const d=f.userData;
+ const b={stand:{},scared:{eye:'wide',brow:-1,mouth:'o'},happy:{mouth:'smile',brow:1},angry:{brow:-1,mouth:'frown'},flat:{mouth:'flat'},smile:{mouth:'smile'}};
+ const base=b[p]||{};f.visible=true;f.position.y+=Math.abs(Math.sin(t*2+f.id))*.015;
+ d.head.rotation.y=Math.sin(t*1.3+f.id)*.1;d.armL.rotation.set(Math.sin(t*2)*.08,0,.1);d.armR.rotation.set(-Math.sin(t*2)*.08,0,-.1);d.legL.rotation.x=0;d.legR.rotation.x=0;
+ if(p==='scared'){d.armL.rotation.set(-.6,0,.4);d.armR.rotation.set(-.6,0,-.4);}
+ if(p==='happy'){d.armL.rotation.set(-.4,0,.1);d.armR.rotation.set(-.4,0,-.1);}
+ if(p==='dance'||p==='cheer'){d.armL.rotation.set(-2.6+Math.sin(t*9)*.4,0,.5);d.armR.rotation.set(-2.6-Math.sin(t*9)*.4,0,-.5);f.position.y+=Math.abs(Math.sin(t*7))*.4;}
+ if(p==='dance'){base.mouth='smile';base.brow=1;}
+ if(p==='point'){d.armR.rotation.set(-1.5,0,-.2);}
+ face(f,t,{talk:speaking,...base});}
+function mpose(m,t,u,p,speaking){const bl=[0,1,2,3,4].map(i=>{const s=.38+i*.1;const dd=(u-s)*8;return(dd>0&&dd<1)?1:0;});
+ const d=m.userData;d.head.rotation.set(0,0,0);d.armL.rotation.set(0,0,0);d.armR.rotation.set(0,0,0);d.body.rotation.z=0;
+ let o={open:1,blink:null,look:-1,talk:speaking};
+ if(p==='sleep'){o={open:0};d.head.rotation.z=.12;d.armL.rotation.z=.1;}
+ else if(p==='wake'){const op=ease(u*1.6);o={open:op,blink:[0,1,2,3,4].map(i=>((t*1.7+i*.3)%2<.12)?1:0),talk:speaking};d.head.rotation.z=.12*(1-op);d.armL.rotation.z=.1*(1-op);}
+ else if(p==='blink5'){o={open:1,blink:bl,look:-1,talk:speaking};}
+ else if(p==='grin'){o={open:1,grin:true,talk:speaking};d.armL.rotation.x=-1+Math.sin(t*3)*.3;}
+ else if(p==='dance'){o={open:1,grin:true,talk:speaking};d.armL.rotation.z=-.9+Math.sin(t*7)*.5;d.armR.rotation.z=.9-Math.sin(t*7)*.5;d.armL.rotation.x=Math.sin(t*7)*.3;d.armR.rotation.x=-Math.sin(t*7)*.3;d.body.rotation.z=Math.sin(t*7)*.06;m.position.y+=Math.abs(Math.sin(t*7))*.5;m.rotation.y+=Math.sin(t*3.5)*.5;}
+ else if(p==='lean'){d.head.rotation.x=.18*ease(u);d.head.rotation.y=-.2;d.armL.rotation.x=-.2;}
+ else if(p==='loom'){m.scale.multiplyScalar(1+.25*ease(u));}
+ monsterPose(m,t,o);}
+const ZZ=()=>{};
+window.setStory=(story,tm)=>{prep(story,tm);window.TOTAL=TOTAL;window.ready=true;};
+window.renderFrame=(t)=>{
+ const sc=scAt(t);const u=clamp((t-sc.start)/sc.slot);BADGES.length=0;zs.forEach(z=>z.visible=false);
+ [narr,ben,papa,mon].forEach(o=>o.visible=false);
+ const set=sc.set||'street';setMood(set==='night'?'night':set==='living'?'living':'street');
+ const o=OFF[set];
+ // Figuren und Monster aufstellen
+ const cw=WORDS.find(w=>t>=w.s&&t<w.e+0.05);const speaker=cw?cw.who:null;
+ for(const c of sc.cast||[]){
+  if(c.who==='mon'){const sl=(MSLOTS[set]||{})[c.slot||'C'];if(!sl)continue;mon.visible=true;
+   const enter=c.enter?ease(u/ (c.enter)):1;
+   mon.position.set(o.x+sl[0]+(c.enter?lerp(c.from||4,0,enter):0),sl[1],sl[2]);mon.rotation.set(0,sl[3],0);mon.scale.setScalar(sl[4]);
+   mpose(mon,t,u,c.pose||'idle',speaker==='mon');
+   if((c.pose||'')==='sleep'||(c.pose==='wake'&&u<.25))zzz(t,o.x+sl[0]+2.3,sl[1]+4.4,sl[2]+1.2,c.pose==='sleep'||u<.2);
+  }else{const f=FIG[c.who];const sl=(SLOTS[set]||{})[c.slot||'C'];if(!f||!sl)continue;
+   let px=sl[0];if(c.enter){const e=clamp((u-(c.at||0))/c.enter);px=lerp(sl[0]+(c.from||6),sl[0],ease(e));f.userData.legL.rotation.x=0;}
+   f.position.set(o.x+px,sl[1],sl[2]);f.rotation.set(0,sl[3]+(c.enter?-1.2*(1-clamp((u-(c.at||0))/c.enter)):0),0);
+   pose(f,t,u,c.pose||'stand',speaker===c.who,set,o);
+   if(c.enter){const e=clamp((u-(c.at||0))/c.enter);if(e>0&&e<1){f.userData.legL.rotation.x=Math.sin(t*10)*.6;f.userData.legR.rotation.x=-Math.sin(t*10)*.6;}f.visible=u>=(c.at||0);}
+  }}
+ // Props
+ const pr=sc.props||{};
+ if(set==='night'){const op=pr.wardrobe==='open'?1:pr.wardrobe==='opening'?ease((u-.38)/.35):0;wardrobeDoorL.rotation.y=-op*1.2;wardrobeDoorR.rotation.y=op*1.2;
+  wardEyes.forEach((e,i)=>{e.visible=!!pr.wardEyes&&(pr.wardrobe==='open'||(pr.wardrobe==='opening'&&u>.5));e.scale.y=((t*1.3+i*.17)%2.2<.1)?.1:1;});
+  warm.position.set(o.x-1,4.6,3);warm.intensity=pr.dark?.7:2.2;}
+ else{wardEyes.forEach(e=>e.visible=false);}
+ if(set==='living'){warm.position.set(o.x+5,4,-2);tvl.position.set(o.x,3.2,5);tvl.intensity=1.1+Math.sin(t*9)*.25+Math.sin(t*23)*.1;}
+ if(set==='street'){drawCounter(pr.counter||'3 / 3',pr.counterColor||'#7cff7c');warm.intensity=0;tvl.intensity=0;}
+ // Kamera
+ const shots=SHOTS[set]||SHOTS.street;const sh=shots[sc.shot]||shots.wide;
+ const rel=a=>[a[0]+o.x,a[1],a[2],a[3]+o.x,a[4],a[5]];
+ let A=rel(sh[0]),B=rel(sh[1]);
+ if(pr.shake&&u>(pr.shake[0]||0)&&u<(pr.shake[1]||1)){const k=Math.sin(t*50)*.06;A[0]+=k;B[0]+=k;}
+ cams(u,A,B);
+ cam.position.x+=Math.sin(t*1.7)*.03;cam.position.y+=Math.cos(t*1.3)*.02;
+ if(set==='street'){sun.position.set(o.x+8,14,10);sun.target.position.set(o.x,0,-4);}
+ else if(set==='night'){sun.position.set(o.x-6,10,8);sun.target.position.set(o.x-2,0,-2);}
+ else{sun.position.set(o.x+4,12,10);sun.target.position.set(o.x,0,-3);}
+ sun.target.updateMatrixWorld();cam.updateProjectionMatrix();renderer.render(scene,cam);
+ // Badges (Einblendungen)
+ for(const b of sc.badges||[]){if(u>=(b.at||0)&&u<=(b.until||1))BADGES.push({txt:b.text,x:(b.x===undefined?.5:b.x)*W,y:(b.y||170)*K,sz:b.size||64,col:b.color||'#fff'});}
+ // Untertitel
+ let cur=null;for(let i=0;i<WORDS.length;i++){const w=WORDS[i];if(t>=w.s-0.02&&t<(WORDS[i+1]?Math.min(w.e+0.35,WORDS[i+1].s):w.e+0.35)){cur=w;break;}}
+ if(cur){subEl.textContent=cur.w.replace(/[„“"]/g,'');subEl.className=KEY.has(norm(cur.w))||/\d/.test(cur.w)?'key':'';}else subEl.textContent='';
+ badgesEl.innerHTML=BADGES.map(b=>`<div class="badge" style="left:${b.x-340*K}px;width:${680*K}px;top:${b.y}px;font-size:${b.sz*K}px;color:${b.col};-webkit-text-stroke:${12*K}px #000">${b.txt}</div>`).join('');
+};
+</script></body></html>
