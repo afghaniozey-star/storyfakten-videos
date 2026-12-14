@@ -1,0 +1,141 @@
+{
+ "engine": "piper",
+ "model": "omni-mann",
+ "length_scale": 0.9,
+ "speed": 1.1,
+ "sentence_silence": 0.15,
+ "tail": 0.35,
+ "lead": 0.1,
+ "scenes": [
+  {
+   "id": "s1",
+   "groups": [
+    [
+     "Drei Marshmallows im Kakao: ein Meter schweben. Ich hatte fünfzehn. Opa: null. Wie hoch schwebe ich?",
+     "Drei Marshmallows im Kakao: ein Meter schweben. Ich hatte fünfzehn. Opa: null. Wie hoch schwebe ich?"
+    ]
+   ],
+   "tail": 0.6
+  },
+  {
+   "id": "s2",
+   "groups": [
+    [
+     "Opa trinkt Kakao pur. Schweben ist was für Weicheier, sagt er. Ich dagegen will unbedingt schweben. Seit Jahren.",
+     "Opa trinkt Kakao pur. Schweben ist was für Weicheier, sagt er. Ich dagegen will unbedingt schweben. Seit Jahren."
+    ]
+   ],
+   "tail": 0.45
+  },
+  {
+   "id": "s3",
+   "groups": [
+    [
+     "Ich kippe alle fünfzehn rein und hebe ab. Doch Opa streut heimlich Zimt in seinen Kakao.",
+     "Ich kippe alle fünfzehn rein und hebe ab. Doch Opa streut heimlich Zimt in seinen Kakao."
+    ]
+   ],
+   "tail": 0.45
+  },
+  {
+   "id": "s4",
+   "groups": [
+    [
+     "Ein Löffel Zimt zählt wie hundert Marshmallows. Opa schwebt dreißig Meter hoch. Mit Zeitung.",
+     "Ein Löffel Zimt zählt wie hundert Marshmallows. Opa schwebt dreißig Meter hoch. Mit Zeitung."
+    ]
+   ],
+   "tail": 0.45
+  },
+  {
+   "id": "s5",
+   "groups": [
+    [
+     "Ich schwebe fünf Meter hoch und stoße mit dem Kopf an die Decke. Dort bleibe ich kleben.",
+     "Ich schwebe fünf Meter hoch und stoße mit dem Kopf an die Decke. Dort bleibe ich kleben."
+    ]
+   ],
+   "tail": 0.45
+  },
+  {
+   "id": "s6",
+   "groups": [
+    [
+     "Oma ruft von unten: Essen ist fertig! Ich rufe: Ich komme nicht runter!",
+     "Oma ruft von unten: Essen ist fertig! Ich rufe: Ich komme nicht runter!"
+    ]
+   ],
+   "tail": 0.45
+  },
+  {
+   "id": "s7",
+   "groups": [
+    [
+     "Mein Kumpel Ben hat zwölf Marshmallows. Er schwebt vier Meter und macht Fotos von meinem Gesicht.",
+     "Mein Kumpel Ben hat zwölf Marshmallows. Er schwebt vier Meter und macht Fotos von meinem Gesicht."
+    ]
+   ],
+   "tail": 0.45
+  },
+  {
+   "id": "s8",
+   "groups": [
+    [
+     "Ich puste. Ich strample. Nichts. Marshmallows kann man leider nicht zurückgeben.",
+     "Ich puste. Ich strample. Nichts. Marshmallows kann man leider nicht zurückgeben."
+    ]
+   ],
+   "tail": 0.45
+  },
+  {
+   "id": "s8b",
+   "groups": [
+    [
+     "Oma schickt den Hund mit einer Leiter hoch. Aber der Hund hat heimlich zwei Marshmallows geklaut und schwebt auch.",
+     "Oma schickt den Hund mit einer Leiter hoch. Aber der Hund hat heimlich zwei Marshmallows geklaut und schwebt auch."
+    ]
+   ],
+   "tail": 0.45
+  },
+  {
+   "id": "s9",
+   "groups": [
+    [
+     "Da kommt Opa vom Dach zurück und sagt: Gegen Schweben helfen Gurken. Pro Gurke ein Meter runter.",
+     "Da kommt Opa vom Dach zurück und sagt: Gegen Schweben helfen Gurken. Pro Gurke ein Meter runter."
+    ]
+   ],
+   "tail": 0.45
+  },
+  {
+   "id": "s10",
+   "groups": [
+    [
+     "Im Glas sind zwei Gurken. Opa grinst und isst die erste selbst. Ich schwebe weiter auf fünf Metern.",
+     "Im Glas sind zwei Gurken. Opa grinst und isst die erste selbst. Ich schwebe weiter auf fünf Metern."
+    ]
+   ],
+   "tail": 0.9
+  },
+  {
+   "id": "s11",
+   "groups": [
+    [
+     "Wie viele Gurken fehlen mir jetzt noch?",
+     "Wie viele Gurken fehlen mir jetzt noch?"
+    ]
+   ],
+   "tail": 1.1
+  },
+  {
+   "id": "s12",
+   "groups": [
+    [
+     "Folg mir und schreib Teil zwei in die Kommentare, dann kommt die Fortsetzung!",
+     "Folg mir und schreib Teil zwei in die Kommentare, dann kommt die Fortsetzung!"
+    ]
+   ],
+   "tail": 1.5
+  }
+ ]
+}
