@@ -1,0 +1,19 @@
+{
+ "ereignis": "Wer bekommt Spanien? (ausgeschrieben, wer zuerst abonniert + Wunschland kommentiert)",
+ "tag": 20,
+ "datum": "2026-12-14",
+ "land": {
+  "code": "es",
+  "land_de": "SPANIEN",
+  "status": "ausgeschrieben"
+ },
+ "fakten": [
+  {
+   "szene": "s4/s5",
+   "gesprochen": "In Spanien bewerfen sich Tausende mit Tomaten! Das Fest heißt La Tomatina, jedes Jahr im August!",
+   "anzeige": "LA TOMATINA",
+   "quelle": "Allgemeinwissen: Tomatenschlacht in Buñol (Valencia), jährlich am letzten Mittwoch im August, seit 1945; nicht online nachgeprüft (Wikipedia gesperrt)"
+  }
+ ],
+ "quellenzeile": "La Tomatina: Buñol, Spanien, jeden August · Karte: svg-maps (CC BY 4.0)"
+}
