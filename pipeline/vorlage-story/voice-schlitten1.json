@@ -1,0 +1,121 @@
+{
+ "engine": "piper",
+ "model": "omni-mann",
+ "length_scale": 0.9,
+ "speed": 1.1,
+ "sentence_silence": 0.15,
+ "tail": 0.35,
+ "lead": 0.1,
+ "scenes": [
+  {
+   "id": "s1",
+   "groups": [
+    [
+     "Pro Hügel nur drei Schlittenfahrten! Ab der vierten zieht dich der Hang zurück nach oben. Ich: siebzehn Fahrten. Opa: eine.",
+     "Pro Hügel nur drei Schlittenfahrten! Ab der vierten zieht dich der Hang zurück nach oben. Ich: siebzehn Fahrten. Opa: eine."
+    ]
+   ],
+   "tail": 0.5
+  },
+  {
+   "id": "s2",
+   "groups": [
+    [
+     "Opa sitzt auf der Bank mit Tee. Schlitten sind was für Anfänger, sagt er. Ich will den Rekord, für meine Aura.",
+     "Opa sitzt auf der Bank mit Tee. Schlitten sind was für Anfänger, sagt er. Ich will den Rekord, für meine Aura."
+    ]
+   ],
+   "tail": 0.4
+  },
+  {
+   "id": "s3",
+   "groups": [
+    [
+     "Ich rutsche eins, zwei, drei. Bei der vierten fliegt mein Schlitten von allein den Berg hinauf. Mit mir drauf.",
+     "Ich rutsche eins, zwei, drei. Bei der vierten fliegt mein Schlitten von allein den Berg hinauf. Mit mir drauf."
+    ]
+   ],
+   "tail": 0.4
+  },
+  {
+   "id": "s4",
+   "groups": [
+    [
+     "Oben steht Ben. Nur drei Fahrten, Kakao in der Hand. Sein Rizz: hundert Prozent.",
+     "Oben steht Ben. Nur drei Fahrten, Kakao in der Hand. Sein Rizz: hundert Prozent."
+    ]
+   ],
+   "tail": 0.4
+  },
+  {
+   "id": "s5",
+   "groups": [
+    [
+     "Ich rutsche, der Hang zieht. Ich rutsche, der Hang zieht. Nach zehn Runden ist mein Magen ein Schneeball.",
+     "Ich rutsche, der Hang zieht. Ich rutsche, der Hang zieht. Nach zehn Runden ist mein Magen ein Schneeball."
+    ]
+   ],
+   "tail": 0.4
+  },
+  {
+   "id": "s6",
+   "groups": [
+    [
+     "Der Hund springt auf den Schlitten. Der dreht sich im Kreis, immer schneller. Der Hund hat mehr Aura als ich.",
+     "Der Hund springt auf den Schlitten. Der dreht sich im Kreis, immer schneller. Der Hund hat mehr Aura als ich."
+    ]
+   ],
+   "tail": 0.4
+  },
+  {
+   "id": "s7",
+   "groups": [
+    [
+     "Plötzlich steht Opa auf. Meine eine Fahrt, sagt er, und setzt sich auf den Schlitten. Er rutscht ins Tal. Der Hang lässt ihn in Ruhe.",
+     "Plötzlich steht Opa auf. Meine eine Fahrt, sagt er, und setzt sich auf den Schlitten. Er rutscht ins Tal. Der Hang lässt ihn in Ruhe."
+    ]
+   ],
+   "tail": 0.4
+  },
+  {
+   "id": "s8",
+   "groups": [
+    [
+     "Unten winkt Opa mit dem Tee. Sigma, sagt er. Wer einmal fährt, den zieht nichts zurück. Und ich sitze oben fest.",
+     "Unten winkt Opa mit dem Tee. Sigma, sagt er. Wer einmal fährt, den zieht nichts zurück. Und ich sitze oben fest."
+    ]
+   ],
+   "tail": 0.4
+  },
+  {
+   "id": "s9",
+   "groups": [
+    [
+     "Mein Zähler zeigt siebzehn. Der Hang zieht mich jetzt sogar ohne Schlitten.",
+     "Mein Zähler zeigt siebzehn. Der Hang zieht mich jetzt sogar ohne Schlitten."
+    ]
+   ],
+   "tail": 0.4
+  },
+  {
+   "id": "s10",
+   "groups": [
+    [
+     "Wie oft hat mich der Hang zurückgezogen?",
+     "Wie oft hat mich der Hang zurückgezogen?"
+    ]
+   ],
+   "tail": 0.5
+  },
+  {
+   "id": "s11",
+   "groups": [
+    [
+     "Folg mir und schreib Teil zwei in die Kommentare, dann kommt die Fortsetzung!",
+     "Folg mir und schreib Teil zwei in die Kommentare, dann kommt die Fortsetzung!"
+    ]
+   ],
+   "tail": 1.2
+  }
+ ]
+}

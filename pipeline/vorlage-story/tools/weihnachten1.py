@@ -116,7 +116,7 @@ R = "<span style='color:#ff4d5a'>"; G_ = "<span style='color:#ffd166'>"; X = "</
 OBEN = [(0, "WEIHNACHTS-STADT 🎄"), (t["s2"], f"ICH: {R}47{X} | OMA: {G_}0{X}"), (t["s3"], "MEIN GEHEIMNIS 🤫"), (t["s4"], "HEUTE ⏱️"),
         (t["s5"], "DER TWIST 😱"), (t["s6"], f"BÜRGERMEISTER 🎄"), (t["s7"], "MEINE STRAFE 🎤"), (t["s8"], f"OMA: {G_}0{X} FRAGEN"), (t["s9"], "MOMENT MAL… 🤨"),
         (t["s10"], "DEINE ZAHL 👇"), (t["s11"], "SCHREIB „TEIL 2“ 👇")]
-HOT = {"ZEHNMAL", "10", "ELFTEN", "WEIHNACHTEN", "HEILIGABEND", "47", "SIEBENUNDVIERZIG", "NULL", "0", "OMA", "AUFHÖREN", "SCHLAF", "ZEHN", "ELF", "11", "PIEPT", "FEBRUAR", "MIR", "KALENDER",
+HOT = {"SKIBIDI", "AURA", "RIZZ", "SIGMA", "ZEHNMAL", "10", "ELFTEN", "WEIHNACHTEN", "HEILIGABEND", "47", "SIEBENUNDVIERZIG", "NULL", "0", "OMA", "AUFHÖREN", "SCHLAF", "ZEHN", "ELF", "11", "PIEPT", "FEBRUAR", "MIR", "KALENDER",
        "GESCHENKE", "WEIHNACHTSBAUM", "LAMETTA", "GIESSEN", "GIEßEN", "STRAFE", "SINGEN", "MIKROFON", "ZIMTSTERNE", "OKTOBER", "DRITTEN", "GEFRAGT", "TEIL", "KOMMENTARE", "FORTSETZUNG", "GEHEIMNIS"}
 from clampcam import clamp_cam; clamp_cam(J)
 finish(S, sets, OBEN, FX, HOT, tag, banner=("TEIL 2?", "➕ FOLGEN"), oben_top=150, cap_top=1660, banner_top=1230)

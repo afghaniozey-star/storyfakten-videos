@@ -1,0 +1,19 @@
+{
+ "ereignis": "Wer bekommt Italien? (ausgeschrieben: wer zuerst abonniert + Wunschland kommentiert)",
+ "tag": 21,
+ "datum": "2026-12-15",
+ "land": {
+  "code": "it",
+  "land_de": "ITALIEN",
+  "status": "ausgeschrieben"
+ },
+ "fakten": [
+  {
+   "szene": "s4/s5",
+   "gesprochen": "In Italien stecken zwei ganze Länder drin! Der Vatikan und San Marino!",
+   "anzeige": "VATIKAN + SAN MARINO",
+   "quelle": "Allgemeinwissen: Vatikanstadt und San Marino sind Enklaven in Italien; nicht online nachgeprüft"
+  }
+ ],
+ "quellenzeile": "Vatikan + San Marino: Enklaven in Italien · Karte: svg-maps (CC BY 4.0)"
+}
