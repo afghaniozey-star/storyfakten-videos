@@ -1,0 +1,121 @@
+{
+ "engine": "piper",
+ "model": "omni-mann",
+ "length_scale": 0.9,
+ "speed": 1.1,
+ "sentence_silence": 0.15,
+ "tail": 0.35,
+ "lead": 0.1,
+ "scenes": [
+  {
+   "id": "s1",
+   "groups": [
+    [
+     "In dieser Stadt darf man nur drei Lebkuchen am Stück essen! Ab dem vierten wächst dir ein Zuckerguss-Bart. Ich: sieben Lebkuchen. Opa: zwei.",
+     "In dieser Stadt darf man nur drei Lebkuchen am Stück essen! Ab dem vierten wächst dir ein Zuckerguss-Bart. Ich: sieben Lebkuchen. Opa: zwei."
+    ]
+   ],
+   "tail": 0.5
+  },
+  {
+   "id": "s2",
+   "groups": [
+    [
+     "Opa sitzt auf der Bank mit Tee. Lebkuchen sind was für Anfänger, sagt er. Ich will den Rekord, für meine Aura.",
+     "Opa sitzt auf der Bank mit Tee. Lebkuchen sind was für Anfänger, sagt er. Ich will den Rekord, für meine Aura."
+    ]
+   ],
+   "tail": 0.4
+  },
+  {
+   "id": "s3",
+   "groups": [
+    [
+     "Ich esse eins, zwei, drei. Beim vierten wächst mir ein weißer Bart aus Zuckerguss. Bis zu den Knien.",
+     "Ich esse eins, zwei, drei. Beim vierten wächst mir ein weißer Bart aus Zuckerguss. Bis zu den Knien."
+    ]
+   ],
+   "tail": 0.4
+  },
+  {
+   "id": "s4",
+   "groups": [
+    [
+     "Mein Kumpel Ben hat nur drei gegessen. Der hat Rizz, hundert Prozent. Und keinen Bart.",
+     "Mein Kumpel Ben hat nur drei gegessen. Der hat Rizz, hundert Prozent. Und keinen Bart."
+    ]
+   ],
+   "tail": 0.4
+  },
+  {
+   "id": "s5",
+   "groups": [
+    [
+     "Ich esse trotzdem weiter. Bei zehn Lebkuchen rollt mein Bart wie ein Schneeball hinter mir her.",
+     "Ich esse trotzdem weiter. Bei zehn Lebkuchen rollt mein Bart wie ein Schneeball hinter mir her."
+    ]
+   ],
+   "tail": 0.4
+  },
+  {
+   "id": "s6",
+   "groups": [
+    [
+     "Ein Hund klaut mir den letzten Lebkuchen. Der Hund dreht sich im Kreis, immer schneller. Der Hund hat mehr Aura als ich.",
+     "Ein Hund klaut mir den letzten Lebkuchen. Der Hund dreht sich im Kreis, immer schneller. Der Hund hat mehr Aura als ich."
+    ]
+   ],
+   "tail": 0.4
+  },
+  {
+   "id": "s7",
+   "groups": [
+    [
+     "Plötzlich steht Opa auf. Meine zwei Lebkuchen, sagt er, und isst sie. Sein Bart wächst nicht, er ist seit Jahren aus Zuckerguss.",
+     "Plötzlich steht Opa auf. Meine zwei Lebkuchen, sagt er, und isst sie. Sein Bart wächst nicht, er ist seit Jahren aus Zuckerguss."
+    ]
+   ],
+   "tail": 0.4
+  },
+  {
+   "id": "s8",
+   "groups": [
+    [
+     "Opa grinst. Sigma, sagt er. Wer schon einen Bart hat, kann nicht mehr wachsen. Und ich stehe da, mit Bart bis zum Boden.",
+     "Opa grinst. Sigma, sagt er. Wer schon einen Bart hat, kann nicht mehr wachsen. Und ich stehe da, mit Bart bis zum Boden."
+    ]
+   ],
+   "tail": 0.4
+  },
+  {
+   "id": "s9",
+   "groups": [
+    [
+     "Mein Zähler zeigt sieben. Ich stolpere über meinen eigenen Bart und lande auf der Nase.",
+     "Mein Zähler zeigt sieben. Ich stolpere über meinen eigenen Bart und lande auf der Nase."
+    ]
+   ],
+   "tail": 0.4
+  },
+  {
+   "id": "s10",
+   "groups": [
+    [
+     "Wie viele Lebkuchen waren bei mir zu viel?",
+     "Wie viele Lebkuchen waren bei mir zu viel?"
+    ]
+   ],
+   "tail": 0.5
+  },
+  {
+   "id": "s11",
+   "groups": [
+    [
+     "Folg mir und schreib Teil zwei in die Kommentare, dann kommt die Fortsetzung!",
+     "Folg mir und schreib Teil zwei in die Kommentare, dann kommt die Fortsetzung!"
+    ]
+   ],
+   "tail": 1.2
+  }
+ ]
+}

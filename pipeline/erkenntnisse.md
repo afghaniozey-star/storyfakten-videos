@@ -621,3 +621,19 @@ Hook-/Format-Tipps:
 - Zahl + Gegensatz im ersten Bild ("ICH: 47 vs. OMA: 0"), Regel mit Zahlengrenze in den ersten 2 s sprechen UND einblenden (Ausschlaf/Schulwoche verloren TT-Halt ~15 s bei langsamem Einstieg).
 - Anlass-Vorfreude-Optik ("Whimsy"): bunte, selbst gezeichnete Lichter/Glitzer-Overlays, unperfekte Kritzel-Schrift statt Hochglanz (Reali-TEA); Countdown-Zaehler als Dauer-Overlay oben, der im Verlauf ueberzieht (macht Loop-Ende moeglich).
 - Twist in Sekunde ~45-55 mit Rueckbezug auf die Anfangszahl; Schlussfrage als einfache Zahl ("Wie oft hast du heute gefragt?") statt offener Frage -> eher Kommentare.
+
+## Trend-Scout Kurz-Vorrat 16.12.2026 (Quellen: euronews/affine/pcwelt Slang-Listen; kein belegtes Jugendwort 2026, keine DE-Dezember-Charts gefunden)
+Brain-Rot/Slang (nur als Wuerze, max. 1-2 pro Video, kurz erklaeren): aura (+/- Aura-Punkte), rizz, skibidi, gyatt, fanum tax, delulu, walla, chud, bop, Italian Brainrot (z. B. "Tung Tung Sahur"-Stil: absurde Fantasie-Figuren, nur selbst gezeichnet).
+NEUE Themen (nicht verbraucht, nicht im Vorrat):
+1. Muetzen-Stadt: max. 2 Muetzen pro Kopf; ab der 3. waechst die Muetze fest an. Ich 5 vs. Opa 1. Twist: Opas Glatze hat schon eine Fellmuetze.
+2. Eiskratzer-Stadt: Scheibe max. 30 Sek. kratzen; ab Sek. 31 taut sie von selbst, aber nur bei Nachbars Auto. Ich 4 Min. vs. Papa 0. Twist: Papa hat Garage.
+3. Schneeball-Stadt: max. 3 Schneeballs pro Tag; ab dem 4. wirft er zurueck. Ich 19 vs. Oma 0. Twist: Oma trifft trotzdem, mit Aura-Bonus.
+4. Tannennadel-Stadt: max. 100 Nadeln im Wohnzimmer; ab Nadel 101 spriesst im Teppich ein Mini-Wald. Ich 2.000 vs. Mama 0 (Plastikbaum). Twist: Mamas Plastikbaum nadelt als einziger.
+5. Thermoskannen-Stadt: Tee max. 1 Stunde warm; ab Min. 61 wird er kaelter als draussen. Ich 20 Min. vs. Opa 9 Std. Twist: Opas Kanne ist von 1974 und noch heiss.
+
+## Stand 16.12.2026 (Analyse Kurzlauf; Buffer-Messungen TT 15.12. 11:10, IG 15.12. 19:33 = 12-24 h alt; n = 5 Teil 1 + Sigma)
+- KEIN Gewinner, kein Teil 2: bester Wert Sigma-Stadt IG 1.133 (44 Likes, 6 Shares, Ø 43 s = 67 %); Schulweg TT 673 / IG 1.239; Adventskalender TT 657 / IG 1.136; alle weit unter TT 2.500 / IG 3.000. Kommentare 0 bei allen.
+- TEST "Stadt" vs. "Schneefrei-Stil": NOCH NICHT AUSWERTBAR. Kakao (Schneefrei-Stil) IG 146 / TT 228, Countdown (Stadt) IG 157 / TT 0 nach nur ~4-20 h; Schlitten ohne Werte. Reach 130-150 = Frühwerte, kein Unterschied belegt. Neu messen 17.12./18.12.
+- Daten-Lücken: TT bei Countdown/Schlitten 0 = unbekannt; TT-Werte stehen bei ~228 = Frühwert (Buffer hinkt). Wiedergabedauer TT nur ~14-17 s (≈ 25 %), IG 21-43 s; Ausnahme Sigma IG 67 %.
+- Muster (schwach, n = 6): Halt ist das Problem auf TT; Sigma/Brain-Rot-Hook hält auf IG am besten (n = 1, nicht belegt). Mitmach-Fragen bringen weiter 0 Kommentare.
+- Regeln: (1) 17.12. Sigma-/Schlitten-/Kakao-Werte nachmessen, vorher keinen Teil 2; (2) Zahl + Split in den ersten 2 s; (3) TT nie aus Werten < 2 Tage bewerten.

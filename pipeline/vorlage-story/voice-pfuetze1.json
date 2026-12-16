@@ -1,0 +1,121 @@
+{
+ "engine": "piper",
+ "model": "omni-mann",
+ "length_scale": 0.9,
+ "speed": 1.1,
+ "sentence_silence": 0.15,
+ "tail": 0.35,
+ "lead": 0.1,
+ "scenes": [
+  {
+   "id": "s1",
+   "groups": [
+    [
+     "Ab drei Zentimetern Tiefe ist jede Pfütze ein Pflichtsprung! Ich hatte zwölf Pfützen auf dem Schulweg. Mama: null, sie fährt Auto. Wie viele Sprünge hättest du heute?",
+     "Ab drei Zentimetern Tiefe ist jede Pfütze ein Pflichtsprung! Ich hatte zwölf Pfützen auf dem Schulweg. Mama: null, sie fährt Auto. Wie viele Sprünge hättest du heute?"
+    ]
+   ],
+   "tail": 0.5
+  },
+  {
+   "id": "s2",
+   "groups": [
+    [
+     "Mama sitzt im Auto und winkt. Springen ist was für Anfänger, sagt sie. Ich will den Rekord, für meine Aura.",
+     "Mama sitzt im Auto und winkt. Springen ist was für Anfänger, sagt sie. Ich will den Rekord, für meine Aura."
+    ]
+   ],
+   "tail": 0.4
+  },
+  {
+   "id": "s3",
+   "groups": [
+    [
+     "Ich springe eins, zwei, drei. Beim vierten Sprung gibt der Boden nach, und ich stecke bis zu den Knien drin.",
+     "Ich springe eins, zwei, drei. Beim vierten Sprung gibt der Boden nach, und ich stecke bis zu den Knien drin."
+    ]
+   ],
+   "tail": 0.4
+  },
+  {
+   "id": "s4",
+   "groups": [
+    [
+     "Mein Kumpel Ben springt nur dreimal. Der hat Rizz, hundert Prozent. Und trockene Socken, bis zur Schule.",
+     "Mein Kumpel Ben springt nur dreimal. Der hat Rizz, hundert Prozent. Und trockene Socken, bis zur Schule."
+    ]
+   ],
+   "tail": 0.4
+  },
+  {
+   "id": "s5",
+   "groups": [
+    [
+     "Ich springe trotzdem weiter. Bei zehn Sprüngen bin ich ein richtiger Wasserfall.",
+     "Ich springe trotzdem weiter. Bei zehn Sprüngen bin ich ein richtiger Wasserfall."
+    ]
+   ],
+   "tail": 0.4
+  },
+  {
+   "id": "s6",
+   "groups": [
+    [
+     "Ein Hund springt in meine Pfütze. Der Hund dreht sich im Kreis, immer schneller. Der Hund hat mehr Aura als ich.",
+     "Ein Hund springt in meine Pfütze. Der Hund dreht sich im Kreis, immer schneller. Der Hund hat mehr Aura als ich."
+    ]
+   ],
+   "tail": 0.4
+  },
+  {
+   "id": "s7",
+   "groups": [
+    [
+     "Plötzlich startet Mama das Auto. Sie rauscht durch die tiefste Pfütze der Stadt und macht mich von Kopf bis Fuß nass.",
+     "Plötzlich startet Mama das Auto. Sie rauscht durch die tiefste Pfütze der Stadt und macht mich von Kopf bis Fuß nass."
+    ]
+   ],
+   "tail": 0.4
+  },
+  {
+   "id": "s8",
+   "groups": [
+    [
+     "Mama grinst. Sigma, sagt sie. Wer fährt, bleibt trocken. Und ich stehe da und tropfe wie ein Regenschirm.",
+     "Mama grinst. Sigma, sagt sie. Wer fährt, bleibt trocken. Und ich stehe da und tropfe wie ein Regenschirm."
+    ]
+   ],
+   "tail": 0.4
+  },
+  {
+   "id": "s9",
+   "groups": [
+    [
+     "Mein Zähler zeigt zwölf Sprünge. Ich quietsche bei jedem Schritt nach Hause.",
+     "Mein Zähler zeigt zwölf Sprünge. Ich quietsche bei jedem Schritt nach Hause."
+    ]
+   ],
+   "tail": 0.4
+  },
+  {
+   "id": "s10",
+   "groups": [
+    [
+     "Wie viele Sprünge mehr als Ben habe ich gemacht?",
+     "Wie viele Sprünge mehr als Ben habe ich gemacht?"
+    ]
+   ],
+   "tail": 0.5
+  },
+  {
+   "id": "s11",
+   "groups": [
+    [
+     "Folg mir und schreib Teil zwei in die Kommentare, dann kommt die Fortsetzung!",
+     "Folg mir und schreib Teil zwei in die Kommentare, dann kommt die Fortsetzung!"
+    ]
+   ],
+   "tail": 1.2
+  }
+ ]
+}
