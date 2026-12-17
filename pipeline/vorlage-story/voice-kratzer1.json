@@ -1,0 +1,121 @@
+{
+ "engine": "piper",
+ "model": "omni-mann",
+ "length_scale": 0.9,
+ "speed": 1.1,
+ "sentence_silence": 0.15,
+ "tail": 0.35,
+ "lead": 0.1,
+ "scenes": [
+  {
+   "id": "s1",
+   "groups": [
+    [
+     "Nach dreißig Sekunden Kratzen taut jede Autoscheibe von selbst! Ich habe vier Minuten gekratzt. Papa: null, er hat eine Garage. Wie viele Sekunden hättest du gekratzt?",
+     "Nach dreißig Sekunden Kratzen taut jede Autoscheibe von selbst! Ich habe vier Minuten gekratzt. Papa: null, er hat eine Garage. Wie viele Sekunden hättest du gekratzt?"
+    ]
+   ],
+   "tail": 0.9
+  },
+  {
+   "id": "s2",
+   "groups": [
+    [
+     "Papa steht in der Garage und winkt. Kratzen ist was für Anfänger, sagt er. Ich will den Rekord, für meine Aura.",
+     "Papa steht in der Garage und winkt. Kratzen ist was für Anfänger, sagt er. Ich will den Rekord, für meine Aura."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s3",
+   "groups": [
+    [
+     "Ich kratze eins, zwei, drei. Bei Sekunde dreißig taut die Scheibe wirklich von selbst. Aber nur beim Nachbarn.",
+     "Ich kratze eins, zwei, drei. Bei Sekunde dreißig taut die Scheibe wirklich von selbst. Aber nur beim Nachbarn."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s4",
+   "groups": [
+    [
+     "Mein Kumpel Ben kratzt nur dreißig Sekunden. Der hat Rizz, hundert Prozent. Und eine warme Scheibe, bis zur Schule.",
+     "Mein Kumpel Ben kratzt nur dreißig Sekunden. Der hat Rizz, hundert Prozent. Und eine warme Scheibe, bis zur Schule."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s5",
+   "groups": [
+    [
+     "Ich kratze trotzdem weiter. Bei vier Minuten bin ich ein richtiger Schneemann.",
+     "Ich kratze trotzdem weiter. Bei vier Minuten bin ich ein richtiger Schneemann."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s6",
+   "groups": [
+    [
+     "Ein Hund schleckt an meiner Scheibe. Der Hund dreht sich im Kreis, immer schneller. Der Hund hat mehr Aura als ich.",
+     "Ein Hund schleckt an meiner Scheibe. Der Hund dreht sich im Kreis, immer schneller. Der Hund hat mehr Aura als ich."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s7",
+   "groups": [
+    [
+     "Plötzlich geht das Garagentor auf. Papa fährt mit warmer Heizung an mir vorbei und hupt.",
+     "Plötzlich geht das Garagentor auf. Papa fährt mit warmer Heizung an mir vorbei und hupt."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s8",
+   "groups": [
+    [
+     "Papa grinst. Sigma, sagt er. Wer eine Garage hat, kratzt nie. Und ich stehe da, mit Eisfingern wie ein Tiefkühlhuhn.",
+     "Papa grinst. Sigma, sagt er. Wer eine Garage hat, kratzt nie. Und ich stehe da, mit Eisfingern wie ein Tiefkühlhuhn."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s9",
+   "groups": [
+    [
+     "Mein Zähler zeigt vier Minuten. Ich quietsche mit dem Kratzer in der Hand nach Hause.",
+     "Mein Zähler zeigt vier Minuten. Ich quietsche mit dem Kratzer in der Hand nach Hause."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s10",
+   "groups": [
+    [
+     "Wie viele Sekunden zu lang habe ich gekratzt?",
+     "Wie viele Sekunden zu lang habe ich gekratzt?"
+    ]
+   ],
+   "tail": 1.0
+  },
+  {
+   "id": "s11",
+   "groups": [
+    [
+     "Folg mir und schreib Teil zwei in die Kommentare, dann kommt die Fortsetzung!",
+     "Folg mir und schreib Teil zwei in die Kommentare, dann kommt die Fortsetzung!"
+    ]
+   ],
+   "tail": 1.6
+  }
+ ]
+}

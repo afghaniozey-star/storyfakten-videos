@@ -1,0 +1,19 @@
+{
+ "ereignis": "Wer bekommt Ägypten? (ausgeschrieben: wer zuerst abonniert + Wunschland kommentiert)",
+ "tag": 22,
+ "datum": "2026-12-17",
+ "land": {
+  "code": "eg",
+  "land_de": "ÄGYPTEN",
+  "status": "ausgeschrieben"
+ },
+ "fakten": [
+  {
+   "szene": "s4/s5",
+   "gesprochen": "In Ägypten stehen Pyramiden, die über viertausend Jahre alt sind!",
+   "anzeige": "PYRAMIDEN VON GIZEH",
+   "quelle": "Allgemeinwissen: Cheops-Pyramide ca. 2560 v. Chr. erbaut, also rund 4.500 Jahre alt (u. a. UNESCO-Welterbe Gizeh)"
+  }
+ ],
+ "quellenzeile": "Pyramiden von Gizeh: ca. 4.500 Jahre alt · Karte: svg-maps (CC BY 4.0)"
+}

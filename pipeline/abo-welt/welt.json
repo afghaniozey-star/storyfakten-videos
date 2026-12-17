@@ -1,7 +1,7 @@
 {
  "name": "Abo-Welt: Jeder Abonnent bekommt ein Land",
  "regel": "Nur wer auf YouTube ABONNIERT und sein Wunschland kommentiert, bekommt ein Land (ein Land pro Person; ist es vergeben, das nächstgrößere freie Nachbarland vorschlagen). Name = YouTube-Handle ohne @, max. 12 Zeichen.",
- "tag": 21,
+ "tag": 22,
  "laender_gesamt": 195,
  "kommentare_gelesen_bis": "2026-11-18T17:09:26Z",
  "besitzer": [
@@ -389,6 +389,14 @@
    ],
    "quelle": "Allgemeinwissen (nicht online nachgeprüft); Karte: svg-maps (CC BY 4.0)",
    "hinweis": "Keine Kommentare gelesen, keine erfundenen Namen. Besitzer unverändert. Video 42,9 s; tools/abowelt_tag21.py"
+  },
+  {
+   "tag": 22,
+   "datum": "2026-12-17",
+   "art": "Wer bekommt Ägypten? (ausgeschrieben)",
+   "offen": [
+    "eg"
+   ]
   }
  ]
 }
