@@ -1,0 +1,19 @@
+{
+ "ereignis": "Wer bekommt Norwegen? (ausgeschrieben: wer zuerst abonniert + Wunschland kommentiert)",
+ "tag": 23,
+ "datum": "2026-12-18",
+ "land": {
+  "code": "no",
+  "land_de": "NORWEGEN",
+  "status": "ausgeschrieben"
+ },
+ "fakten": [
+  {
+   "szene": "s4/s5",
+   "gesprochen": "In Norwegen geht die Sonne im hohen Norden im Winter wochenlang gar nicht auf!",
+   "anzeige": "POLARNACHT",
+   "quelle": "Allgemeinwissen: Polarnacht nördlich des Polarkreises (z. B. Tromsø ca. Ende Nov. bis Mitte Jan.)"
+  }
+ ],
+ "quellenzeile": "Polarnacht: nördlich des Polarkreises, Winter · Karte: svg-maps (CC BY 4.0)"
+}

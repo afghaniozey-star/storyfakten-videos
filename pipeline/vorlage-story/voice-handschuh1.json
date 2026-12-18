@@ -1,0 +1,121 @@
+{
+ "engine": "piper",
+ "model": "omni-mann",
+ "length_scale": 0.9,
+ "speed": 1.1,
+ "sentence_silence": 0.15,
+ "tail": 0.35,
+ "lead": 0.1,
+ "scenes": [
+  {
+   "id": "s1",
+   "groups": [
+    [
+     "Nach zwanzig Sekunden ohne Handschuhe sind die Finger Eis! Ich habe vier Minuten Schneebälle gebaut. Papa: null, er hat Handschuhe. Wie viele Sekunden hättest du gebaut?",
+     "Nach zwanzig Sekunden ohne Handschuhe sind die Finger Eis! Ich habe vier Minuten Schneebälle gebaut. Papa: null, er hat Handschuhe. Wie viele Sekunden hättest du gebaut?"
+    ]
+   ],
+   "tail": 0.9
+  },
+  {
+   "id": "s2",
+   "groups": [
+    [
+     "Papa steht an der Haustür mit dicken Handschuhen. Ohne Handschuhe ist was für Anfänger, sagt er. Ich will den Rekord, für meine Aura.",
+     "Papa steht an der Haustür mit dicken Handschuhen. Ohne Handschuhe ist was für Anfänger, sagt er. Ich will den Rekord, für meine Aura."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s3",
+   "groups": [
+    [
+     "Ich baue eins, zwei, drei Schneebälle. Bei Sekunde zwanzig sind die Finger wirklich zu Eis. Aber nur bei mir.",
+     "Ich baue eins, zwei, drei Schneebälle. Bei Sekunde zwanzig sind die Finger wirklich zu Eis. Aber nur bei mir."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s4",
+   "groups": [
+    [
+     "Mein Kumpel Ben hält nur zwanzig Sekunden durch. Der hat Rizz, hundert Prozent. Und warme Finger, bis zur Schule.",
+     "Mein Kumpel Ben hält nur zwanzig Sekunden durch. Der hat Rizz, hundert Prozent. Und warme Finger, bis zur Schule."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s5",
+   "groups": [
+    [
+     "Ich baue trotzdem weiter. Bei vier Minuten bin ich ein richtiger Schneemann.",
+     "Ich baue trotzdem weiter. Bei vier Minuten bin ich ein richtiger Schneemann."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s6",
+   "groups": [
+    [
+     "Ein Hund klaut mir den Schneeball. Der Hund dreht sich im Kreis, immer schneller. Der Hund hat mehr Aura als ich.",
+     "Ein Hund klaut mir den Schneeball. Der Hund dreht sich im Kreis, immer schneller. Der Hund hat mehr Aura als ich."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s7",
+   "groups": [
+    [
+     "Plötzlich geht das Garagentor auf. Papa fährt mit warmer Heizung an mir vorbei und hupt.",
+     "Plötzlich geht das Garagentor auf. Papa fährt mit warmer Heizung an mir vorbei und hupt."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s8",
+   "groups": [
+    [
+     "Papa grinst. Sigma, sagt er. Wer Handschuhe hat, friert nie. Und ich stehe da, mit Eisfingern wie ein Tiefkühlhuhn.",
+     "Papa grinst. Sigma, sagt er. Wer Handschuhe hat, friert nie. Und ich stehe da, mit Eisfingern wie ein Tiefkühlhuhn."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s9",
+   "groups": [
+    [
+     "Mein Zähler zeigt vier Minuten. Ich quietsche mit dem Schneeball in der Hand nach Hause.",
+     "Mein Zähler zeigt vier Minuten. Ich quietsche mit dem Schneeball in der Hand nach Hause."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s10",
+   "groups": [
+    [
+     "Wie viele Sekunden zu lang habe ich gebaut?",
+     "Wie viele Sekunden zu lang habe ich gebaut?"
+    ]
+   ],
+   "tail": 1.0
+  },
+  {
+   "id": "s11",
+   "groups": [
+    [
+     "Folg mir und schreib Teil zwei in die Kommentare, dann kommt die Fortsetzung!",
+     "Folg mir und schreib Teil zwei in die Kommentare, dann kommt die Fortsetzung!"
+    ]
+   ],
+   "tail": 1.6
+  }
+ ]
+}

@@ -637,3 +637,18 @@ NEUE Themen (nicht verbraucht, nicht im Vorrat):
 - Daten-Lücken: TT bei Countdown/Schlitten 0 = unbekannt; TT-Werte stehen bei ~228 = Frühwert (Buffer hinkt). Wiedergabedauer TT nur ~14-17 s (≈ 25 %), IG 21-43 s; Ausnahme Sigma IG 67 %.
 - Muster (schwach, n = 6): Halt ist das Problem auf TT; Sigma/Brain-Rot-Hook hält auf IG am besten (n = 1, nicht belegt). Mitmach-Fragen bringen weiter 0 Kommentare.
 - Regeln: (1) 17.12. Sigma-/Schlitten-/Kakao-Werte nachmessen, vorher keinen Teil 2; (2) Zahl + Split in den ersten 2 s; (3) TT nie aus Werten < 2 Tage bewerten.
+
+## Trend-Scout Vorrat 18.12.2026 (Quellen: euronews 28.09.2026 Gen-Alpha-Slang, studyflix, quillbot; KEINE belegte DE-Dezember-2026-Liste gefunden, Begriffe einzeln nicht neu verifiziert)
+Begriffe (jugendfrei, max. 1-2 pro Video, kurz erklaeren): 1 "cooked" (erledigt/verloren), 2 "locked in" (voll konzentriert), 3 "mewing" (Kiefer-Trend, nur als Gag), 4 "six seven / 67" (Meme-Zahl, passt zu Zahlengrenzen), 5 "Ballerina Cappuccina" (Italian Brainrot, nur selbst gezeichnet), 6 "Tralalero Tralala" (Italian Brainrot, selbst gezeichnet), 7 "Aura-Punkte" (+/-), 8 "no cap" (ohne Witz/echt).
+Alltagsthemen "Regel mit Zahlengrenze" (neu, nicht in Vorrat 16.12.):
+1. Schule: Pausenbrot-Stadt: max. 1 Tauschhandel pro Pause; ab dem 2. kostet jedes Brot 10 Aura-Punkte. Ich 7 vs. Streber 0. Twist: Streber tauscht nur Hausaufgaben.
+2. Winter: Handschuh-Stadt: max. 2 verlorene Handschuhe pro Winter; ab dem 3. gehoert einer dem Fundbuero-Monster. Ich 6 vs. Oma 0. Twist: Omas Handschuhe haengen an der Schnur.
+3. Weihnachten: Wunschzettel-Stadt: max. 3 Wuensche; ab Wunsch 4 wird alles Socken. Ich 27 vs. Bruder 1. Twist: sein einziger Wunsch ist Ruhe.
+4. Handy: Akku-Stadt: max. 20 Prozent Akku fuer Spiele; darunter nur Taschenlampe. Ich 100 auf 1 Prozent in 1 Std. vs. Papa 80 Prozent seit Montag. Twist: Papa hat nie Empfang.
+5. Handy/Schule: Bildschirmzeit-Stadt: max. 2 Std. am Tag; ab Min. 121 zeigt das Handy nur Mathe. Ich 7 Std. vs. Opa 0. Twist: Opa hat ein Tastentelefon.
+
+## Kurzlauf 18.12.2026 (Buffer TT 08:13 / IG 08:00; TT/IG, 6 Videos 15.-17.12., alter Look)
+- Kein Gewinner: TT 220-724 Aufrufe, IG 159-499, 0 Kommentare, Ø Wiedergabe meist 11-22 s (17-33 %); Beste: Lebkuchen TT 724 / Pfütze TT 714. Kein Teil 2.
+- Einstieg-Test (n = 3 je Stil, noch nicht belastbar): "Stadt" TT Ø 16-22 s, IG 337-421 Aufrufe; Schneefrei-Stil TT Ø 11-16 s, Pfütze mit 17 % Halt am schwächsten. Stadt leicht vorn -> weiter bevorzugen.
+- Einbruch gegenüber Dezember-Anfang (vorher oft 1.000-2.000): Hook hält nur ~12-20 s; Brain-Rot-/Aura-Sprache + alter Look bringt keine Reichweite -> neues Thema/Hook testen statt Wiederholung der Mützen/Lebkuchen-Formel.
+- Eiskratzer IG (Ø 97 %) und Frühwerte (<1 Tag) nicht werten; Nachmessung 19.12.

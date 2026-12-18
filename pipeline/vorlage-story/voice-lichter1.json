@@ -1,0 +1,121 @@
+{
+ "engine": "piper",
+ "model": "omni-mann",
+ "length_scale": 0.9,
+ "speed": 1.1,
+ "sentence_silence": 0.15,
+ "tail": 0.35,
+ "lead": 0.1,
+ "scenes": [
+  {
+   "id": "s1",
+   "groups": [
+    [
+     "In dieser Stadt darf man nur zwei Lichterketten am Stück tragen! Ab der dritten leuchtet man von selbst. Ich: fünf Lichterketten. Opa: eine.",
+     "In dieser Stadt darf man nur zwei Lichterketten am Stück tragen! Ab der dritten leuchtet man von selbst. Ich: fünf Lichterketten. Opa: eine."
+    ]
+   ],
+   "tail": 0.9
+  },
+  {
+   "id": "s2",
+   "groups": [
+    [
+     "Opa sitzt auf der Bank mit Tee. Lichterketten sind was für Anfänger, sagt er. Ich will den Rekord, für meine Aura.",
+     "Opa sitzt auf der Bank mit Tee. Lichterketten sind was für Anfänger, sagt er. Ich will den Rekord, für meine Aura."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s3",
+   "groups": [
+    [
+     "Ich hänge eins, zwei, drei Lichterketten um. Bei der dritten wächst mir ein Leuchten bis zu den Augenbrauen.",
+     "Ich hänge eins, zwei, drei Lichterketten um. Bei der dritten wächst mir ein Leuchten bis zu den Augenbrauen."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s4",
+   "groups": [
+    [
+     "Mein Kumpel Ben trägt nur zwei. Der hat Rizz, hundert Prozent. Und keinen Kabelsalat, bis zur Schule.",
+     "Mein Kumpel Ben trägt nur zwei. Der hat Rizz, hundert Prozent. Und keinen Kabelsalat, bis zur Schule."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s5",
+   "groups": [
+    [
+     "Ich hänge trotzdem weiter. Bei zehn Lichterketten sieht mein Kopf aus wie ein Turm.",
+     "Ich hänge trotzdem weiter. Bei zehn Lichterketten sieht mein Kopf aus wie ein Turm."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s6",
+   "groups": [
+    [
+     "Ein Hund klaut mir die oberste Lichterkette. Der Hund dreht sich im Kreis, immer schneller. Der Hund hat mehr Aura als ich.",
+     "Ein Hund klaut mir die oberste Lichterkette. Der Hund dreht sich im Kreis, immer schneller. Der Hund hat mehr Aura als ich."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s7",
+   "groups": [
+    [
+     "Plötzlich steht Opa auf. Meine eine Lichterkette, sagt er, und zieht den Stecker. Seine Glatze leuchtet wie eine Glühbirne, schon seit Jahren echt.",
+     "Plötzlich steht Opa auf. Meine eine Lichterkette, sagt er, und zieht den Stecker. Seine Glatze leuchtet wie eine Glühbirne, schon seit Jahren echt."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s8",
+   "groups": [
+    [
+     "Opa grinst. Sigma, sagt er. Wer schon leuchtet, braucht keine Kette. Und ich stehe da, mit zehn Lichterketten am Kopf.",
+     "Opa grinst. Sigma, sagt er. Wer schon leuchtet, braucht keine Kette. Und ich stehe da, mit zehn Lichterketten am Kopf."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s9",
+   "groups": [
+    [
+     "Mein Zähler zeigt fünf. Ich kippe mit meinem Lichterturm um und lande im Schnee.",
+     "Mein Zähler zeigt fünf. Ich kippe mit meinem Lichterturm um und lande im Schnee."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s10",
+   "groups": [
+    [
+     "Wie viele Lichterketten waren bei mir zu viel?",
+     "Wie viele Lichterketten waren bei mir zu viel?"
+    ]
+   ],
+   "tail": 1.0
+  },
+  {
+   "id": "s11",
+   "groups": [
+    [
+     "Folg mir und schreib Teil zwei in die Kommentare, dann kommt die Fortsetzung!",
+     "Folg mir und schreib Teil zwei in die Kommentare, dann kommt die Fortsetzung!"
+    ]
+   ],
+   "tail": 1.6
+  }
+ ]
+}
