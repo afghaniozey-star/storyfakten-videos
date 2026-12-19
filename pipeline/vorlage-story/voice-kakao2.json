@@ -1,0 +1,121 @@
+{
+ "engine": "piper",
+ "model": "omni-mann",
+ "length_scale": 0.9,
+ "speed": 1.1,
+ "sentence_silence": 0.15,
+ "tail": 0.35,
+ "lead": 0.1,
+ "scenes": [
+  {
+   "id": "s1",
+   "groups": [
+    [
+     "Ab drei Minuten im Schnee gibt Papa Kakao aus! Ich stand zwei Minuten und fünfzig Sekunden da. Papa: null, er steht im Warmen. Wie viele Sekunden fehlen mir?",
+     "Ab drei Minuten im Schnee gibt Papa Kakao aus! Ich stand zwei Minuten und fünfzig Sekunden da. Papa: null, er steht im Warmen. Wie viele Sekunden fehlen mir?"
+    ]
+   ],
+   "tail": 0.9
+  },
+  {
+   "id": "s2",
+   "groups": [
+    [
+     "Papa steht an der Haustür mit einer Tasse. Warten im Warmen ist was für Anfänger, sagt er. Ich will den Rekord, für meine Aura.",
+     "Papa steht an der Haustür mit einer Tasse. Warten im Warmen ist was für Anfänger, sagt er. Ich will den Rekord, für meine Aura."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s3",
+   "groups": [
+    [
+     "Ich zähle eins, zwei, drei. Bei Sekunde hundertsiebzig zittern die Zähne wirklich. Aber nur bei mir.",
+     "Ich zähle eins, zwei, drei. Bei Sekunde hundertsiebzig zittern die Zähne wirklich. Aber nur bei mir."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s4",
+   "groups": [
+    [
+     "Mein Kumpel Ben hält nur eine Minute durch. Der hat Rizz, hundert Prozent. Und trinkt schon Kakao, bis zur Schule.",
+     "Mein Kumpel Ben hält nur eine Minute durch. Der hat Rizz, hundert Prozent. Und trinkt schon Kakao, bis zur Schule."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s5",
+   "groups": [
+    [
+     "Ich stehe trotzdem weiter. Bei zwei Minuten bin ich ein richtiger Schneemann.",
+     "Ich stehe trotzdem weiter. Bei zwei Minuten bin ich ein richtiger Schneemann."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s6",
+   "groups": [
+    [
+     "Ein Hund klaut mir die Mütze. Der Hund dreht sich im Kreis, immer schneller. Der Hund hat mehr Aura als ich.",
+     "Ein Hund klaut mir die Mütze. Der Hund dreht sich im Kreis, immer schneller. Der Hund hat mehr Aura als ich."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s7",
+   "groups": [
+    [
+     "Plötzlich geht das Garagentor auf. Papa fährt mit warmer Heizung an mir vorbei und hupt.",
+     "Plötzlich geht das Garagentor auf. Papa fährt mit warmer Heizung an mir vorbei und hupt."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s8",
+   "groups": [
+    [
+     "Papa grinst. Sigma, sagt er. Wer Kakao will, muss durchhalten. Und ich stehe da, mit Eisfingern wie ein Tiefkühlhuhn.",
+     "Papa grinst. Sigma, sagt er. Wer Kakao will, muss durchhalten. Und ich stehe da, mit Eisfingern wie ein Tiefkühlhuhn."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s9",
+   "groups": [
+    [
+     "Mein Zähler zeigt zwei Minuten fünfzig. Ich quietsche mit klappernden Zähnen nach Hause.",
+     "Mein Zähler zeigt zwei Minuten fünfzig. Ich quietsche mit klappernden Zähnen nach Hause."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s10",
+   "groups": [
+    [
+     "Wie viele Sekunden fehlen mir zum Kakao?",
+     "Wie viele Sekunden fehlen mir zum Kakao?"
+    ]
+   ],
+   "tail": 1.0
+  },
+  {
+   "id": "s11",
+   "groups": [
+    [
+     "Folg mir und schreib Teil zwei in die Kommentare, dann kommt die Fortsetzung!",
+     "Folg mir und schreib Teil zwei in die Kommentare, dann kommt die Fortsetzung!"
+    ]
+   ],
+   "tail": 1.6
+  }
+ ]
+}

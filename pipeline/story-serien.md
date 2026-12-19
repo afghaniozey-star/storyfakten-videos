@@ -1,6 +1,7 @@
 # Story-Serien „In dieser Welt …“
 
 ## Plan
+- 19.12. ERLEDIGT (Samstag, KEINE Helfer; ALTER LOOK): Wunschzettel-Stadt T1 (67,8 s, Einstieg „Stadt“, Look alt, Aura/Rizz/Sigma; TT/IG 16:30; tools/wunsch1.py), Kakao-Zeit T1 (68,6 s, Einstieg Schneefrei-Stil, Look alt, Aura/Rizz/Sigma; TT/IG 23:30, KEIN YT: nur 1 YT-Post/Tag; tools/kakao2.py), Abo-Welt Tag 24 „Wer bekommt Mexiko?“ (43,6 s; Ereignis; YT 13:41). Kein Teil 2 (kein Gewinner). Nächster Analyse-Tag So 20.12.; Vorrat: Pausenbrot, Silvester-Vorsatz, Thermoskanne, Schneeball.
 - 18.12. ERLEDIGT (Freitag, analyse+trend-scout liefen; KEIN Gewinner -> KEIN Teil 2; ALTER LOOK): Lichterketten-Stadt T1 (65,7 s, Einstieg „Stadt“, Look alt, Aura/Rizz/Sigma; TT/IG 16:30; tools/lichter1.py), Handschuhe T1 (65,2 s, Einstieg Schneefrei-Stil, Look alt, Aura/Rizz/Sigma; TT/IG 23:30, KEIN YT: nur 1 YT-Post/Tag), Abo-Welt Tag 23 „Wer bekommt Norwegen?“ (43,6 s; Ereignis; YT 13:40). Nächster Analyse-Tag So 20.12./Mo 21.12.; Vorrat: Handschuh-Stadt, Pausenbrot, Wunschzettel, Silvester-Vorsatz, Thermoskanne, Schneeball.
 - 18.12. ENTSCHEIDUNG (Analyse Kurzlauf, Buffer 18.12. 08:00 IG / 08:13 TT; n = 6 Videos 15.-17.12.): KEIN Gewinner -> KEIN Teil 2 heute (alle TT 220-724, IG 159-499; Schwelle TT > ~2.500 / IG > ~3.000 weit verfehlt; 0 Kommentare). Einstieg-Test (n = 3 je Stil): Stadt TT 724/265/249, IG 354/337/421, Ø 16-22 s; Schneefrei-Stil TT 714/233/220, IG 185/159/499, Ø 11-21 s -> Stadt minimal vorn (v.a. IG-Halt), NICHT belastbar. Teil-2-Termine: keiner; 18.12. 16:30 + 23:30 = je neuer Teil 1 (Stadt-Einstieg bevorzugt), Teil 2 erst, wenn Mützen/Eiskratzer-Nachmessung 19.12. Schwelle erreicht (unwahrscheinlich); max. 1 Teil 2/Tag. Nächster Analyse-Tag Mo 21.12.
 - 17.12. ERLEDIGT (Donnerstag, KEINE Helfer; ALTER LOOK): Mützen-Stadt T1 (65,5 s, Einstieg „Stadt“, Look alt, Aura/Rizz/Sigma; TT/IG 16:30; tools/muetze1.py), Eiskratzer T1 (68,2 s, Einstieg Schneefrei-Stil, Look alt, Aura/Rizz/Sigma; TT/IG 23:30, KEIN YT: Buffer erlaubt nur 1 YT-Post/Tag; tools/kratzer1.py), Abo-Welt Tag 22 „Wer bekommt Ägypten?“ (44,0 s; Ereignis; YT 13:34). ACHTUNG: YT-Post Pfützen (17.12. 00:10) steht auf FEHLER „daily posting limit“ (nicht gepostet). Nächster Analyse-Tag Fr 18.12. (Nachmessung Sigma/Kakao/Countdown/Schlitten/Lebkuchen/Pfütze); Vorrat: Lichterketten, Handschuh, Silvester-Vorsatz, Eiskratzer(erledigt), Thermoskanne, Schneeball, Tannennadel.
@@ -94,6 +95,8 @@
 | Mützen-Stadt (Einstieg Stadt, Look alt) | 17.12. 16:30 (65,5 s, tools/muetze1.py) | 18.12. (~17 h): TT 265 (19 Likes, Ø 21,5 s = 33 %), IG 337 (6 Likes, Ø 19,8 s) = Frühwert | offen - Nachmessung 19.12. |
 | Eiskratzer (Einstieg Schneefrei-Stil, Look alt) | 17.12. 23:30 (68,2 s, tools/kratzer1.py) | 18.12. (~10 h): TT 233 (11 Likes, Ø 16,1 s), IG 159 (Reach 151, Ø 66,3 s = 97 %, winzige Stichprobe) = Frühwert | offen - Nachmessung 19.12. |
 | Lichterketten-Stadt (Einstieg Stadt, Look alt) | 18.12. 16:30 (65,7 s, tools/lichter1.py) | offen | offen |
+| Wunschzettel-Stadt (Einstieg Stadt, Look alt) | 19.12. 16:30 (67,8 s, tools/wunsch1.py) | offen | offen |
+| Kakao-Zeit (Einstieg Schneefrei-Stil, Look alt) | 19.12. 23:30 (68,6 s, tools/kakao2.py) | offen | offen |
 | Handschuhe (Einstieg Schneefrei-Stil, Look alt) | 18.12. 23:30 (65,2 s, tools/handschuh1.py) | offen | offen |
 
 ## Laufende Serie

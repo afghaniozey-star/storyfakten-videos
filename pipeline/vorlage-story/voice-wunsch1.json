@@ -1,0 +1,121 @@
+{
+ "engine": "piper",
+ "model": "omni-mann",
+ "length_scale": 0.9,
+ "speed": 1.1,
+ "sentence_silence": 0.15,
+ "tail": 0.35,
+ "lead": 0.1,
+ "scenes": [
+  {
+   "id": "s1",
+   "groups": [
+    [
+     "In dieser Stadt darf man nur zwei Wünsche aufschreiben! Ab dem dritten wird alles Socken. Ich: fünf Wünsche. Opa: nur eine.",
+     "In dieser Stadt darf man nur zwei Wünsche aufschreiben! Ab dem dritten wird alles Socken. Ich: fünf Wünsche. Opa: nur eine."
+    ]
+   ],
+   "tail": 0.9
+  },
+  {
+   "id": "s2",
+   "groups": [
+    [
+     "Opa sitzt auf der Bank mit Tee. Wünsche sind was für Anfänger, sagt er. Ich will den Rekord, für meine Aura.",
+     "Opa sitzt auf der Bank mit Tee. Wünsche sind was für Anfänger, sagt er. Ich will den Rekord, für meine Aura."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s3",
+   "groups": [
+    [
+     "Ich schreibe eins, zwei, drei Wünsche auf. Beim dritten wächst mir eine Socke bis zu den Augenbrauen.",
+     "Ich schreibe eins, zwei, drei Wünsche auf. Beim dritten wächst mir eine Socke bis zu den Augenbrauen."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s4",
+   "groups": [
+    [
+     "Mein Kumpel Ben schreibt nur zwei. Der hat Rizz, hundert Prozent. Und warme Füße, bis zur Schule.",
+     "Mein Kumpel Ben schreibt nur zwei. Der hat Rizz, hundert Prozent. Und warme Füße, bis zur Schule."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s5",
+   "groups": [
+    [
+     "Ich schreibe trotzdem weiter. Bei zehn Wünschen sieht mein Kopf aus wie ein Turm.",
+     "Ich schreibe trotzdem weiter. Bei zehn Wünschen sieht mein Kopf aus wie ein Turm."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s6",
+   "groups": [
+    [
+     "Ein Hund klaut mir den obersten Zettel. Der Hund dreht sich im Kreis, immer schneller. Der Hund hat mehr Aura als ich.",
+     "Ein Hund klaut mir den obersten Zettel. Der Hund dreht sich im Kreis, immer schneller. Der Hund hat mehr Aura als ich."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s7",
+   "groups": [
+    [
+     "Plötzlich steht Opa auf. Mein einziger Wunsch, sagt er. Ruhe. Seine Glatze leuchtet wie eine Glühbirne, schon seit Jahren echt.",
+     "Plötzlich steht Opa auf. Mein einziger Wunsch, sagt er. Ruhe. Seine Glatze leuchtet wie eine Glühbirne, schon seit Jahren echt."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s8",
+   "groups": [
+    [
+     "Opa grinst. Sigma, sagt er. Wer nur einen Wunsch hat, kriegt ihn auch. Und ich bekomme zehn Paar Socken. Mit dem Kopf voller Wünsche.",
+     "Opa grinst. Sigma, sagt er. Wer nur einen Wunsch hat, kriegt ihn auch. Und ich bekomme zehn Paar Socken. Mit dem Kopf voller Wünsche."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s9",
+   "groups": [
+    [
+     "Mein Zähler zeigt fünf. Ich kippe mit meinem Sockenberg um und lande im Schnee.",
+     "Mein Zähler zeigt fünf. Ich kippe mit meinem Sockenberg um und lande im Schnee."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s10",
+   "groups": [
+    [
+     "Wie viele Wünsche waren bei mir zu viel?",
+     "Wie viele Wünsche waren bei mir zu viel?"
+    ]
+   ],
+   "tail": 1.0
+  },
+  {
+   "id": "s11",
+   "groups": [
+    [
+     "Folg mir und schreib Teil zwei in die Kommentare, dann kommt die Fortsetzung!",
+     "Folg mir und schreib Teil zwei in die Kommentare, dann kommt die Fortsetzung!"
+    ]
+   ],
+   "tail": 1.6
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "ereignis": "Wer bekommt Mexiko? (ausgeschrieben: wer zuerst abonniert + Wunschland kommentiert)",
+ "tag": 24,
+ "datum": "2026-12-19",
+ "land": {
+  "code": "mx",
+  "land_de": "MEXIKO",
+  "status": "ausgeschrieben"
+ },
+ "fakten": [
+  {
+   "szene": "s4/s5",
+   "gesprochen": "In Mexiko gibt es zu Weihnachten Piñatas, die mit Süßigkeiten gefüllt sind!",
+   "anzeige": "PIÑATAS",
+   "quelle": "Allgemeinwissen: Las Posadas (16.–24.12.), Piñatas"
+  }
+ ],
+ "quellenzeile": "Las Posadas / Piñatas: Allgemeinwissen · Karte: svg-maps (CC BY 4.0)"
+}
