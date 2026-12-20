@@ -1,0 +1,19 @@
+{
+ "ereignis": "Wer bekommt Schweden? (ausgeschrieben: wer zuerst abonniert + Wunschland kommentiert)",
+ "tag": 25,
+ "datum": "2026-12-20",
+ "land": {
+  "code": "se",
+  "land_de": "SCHWEDEN",
+  "status": "ausgeschrieben"
+ },
+ "fakten": [
+  {
+   "szene": "s4/s5",
+   "gesprochen": "In Schweden feiern sie am 13. Dezember das Luciafest, mit Kerzenkränzen auf dem Kopf!",
+   "anzeige": "LUCIAFEST",
+   "quelle": "Allgemeinwissen: Luciafest (13.12.)"
+  }
+ ],
+ "quellenzeile": "Luciafest: Allgemeinwissen · Karte: svg-maps (CC BY 4.0)"
+}

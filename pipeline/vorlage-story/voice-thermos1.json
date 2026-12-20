@@ -1,0 +1,121 @@
+{
+ "engine": "piper",
+ "model": "omni-mann",
+ "length_scale": 0.9,
+ "speed": 1.1,
+ "sentence_silence": 0.15,
+ "tail": 0.35,
+ "lead": 0.1,
+ "scenes": [
+  {
+   "id": "s1",
+   "groups": [
+    [
+     "Ab sechzig Minuten ist der Tee in der Thermoskanne kälter als draußen! Meine schaffte zwanzig, mit Schal. Opas: neun Stunden. Wie viele Minuten fehlten mir?",
+     "Ab sechzig Minuten ist der Tee in der Thermoskanne kälter als draußen! Meine schaffte zwanzig, mit Schal. Opas: neun Stunden. Wie viele Minuten fehlten mir?"
+    ]
+   ],
+   "tail": 0.9
+  },
+  {
+   "id": "s2",
+   "groups": [
+    [
+     "Opa sitzt auf der Bank mit seiner Kanne. Die ist alt wie die Stadt, sagt er. Heiß wie ein Ofen. Ich will den Rekord, für meine Aura.",
+     "Opa sitzt auf der Bank mit seiner Kanne. Die ist alt wie die Stadt, sagt er. Heiß wie ein Ofen. Ich will den Rekord, für meine Aura."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s3",
+   "groups": [
+    [
+     "Ich schraube meine Kanne zu. Nach zehn, zwanzig, dreißig Minuten ist der Tee lauwarm, und mein Schal gefriert zu einem Eiszapfen.",
+     "Ich schraube meine Kanne zu. Nach zehn, zwanzig, dreißig Minuten ist der Tee lauwarm, und mein Schal gefriert zu einem Eiszapfen."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s4",
+   "groups": [
+    [
+     "Mein Kumpel Ben hat eine billige Flasche. Die ist nach fünf Minuten kalt. Der hat Rizz, hundert Prozent. Und trinkt trotzdem Eistee.",
+     "Mein Kumpel Ben hat eine billige Flasche. Die ist nach fünf Minuten kalt. Der hat Rizz, hundert Prozent. Und trinkt trotzdem Eistee."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s5",
+   "groups": [
+    [
+     "Ich wickle noch einen Schal drum. Bei zehn Schals sieht meine Kanne aus wie eine Mumie.",
+     "Ich wickle noch einen Schal drum. Bei zehn Schals sieht meine Kanne aus wie eine Mumie."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s6",
+   "groups": [
+    [
+     "Ein Hund schnappt sich meinen Schal. Der Hund dreht sich im Kreis, immer schneller. Der Hund hat mehr Aura als ich.",
+     "Ein Hund schnappt sich meinen Schal. Der Hund dreht sich im Kreis, immer schneller. Der Hund hat mehr Aura als ich."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s7",
+   "groups": [
+    [
+     "Plötzlich steht Opa auf. Mein Tee, sagt er, ist seit Montag heiß. Seine Glatze leuchtet wie eine Glühbirne, schon seit Jahren echt.",
+     "Plötzlich steht Opa auf. Mein Tee, sagt er, ist seit Montag heiß. Seine Glatze leuchtet wie eine Glühbirne, schon seit Jahren echt."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s8",
+   "groups": [
+    [
+     "Opa grinst. Sigma, sagt er. Wer eine alte Kanne hat, braucht keinen Schal. Und ich trage seine Kanne den ganzen Tag. Mit dem Kopf voller Schals.",
+     "Opa grinst. Sigma, sagt er. Wer eine alte Kanne hat, braucht keinen Schal. Und ich trage seine Kanne den ganzen Tag. Mit dem Kopf voller Schals."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s9",
+   "groups": [
+    [
+     "Ich zähle nach. Zwanzig Minuten warm, vierzig zu wenig. Ich kippe um. Minus vierzig Aura.",
+     "Ich zähle nach. Zwanzig Minuten warm, vierzig zu wenig. Ich kippe um. Minus vierzig Aura."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s10",
+   "groups": [
+    [
+     "Wie viele Minuten fehlten mir?",
+     "Wie viele Minuten fehlten mir?"
+    ]
+   ],
+   "tail": 1.0
+  },
+  {
+   "id": "s11",
+   "groups": [
+    [
+     "Folg mir und schreib Teil zwei in die Kommentare, dann kommt die Fortsetzung!",
+     "Folg mir und schreib Teil zwei in die Kommentare, dann kommt die Fortsetzung!"
+    ]
+   ],
+   "tail": 1.6
+  }
+ ]
+}

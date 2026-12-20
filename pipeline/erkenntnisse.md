@@ -652,3 +652,17 @@ Alltagsthemen "Regel mit Zahlengrenze" (neu, nicht in Vorrat 16.12.):
 - Einstieg-Test (n = 3 je Stil, noch nicht belastbar): "Stadt" TT Ø 16-22 s, IG 337-421 Aufrufe; Schneefrei-Stil TT Ø 11-16 s, Pfütze mit 17 % Halt am schwächsten. Stadt leicht vorn -> weiter bevorzugen.
 - Einbruch gegenüber Dezember-Anfang (vorher oft 1.000-2.000): Hook hält nur ~12-20 s; Brain-Rot-/Aura-Sprache + alter Look bringt keine Reichweite -> neues Thema/Hook testen statt Wiederholung der Mützen/Lebkuchen-Formel.
 - Eiskratzer IG (Ø 97 %) und Frühwerte (<1 Tag) nicht werten; Nachmessung 19.12.
+
+## Trend-Scout Vorrat 20.12.2026 (Quelle: zdfheute.de Jugendwort 2026 Top Ten, Sieger "Ragebait"; keine belegte DE-TikTok-Dezember-Liste; nicht doppelt zu 16.12./18.12.)
+Begriffe (jugendfrei, max. 1-2 pro Video, kurz erklaeren): 1 "Ragebait" (Inhalt, der absichtlich aergert), 2 "Crashout" (Nervenzusammenbruch/Ausraster, nur harmlos), 3 "Guter Kaese" (Ausruf fuer "gut/stark"), 4 "Peak" (Hoehepunkt/mega), 5 "Super"-Schreibung "Sueper" (uebertrieben super), 6 "Schere" (Jugendwort-Kandidat, Bedeutung vor Nutzung pruefen).
+Alltagsthemen "Regel mit Zahlengrenze" (neu):
+1. Schule: Schulranzen-Stadt: max. 5 kg im Ranzen; ab Gramm 5.001 laeuft er allein zur Schule. Ich 11 kg vs. Streber 3. Twist: Streber traegt nur 1 Heft, Ranzen "Peak" leicht.
+2. Winter: Reissverschluss-Stadt: Jacke max. 2-mal pro Tag klemmen; ab dem 3. Mal zieht sie dich selbst zu. Ich 9 vs. Opa 0. Twist: Opa hat Knoepfe.
+3. Silvester: Wunderkerzen-Stadt: max. 1 Wunderkerze pro Person; ab der 2. leuchtet dein Schatten mit. Ich 6 vs. Oma 1. Twist: Omas Kerze brennt schon seit 2019.
+4. Handy: Gruppenchat-Stadt: max. 20 Nachrichten pro Stunde; ab Nr. 21 liest sie die ganze Klasse laut vor (Ragebait-Gag). Ich 143 vs. Mama 2 ("Daumen hoch"). Twist: Mama schreibt nur Daumen.
+
+## Kurzlauf 20.12.2026 (Buffer TT 06:15 / IG 06:01 am 20.12.; 10 Videos TT+IG 15.-19.12.; Videos 19.12. nur ~1 Tag alt)
+- Kein Gewinner, kein Teil 2: Max. TT 764 (Wunschzettel, Reach 0 = Frühwert) / 724 Lebkuchen / 716 Pfütze / 699 Kakao; Max. IG 501 (Schlitten) / 482 Mützen. Schwellen TT > 2.500 / IG > 3.000 klar verfehlt. Kommentare 0 (nur Kakao TT 1).
+- Ø Wiedergabe (s): TT 8,5-21,4, meist 9-16 (Lichterketten 9,2, Handschuhe 8,5, Kakao 8,7 = schwächster Halt); IG 9,6-21, Ausreißer Eiskratzer 59,6 / Handschuhe 113,4 s (länger als Video 65-68 s = vermutlich Loop/Messfehler, nicht werten).
+- Einstieg-Test Stadt (Countdown, Lebkuchen, Mützen, Lichterketten, Wunschzettel; n = 5) vs. Schneefrei-Stil (Schlitten, Pfütze, Eiskratzer, Handschuhe, Kakao; n = 5): Ø TT-Aufrufe 454 vs. 424, Ø IG 311 vs. 307 = kein belegter Unterschied; Ø TT-Wiedergabe 15,9 s vs. 11,4 s = Stadt hält leicht besser (schwach, n klein).
+- Empfehlung: Beide Hook-Stile sind ausgereizt (alles 200-760); statt Teil 2 oder weiterer Zahlengrenzen-Videos im alten Look ein klar anderes Format/Hook testen und TT erst nach >= 2 Tagen bewerten.
