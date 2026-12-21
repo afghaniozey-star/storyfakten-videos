@@ -670,3 +670,9 @@ Alltagsthemen "Regel mit Zahlengrenze" (neu):
 ## Trend-Scout Vorrat 21.12.2026 (Quellen: Langenscheidt/ZDF Jugendwort 2026, GIGA, Quillbot; Dezember-spezifische Trends nicht belegt)
 Themenideen (Stil "In dieser Stadt ..."): 1. Weihnachtsmarkt-Stadt: max. 3 Glühpunsch-Becher pro Person, ab dem 4. wird dein Becher "Crashout". 2. Silvester-Stadt: Raketen nur bis 23:59, wer um 0:00 noch eine hat, muss 67 Wunderkerzen halten. 3. Schul-Stadt: max. 2 Hausaufgaben pro Tag, Nr. 3 macht automatisch dein Sitznachbar. 4. Geschenke-Stadt: max. 5 Geschenke pro Kind, ab dem 6. musst du Oma 6 Mal Danke sagen. 5. Zeugnis-Stadt: max. 3 Einsen pro Zeugnis, ab der 4. leuchtet dein Aura-Wert (Twist: Mathe bleibt bei 67).
 Brain-Rot-/Jugendwörter: Aura, 67 (six seven), Crashout, Peak, Digga, Süper, Gute Käse, Skibidi (zusätzlich Slop, Italian Brainrot). Vorsicht: Wörter sparsam und passend einsetzen, nicht erklären.
+
+## Kurzlauf 21.12.2026 (Buffer, TT/IG, 8 Videos 17.-20.12., Stand 21.12. 05:01/05:16; Videos 20.12. nur ~0,5-1 Tag alt, TT-Reach 0 = Frühwert)
+- Kein Gewinner, kein Teil 2: Max. TT 800 (Kakao) / 766 (Wunschzettel), Max. IG 482 (Mützen); Schwellen TT > 2.500 / IG > 3.000 klar verfehlt. Kommentare 1 (Kakao TT), Shares 1.
+- Ø Wiedergabe (s): TT 8,5-21,4 (Mützen 21,4 und Thermoskanne 17,9 am besten, Handschuhe 8,5 / Lichterketten 9,2 / Kakao 9,2 am schwächsten); IG 8,6-20,3, Ausreißer Handschuhe 113,4 / Eiskratzer 59,6 s (länger als Video, Messfehler, nicht gewertet).
+- Einstieg-Test (n = 3 "Stadt": Mützen, Lichterketten, Wunschzettel; n = 5 Schneefrei-Stil): Ø TT-Aufrufe 433 vs. 359, IG 267 vs. 248 (ohne belegten Unterschied, getragen von Wunschzettel 766); Ø Wiedergabe TT 14,1 vs. 12,8 s, IG 14,5 vs. 11,0 s (ohne Ausreißer) = Stadt minimal vorn, n zu klein für Schluss.
+- Empfehlung unverändert: Zahlengrenzen-Format im aktuellen Look stagniert bei 130-800 Aufrufen; anderes Format/Hook testen, TT erst nach >= 2 Tagen bewerten.
