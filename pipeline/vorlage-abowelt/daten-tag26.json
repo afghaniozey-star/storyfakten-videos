@@ -1,0 +1,19 @@
+{
+ "ereignis": "Wer bekommt Indien? (ausgeschrieben: wer zuerst abonniert + Wunschland kommentiert)",
+ "tag": 26,
+ "datum": "2026-12-21",
+ "land": {
+  "code": "in",
+  "land_de": "INDIEN",
+  "status": "ausgeschrieben"
+ },
+ "fakten": [
+  {
+   "szene": "s4/s5",
+   "gesprochen": "In Indien feiern sie Diwali, das Lichterfest, mit Millionen Lichtern!",
+   "anzeige": "DIWALI",
+   "quelle": "Allgemeinwissen: Diwali (Lichterfest)"
+  }
+ ],
+ "quellenzeile": "Diwali: Allgemeinwissen · Karte: svg-maps (CC BY 4.0)"
+}

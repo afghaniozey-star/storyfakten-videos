@@ -1,0 +1,121 @@
+{
+ "engine": "piper",
+ "model": "omni-mann",
+ "length_scale": 0.9,
+ "speed": 1.1,
+ "sentence_silence": 0.15,
+ "tail": 0.35,
+ "lead": 0.1,
+ "scenes": [
+  {
+   "id": "s1",
+   "groups": [
+    [
+     "Ab zehn Wunderkerzen leuchtet dein Schatten mit! Ich hatte sechs, mit Handschuhen. Opa: eine. Wie viele fehlten mir?",
+     "Ab zehn Wunderkerzen leuchtet dein Schatten mit! Ich hatte sechs, mit Handschuhen. Opa: eine. Wie viele fehlten mir?"
+    ]
+   ],
+   "tail": 0.9
+  },
+  {
+   "id": "s2",
+   "groups": [
+    [
+     "Opa sitzt auf der Bank mit seiner Kerze. Die ist alt wie die Stadt, sagt er. Brennt seit Jahren. Ich will den Rekord, für meine Aura.",
+     "Opa sitzt auf der Bank mit seiner Kerze. Die ist alt wie die Stadt, sagt er. Brennt seit Jahren. Ich will den Rekord, für meine Aura."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s3",
+   "groups": [
+    [
+     "Ich zünde an: zwei, vier, sechs Kerzen. Der Schatten bleibt dunkel, nur mein Schal glüht wie eine Laterne.",
+     "Ich zünde an: zwei, vier, sechs Kerzen. Der Schatten bleibt dunkel, nur mein Schal glüht wie eine Laterne."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s4",
+   "groups": [
+    [
+     "Mein Kumpel Ben hat eine einzige Kerze. Die ist nach fünf Sekunden aus. Der hat Rizz, hundert Prozent. Und trinkt trotzdem Kakao.",
+     "Mein Kumpel Ben hat eine einzige Kerze. Die ist nach fünf Sekunden aus. Der hat Rizz, hundert Prozent. Und trinkt trotzdem Kakao."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s5",
+   "groups": [
+    [
+     "Ich leihe mir Kerzen. Bei zehn Kerzen sieht meine Hand aus wie ein Kronleuchter.",
+     "Ich leihe mir Kerzen. Bei zehn Kerzen sieht meine Hand aus wie ein Kronleuchter."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s6",
+   "groups": [
+    [
+     "Ein Hund sieht meinen Schatten. Der Hund dreht sich im Kreis, immer schneller. Der Hund hat mehr Aura als ich.",
+     "Ein Hund sieht meinen Schatten. Der Hund dreht sich im Kreis, immer schneller. Der Hund hat mehr Aura als ich."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s7",
+   "groups": [
+    [
+     "Plötzlich steht Opa auf. Seine eine Kerze, sagt er, brennt seit zweitausendneunzehn. Sein Schatten leuchtet wie ein Scheinwerfer, ganz allein.",
+     "Plötzlich steht Opa auf. Seine eine Kerze, sagt er, brennt seit zweitausendneunzehn. Sein Schatten leuchtet wie ein Scheinwerfer, ganz allein."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s8",
+   "groups": [
+    [
+     "Opa grinst. Sigma, sagt er. Wer nur eine Kerze hat, braucht keine zehn. Und ich trage zehn Kerzen heim. Mit der Hand voller Wachs.",
+     "Opa grinst. Sigma, sagt er. Wer nur eine Kerze hat, braucht keine zehn. Und ich trage zehn Kerzen heim. Mit der Hand voller Wachs."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s9",
+   "groups": [
+    [
+     "Ich zähle nach. Sechs Kerzen, zehn nötig. Ich puste vor Schreck alles aus und kippe um.",
+     "Ich zähle nach. Sechs Kerzen, zehn nötig. Ich puste vor Schreck alles aus und kippe um."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s10",
+   "groups": [
+    [
+     "Wie viele Kerzen fehlten mir?",
+     "Wie viele Kerzen fehlten mir?"
+    ]
+   ],
+   "tail": 1.0
+  },
+  {
+   "id": "s11",
+   "groups": [
+    [
+     "Folg mir und schreib Teil zwei in die Kommentare, dann kommt die Fortsetzung!",
+     "Folg mir und schreib Teil zwei in die Kommentare, dann kommt die Fortsetzung!"
+    ]
+   ],
+   "tail": 1.6
+  }
+ ]
+}

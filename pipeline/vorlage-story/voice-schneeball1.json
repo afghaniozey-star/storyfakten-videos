@@ -1,0 +1,121 @@
+{
+ "engine": "piper",
+ "model": "omni-mann",
+ "length_scale": 0.9,
+ "speed": 1.1,
+ "sentence_silence": 0.15,
+ "tail": 0.35,
+ "lead": 0.1,
+ "scenes": [
+  {
+   "id": "s1",
+   "groups": [
+    [
+     "In dieser Stadt darf man pro Tag nur drei Schneebälle werfen! Ab dem vierten kostet jeder Ball zehn Aura-Punkte. Ich: zwölf Würfe. Jonas: keinen.",
+     "In dieser Stadt darf man pro Tag nur drei Schneebälle werfen! Ab dem vierten kostet jeder Ball zehn Aura-Punkte. Ich: zwölf Würfe. Jonas: keinen."
+    ]
+   ],
+   "tail": 0.9
+  },
+  {
+   "id": "s2",
+   "groups": [
+    [
+     "Jonas sitzt auf der Bank mit Kakao. Werfen ist was für Anfänger, sagt er. Ich will den Rekord, für meine Aura.",
+     "Jonas sitzt auf der Bank mit Kakao. Werfen ist was für Anfänger, sagt er. Ich will den Rekord, für meine Aura."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s3",
+   "groups": [
+    [
+     "Ich werfe eins, zwei, drei. Beim vierten Wurf kostet es Aura, und mein Schneeball wächst bis zu den Augenbrauen.",
+     "Ich werfe eins, zwei, drei. Beim vierten Wurf kostet es Aura, und mein Schneeball wächst bis zu den Augenbrauen."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s4",
+   "groups": [
+    [
+     "Mein Kumpel Ben wirft nur einen. Der hat Rizz, hundert Prozent. Und keinen Schnee im Kragen, bis zur Schule.",
+     "Mein Kumpel Ben wirft nur einen. Der hat Rizz, hundert Prozent. Und keinen Schnee im Kragen, bis zur Schule."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s5",
+   "groups": [
+    [
+     "Ich werfe trotzdem weiter. Bei zehn Bällen sieht mein Kopf aus wie ein Turm.",
+     "Ich werfe trotzdem weiter. Bei zehn Bällen sieht mein Kopf aus wie ein Turm."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s6",
+   "groups": [
+    [
+     "Ein Hund klaut mir den obersten Ball. Der Hund dreht sich im Kreis, immer schneller. Der Hund hat mehr Aura als ich.",
+     "Ein Hund klaut mir den obersten Ball. Der Hund dreht sich im Kreis, immer schneller. Der Hund hat mehr Aura als ich."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s7",
+   "groups": [
+    [
+     "Plötzlich steht Jonas auf. Mein einziger Wurf, sagt er. Ein Schneemann. Seine Mütze leuchtet wie eine Glühbirne, schon seit Jahren echt.",
+     "Plötzlich steht Jonas auf. Mein einziger Wurf, sagt er. Ein Schneemann. Seine Mütze leuchtet wie eine Glühbirne, schon seit Jahren echt."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s8",
+   "groups": [
+    [
+     "Jonas grinst. Sigma, sagt er. Wer nur einmal wirft, trifft immer. Und ich bekomme zehn Bälle auf einmal. Mit dem Kopf voller Schnee.",
+     "Jonas grinst. Sigma, sagt er. Wer nur einmal wirft, trifft immer. Und ich bekomme zehn Bälle auf einmal. Mit dem Kopf voller Schnee."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s9",
+   "groups": [
+    [
+     "Ich zähle nach. Zwölf Würfe, zehn Aura-Punkte pro Ball. Ich kippe um. Minus neunzig Aura.",
+     "Ich zähle nach. Zwölf Würfe, zehn Aura-Punkte pro Ball. Ich kippe um. Minus neunzig Aura."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s10",
+   "groups": [
+    [
+     "Wie viele Aura-Punkte habe ich verloren?",
+     "Wie viele Aura-Punkte habe ich verloren?"
+    ]
+   ],
+   "tail": 1.0
+  },
+  {
+   "id": "s11",
+   "groups": [
+    [
+     "Folg mir und schreib Teil zwei in die Kommentare, dann kommt die Fortsetzung!",
+     "Folg mir und schreib Teil zwei in die Kommentare, dann kommt die Fortsetzung!"
+    ]
+   ],
+   "tail": 1.6
+  }
+ ]
+}
