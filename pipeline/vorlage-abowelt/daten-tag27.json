@@ -1,0 +1,19 @@
+{
+ "ereignis": "Wer bekommt Finnland? (ausgeschrieben: wer zuerst abonniert + Wunschland kommentiert)",
+ "tag": 27,
+ "datum": "2026-12-22",
+ "land": {
+  "code": "fi",
+  "land_de": "FINNLAND",
+  "status": "ausgeschrieben"
+ },
+ "fakten": [
+  {
+   "szene": "s4/s5",
+   "gesprochen": "In Finnland steht das Dorf vom Weihnachtsmann, direkt am Polarkreis!",
+   "anzeige": "WEIHNACHTSMANN",
+   "quelle": "Allgemeinwissen: Weihnachtsmanndorf Rovaniemi (Santa Claus Village, Polarkreis, Finnland)"
+  }
+ ],
+ "quellenzeile": "Weihnachtsmanndorf: Allgemeinwissen · Karte: svg-maps (CC BY 4.0)"
+}

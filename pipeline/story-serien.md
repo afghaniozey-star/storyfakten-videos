@@ -1,6 +1,7 @@
 # Story-Serien „In dieser Welt …“
 
 ## Plan
+- 22.12. ERLEDIGT (Dienstag, KEINE Helfer; ALTER LOOK): Zeugnis-Stadt T1 (65,9 s, Einstieg „Stadt“, Look alt, Aura/Rizz/Sigma; TT/IG 16:30; tools/zeugnis1.py), Geschenke T1 (66,5 s, Einstieg Schneefrei-Stil, Look alt, Aura/Rizz/Sigma; TT/IG 23:30, KEIN YT: Buffer erlaubt nur 1 YT-Post/Tag; tools/geschenke2.py), Abo-Welt Tag 27 „Wer bekommt Finnland?“ (43,9 s; Ereignis; YT 13:20). Kein Teil 2 (kein Gewinner). Nächster Analyse-Tag Mi 23.12.; Vorrat: Silvester-Raketen, Weihnachtsmarkt, Schulranzen, Reißverschluss, Gruppenchat.
 - 21.12. ERLEDIGT (Montag, analyse+trend-scout liefen kurz; KEIN Gewinner -> KEIN Teil 2; ALTER LOOK): Schneeball-Stadt T1 (65,9 s, Einstieg „Stadt“, Look alt, Aura/Rizz/Sigma; TT/IG 16:30; tools/schneeball1.py), Wunderkerzen T1 (66,4 s, Einstieg Schneefrei-Stil, Look alt, Aura/Rizz/Sigma; TT/IG 23:30, KEIN YT: nur 1 YT-Post/Tag; tools/wunderkerze1.py), Abo-Welt Tag 26 „Wer bekommt Indien?“ (Ereignis; YT 13:45). Analyse 21.12.: Stadt-Einstieg minimal vorn (n klein), alle Videos 200-800 Aufrufe, empfohlen: anderes Format testen. Nächster Analyse-Tag Mi 23.12.; Vorrat: Silvester-Raketen, Weihnachtsmarkt, Zeugnis, Geschenke.
 - 20.12. ERLEDIGT (Sonntag, analyse+trend-scout liefen; KEIN Gewinner -> KEIN Teil 2; ALTER LOOK): Pausenbrot-Stadt T1 (71,9 s, Einstieg „Stadt“, Look alt, Aura/Rizz/Sigma; TT/IG 16:30; tools/pausenbrot1.py), Thermoskanne T1 (75,8 s, Einstieg Schneefrei-Stil, Look alt, Aura/Rizz/Sigma; TT/IG 23:30, KEIN YT: Buffer erlaubt nur 1 YT-Post/Tag; tools/thermos1.py), Abo-Welt Tag 25 „Wer bekommt Schweden?“ (43,4 s; Ereignis; YT 13:45). Analyse 20.12.: Stadt vs. Schneefrei-Stil kein belegter Unterschied (n=5 je Stil, TT Ø 454 vs. 424); Empfehlung: anderen Hook/Format testen. Nächster Analyse-Tag Mo 21.12.; Vorrat: Silvester-Vorsatz, Schneeball, Schulranzen, Reißverschluss, Wunderkerzen, Gruppenchat.
 - 19.12. ERLEDIGT (Samstag, KEINE Helfer; ALTER LOOK): Wunschzettel-Stadt T1 (67,8 s, Einstieg „Stadt“, Look alt, Aura/Rizz/Sigma; TT/IG 16:30; tools/wunsch1.py), Kakao-Zeit T1 (68,6 s, Einstieg Schneefrei-Stil, Look alt, Aura/Rizz/Sigma; TT/IG 23:30, KEIN YT: nur 1 YT-Post/Tag; tools/kakao2.py), Abo-Welt Tag 24 „Wer bekommt Mexiko?“ (43,6 s; Ereignis; YT 13:41). Kein Teil 2 (kein Gewinner). Nächster Analyse-Tag So 20.12.; Vorrat: Pausenbrot, Silvester-Vorsatz, Thermoskanne, Schneeball.
@@ -104,6 +105,8 @@
 | Thermoskanne (Einstieg Schneefrei-Stil, Look alt) | 20.12. 23:30 (75,8 s, tools/thermos1.py) | offen | offen |
 | Schneeball-Stadt (Einstieg Stadt, Look alt) | 21.12. 16:30 (65,9 s, tools/schneeball1.py) | offen | offen |
 | Wunderkerzen (Einstieg Schneefrei-Stil, Look alt) | 21.12. 23:30 (66,4 s, tools/wunderkerze1.py) | offen | offen |
+| Zeugnis-Stadt (Einstieg Stadt, Look alt) | 22.12. 16:30 (65,9 s, tools/zeugnis1.py) | offen | offen |
+| Geschenke (Einstieg Schneefrei-Stil, Look alt) | 22.12. 23:30 (66,5 s, tools/geschenke2.py) | offen | offen |
 
 ## Laufende Serie
 - **Die Zahl über dem Kopf** (ABGESCHLOSSEN 25.11.) – Teil 1 fertig (21.11.): Jeder sieht über dem Kopf, wie viele Tage er noch lebt. Mia beschützt ihre Freundin Lena (Zahl 1). Um Mitternacht springt Lenas Zahl auf 22.000 – im Spiegel steht über Mias Kopf jetzt eine 1. Cliffhanger.
