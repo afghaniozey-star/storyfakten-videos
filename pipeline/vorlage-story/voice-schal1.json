@@ -1,0 +1,121 @@
+{
+ "engine": "piper",
+ "model": "omni-mann",
+ "length_scale": 0.9,
+ "speed": 1.1,
+ "sentence_silence": 0.15,
+ "tail": 0.35,
+ "lead": 0.1,
+ "scenes": [
+  {
+   "id": "s1",
+   "groups": [
+    [
+     "Ab fünf Schals kann man den Kopf nicht mehr drehen! Ich hatte acht, mit Bommeln. Opa: einen. Wie viele waren zu viel?",
+     "Ab fünf Schals kann man den Kopf nicht mehr drehen! Ich hatte acht, mit Bommeln. Opa: einen. Wie viele waren zu viel?"
+    ]
+   ],
+   "tail": 0.9
+  },
+  {
+   "id": "s2",
+   "groups": [
+    [
+     "Opa sitzt auf der Bank mit seinem Schal. Der ist alt wie die Stadt, sagt er. Gestrickt seit Jahren. Ich will den Rekord, für meine Aura.",
+     "Opa sitzt auf der Bank mit seinem Schal. Der ist alt wie die Stadt, sagt er. Gestrickt seit Jahren. Ich will den Rekord, für meine Aura."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s3",
+   "groups": [
+    [
+     "Ich wickle um: zwei, vier, acht Schals. Bei acht ist mein Hals zugedeckt, nur mein Kopf ragt raus wie eine Laterne.",
+     "Ich wickle um: zwei, vier, acht Schals. Bei acht ist mein Hals zugedeckt, nur mein Kopf ragt raus wie eine Laterne."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s4",
+   "groups": [
+    [
+     "Mein Kumpel Ben hat nur einen Schal. Der ist nach fünf Sekunden umgebunden. Der hat Rizz, hundert Prozent. Und lacht trotzdem.",
+     "Mein Kumpel Ben hat nur einen Schal. Der ist nach fünf Sekunden umgebunden. Der hat Rizz, hundert Prozent. Und lacht trotzdem."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s5",
+   "groups": [
+    [
+     "Ich tausche mit Freunden. Bei zehn Schals sieht mein Arm aus wie ein Turm.",
+     "Ich tausche mit Freunden. Bei zehn Schals sieht mein Arm aus wie ein Turm."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s6",
+   "groups": [
+    [
+     "Ein Hund sieht meinen Schal. Der Hund dreht sich im Kreis, immer schneller. Der Hund hat mehr Aura als ich.",
+     "Ein Hund sieht meinen Schal. Der Hund dreht sich im Kreis, immer schneller. Der Hund hat mehr Aura als ich."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s7",
+   "groups": [
+    [
+     "Plötzlich steht Opa auf. Sein einziger Schal, sagt er, ist von Oma. Der leuchtet wie ein Scheinwerfer, schon seit zweitausendneunzehn.",
+     "Plötzlich steht Opa auf. Sein einziger Schal, sagt er, ist von Oma. Der leuchtet wie ein Scheinwerfer, schon seit zweitausendneunzehn."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s8",
+   "groups": [
+    [
+     "Opa grinst. Sigma, sagt er. Wer nur einen Schal hat, friert nie. Und ich trage acht Schals heim. Mit dem Kinn als Ablage.",
+     "Opa grinst. Sigma, sagt er. Wer nur einen Schal hat, friert nie. Und ich trage acht Schals heim. Mit dem Kinn als Ablage."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s9",
+   "groups": [
+    [
+     "Ich zähle nach. Acht Schals, fünf erlaubt. Mir wird heiß und ich kippe um.",
+     "Ich zähle nach. Acht Schals, fünf erlaubt. Mir wird heiß und ich kippe um."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s10",
+   "groups": [
+    [
+     "Wie viele Schals waren zu viel?",
+     "Wie viele Schals waren zu viel?"
+    ]
+   ],
+   "tail": 1.0
+  },
+  {
+   "id": "s11",
+   "groups": [
+    [
+     "Folg mir und schreib Teil zwei in die Kommentare, dann kommt die Fortsetzung!",
+     "Folg mir und schreib Teil zwei in die Kommentare, dann kommt die Fortsetzung!"
+    ]
+   ],
+   "tail": 1.6
+  }
+ ]
+}

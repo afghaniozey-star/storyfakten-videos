@@ -676,3 +676,10 @@ Brain-Rot-/Jugendwörter: Aura, 67 (six seven), Crashout, Peak, Digga, Süper, G
 - Ø Wiedergabe (s): TT 8,5-21,4 (Mützen 21,4 und Thermoskanne 17,9 am besten, Handschuhe 8,5 / Lichterketten 9,2 / Kakao 9,2 am schwächsten); IG 8,6-20,3, Ausreißer Handschuhe 113,4 / Eiskratzer 59,6 s (länger als Video, Messfehler, nicht gewertet).
 - Einstieg-Test (n = 3 "Stadt": Mützen, Lichterketten, Wunschzettel; n = 5 Schneefrei-Stil): Ø TT-Aufrufe 433 vs. 359, IG 267 vs. 248 (ohne belegten Unterschied, getragen von Wunschzettel 766); Ø Wiedergabe TT 14,1 vs. 12,8 s, IG 14,5 vs. 11,0 s (ohne Ausreißer) = Stadt minimal vorn, n zu klein für Schluss.
 - Empfehlung unverändert: Zahlengrenzen-Format im aktuellen Look stagniert bei 130-800 Aufrufen; anderes Format/Hook testen, TT erst nach >= 2 Tagen bewerten.
+
+## Trend-Vorrat 23.12.
+Begriffe (Quellen: Langenscheidt/ZDF/Quillbot Jugendwort 2026; Dezember-spezifische TikTok-Trends nicht belegt): Ragebait (laut Berichten Jugendwort 2026, vor Peak und Crashout; vor Nutzung gegenprüfen), Crashout, Peak, 67 / 6-7, Digga, Süper, Gute Käse, Aura, Skibidi. "Mehrzweckeier" von der Jury abgelehnt, meiden.
+Themenideen (Alltags-Geschichte mit Zahlengrenze):
+1. Silvester-Stadt: Raketen nur bis 23:59, wer um 0:00 noch eine hat, hält 67 Wunderkerzen (Twist: alle sind "Peak").
+2. Geschenke-Stadt: max. 5 Geschenke pro Kind, ab dem 6. ist Oma "Crashout" und du musst 6 Mal Danke sagen.
+3. Handy-Stadt: max. 3 Stunden Bildschirmzeit, danach Ragebait-Videos gesperrt und nur Oma-Anrufe erlaubt.
