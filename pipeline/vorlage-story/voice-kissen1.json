@@ -1,0 +1,121 @@
+{
+ "engine": "piper",
+ "model": "omni-mann",
+ "length_scale": 0.9,
+ "speed": 1.1,
+ "sentence_silence": 0.15,
+ "tail": 0.35,
+ "lead": 0.1,
+ "scenes": [
+  {
+   "id": "s1",
+   "groups": [
+    [
+     "Ab vier Kissen kann man nicht mehr schlafen! Ich hatte neun, mit Fransen. Oma: eins. Wie viele waren zu viel?",
+     "Ab vier Kissen kann man nicht mehr schlafen! Ich hatte neun, mit Fransen. Oma: eins. Wie viele waren zu viel?"
+    ]
+   ],
+   "tail": 0.9
+  },
+  {
+   "id": "s2",
+   "groups": [
+    [
+     "Oma sitzt auf der Bank mit ihrem Kissen. Das ist alt wie die Stadt, sagt sie. Gestickt seit Jahren. Ich will den Rekord, für meine Aura.",
+     "Oma sitzt auf der Bank mit ihrem Kissen. Das ist alt wie die Stadt, sagt sie. Gestickt seit Jahren. Ich will den Rekord, für meine Aura."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s3",
+   "groups": [
+    [
+     "Ich stapele: zwei, vier, neun Kissen. Bei neun ist mein Bett zugedeckt, nur mein Kopf ragt raus wie eine Laterne.",
+     "Ich stapele: zwei, vier, neun Kissen. Bei neun ist mein Bett zugedeckt, nur mein Kopf ragt raus wie eine Laterne."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s4",
+   "groups": [
+    [
+     "Mein Kumpel Ben hat nur ein Kissen. Das ist nach fünf Sekunden aufgeschüttelt. Der hat Rizz, hundert Prozent. Und lacht trotzdem.",
+     "Mein Kumpel Ben hat nur ein Kissen. Das ist nach fünf Sekunden aufgeschüttelt. Der hat Rizz, hundert Prozent. Und lacht trotzdem."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s5",
+   "groups": [
+    [
+     "Ich tausche mit Freunden. Bei zehn Kissen sieht mein Arm aus wie ein Turm.",
+     "Ich tausche mit Freunden. Bei zehn Kissen sieht mein Arm aus wie ein Turm."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s6",
+   "groups": [
+    [
+     "Ein Hund sieht mein Kissen. Der Hund dreht sich im Kreis, immer schneller. Der Hund hat mehr Aura als ich.",
+     "Ein Hund sieht mein Kissen. Der Hund dreht sich im Kreis, immer schneller. Der Hund hat mehr Aura als ich."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s7",
+   "groups": [
+    [
+     "Plötzlich steht Oma auf. Ihr einziges Kissen, sagt sie, ist von Opa. Das leuchtet wie ein Scheinwerfer, schon seit zweitausendneunzehn.",
+     "Plötzlich steht Oma auf. Ihr einziges Kissen, sagt sie, ist von Opa. Das leuchtet wie ein Scheinwerfer, schon seit zweitausendneunzehn."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s8",
+   "groups": [
+    [
+     "Oma grinst. Sigma, sagt sie. Wer nur ein Kissen hat, schläft immer. Und ich trage neun Kissen heim. Mit dem Kinn als Ablage.",
+     "Oma grinst. Sigma, sagt sie. Wer nur ein Kissen hat, schläft immer. Und ich trage neun Kissen heim. Mit dem Kinn als Ablage."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s9",
+   "groups": [
+    [
+     "Ich zähle nach. Neun Kissen, vier erlaubt. Mir wird heiß und ich kippe um.",
+     "Ich zähle nach. Neun Kissen, vier erlaubt. Mir wird heiß und ich kippe um."
+    ]
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "s10",
+   "groups": [
+    [
+     "Wie viele Kissen waren zu viel?",
+     "Wie viele Kissen waren zu viel?"
+    ]
+   ],
+   "tail": 1.0
+  },
+  {
+   "id": "s11",
+   "groups": [
+    [
+     "Folg mir und schreib Teil zwei in die Kommentare, dann kommt die Fortsetzung!",
+     "Folg mir und schreib Teil zwei in die Kommentare, dann kommt die Fortsetzung!"
+    ]
+   ],
+   "tail": 1.6
+  }
+ ]
+}

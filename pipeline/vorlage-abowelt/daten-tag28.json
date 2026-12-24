@@ -1,0 +1,19 @@
+{
+ "ereignis": "Wer bekommt Island? (ausgeschrieben: wer zuerst abonniert + Wunschland kommentiert)",
+ "tag": 28,
+ "datum": "2026-12-24",
+ "land": {
+  "code": "is",
+  "land_de": "ISLAND",
+  "status": "ausgeschrieben"
+ },
+ "fakten": [
+  {
+   "szene": "s4/s5",
+   "gesprochen": "In Island verschenken alle an Heiligabend Bücher, die Bücherflut!",
+   "anzeige": "BÜCHERFLUT",
+   "quelle": "Allgemeinwissen: Jólabókaflóð (Weihnachts-Bücherflut, Island)"
+  }
+ ],
+ "quellenzeile": "Bücherflut: Allgemeinwissen · Karte: svg-maps (CC BY 4.0)"
+}

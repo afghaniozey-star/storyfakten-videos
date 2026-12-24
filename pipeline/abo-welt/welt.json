@@ -1,7 +1,7 @@
 {
  "name": "Abo-Welt: Jeder Abonnent bekommt ein Land",
  "regel": "Nur wer auf YouTube ABONNIERT und sein Wunschland kommentiert, bekommt ein Land (ein Land pro Person; ist es vergeben, das nächstgrößere freie Nachbarland vorschlagen). Name = YouTube-Handle ohne @, max. 12 Zeichen.",
- "tag": 27,
+ "tag": 28,
  "laender_gesamt": 195,
  "kommentare_gelesen_bis": "2026-11-18T17:09:26Z",
  "besitzer": [
@@ -429,6 +429,15 @@
     "fi"
    ],
    "hinweis": "Fakt: Weihnachtsmanndorf am Polarkreis. Keine vidIQ-Kommentare gelesen (Werkzeug nicht verfügbar)."
+  },
+  {
+   "tag": 28,
+   "datum": "2026-12-24",
+   "art": "Wer bekommt Island? (ausgeschrieben; Fakt Bücherflut an Heiligabend)",
+   "offen": [
+    "is"
+   ],
+   "hinweis": "Keine Kommentare gelesen, keine erfundenen Namen. Video 43,5 s; tools/abowelt_tag28.py"
   }
  ]
 }
