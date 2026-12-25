@@ -683,3 +683,19 @@ Themenideen (Alltags-Geschichte mit Zahlengrenze):
 1. Silvester-Stadt: Raketen nur bis 23:59, wer um 0:00 noch eine hat, hält 67 Wunderkerzen (Twist: alle sind "Peak").
 2. Geschenke-Stadt: max. 5 Geschenke pro Kind, ab dem 6. ist Oma "Crashout" und du musst 6 Mal Danke sagen.
 3. Handy-Stadt: max. 3 Stunden Bildschirmzeit, danach Ragebait-Videos gesperrt und nur Oma-Anrufe erlaubt.
+
+## Trend-Vorrat 25.12.
+Begriffe (Quellen: Quillbot/ZDF/Berliner Zeitung Jugendwort 2026; Dezember-spezifische TikTok-Trends nicht belegt, Quellen widersprechen sich bei Ragebait vs. Aura): Ragebait, Aura, Crashout, Peak, 67 / 6-7, Digga, Skibidi, Brainrot, Slop, Gute Käse.
+Alltagsraetsel (Zahl als Aufloesung):
+1. Schule: 30 Schueler, jeder gibt jedem die Hand. Wie viele Haendeschuettler? (435)
+2. Geld: 1 Cent am Tag verdoppelt, 30 Tage. Wie viel am Ende? (ca. 5,4 Mio. Euro)
+3. Alltag: 8 Stunden Schlaf pro Tag, wie viele Jahre schlaeft man bei 80 Jahren Leben? (ca. 26,7)
+4. Essen: Pizza in 8 Stuecke, 5 Freunde, jeder 2 Stuecke. Wie viele Pizzen? (2)
+5. Sport: Turnier mit 16 Teams, K.-o.-System. Wie viele Spiele? (15)
+
+## Kurzlauf 25.12.2026 (Buffer TT/IG, 30 Posts 17.-24.12., Stand 25.12. 09:35; Videos 24.12. < 1 Tag alt, TT-Reach 0 = Frühwert)
+- Ein Schneefrei-Video mit > 6.000 Aufrufen ist in diesen 30 Posts NICHT enthalten (Max. TT 1.781 Geschenke 22.12.; 23./24.12. nur 114-351). Falls es existiert, liegt es außerhalb der Abfrage; nicht bestätigt.
+- Rätsel-Art: Geld-Rätsel gab es nicht (n = 0, keine Aussage). Schule (Ranzen, Zeugnis; n = 2) TT 251 / 713; Alltag/Weihnachten (n = 8+) TT 184-1.781, Median ca. 250. Zeugnis 713 und Geschenke 1.781 vorn = Einzelfälle, noch kein Muster.
+- Länge: alle 65-75 s, keine Streuung, daher kein Längenvergleich möglich. Ø Wiedergabe nur 8-17 s (ca. 12-25 %): Hook hält nicht, Videos zu lang für den Halt.
+- Uhrzeit (TT, Berlin): 16:30 Median 251 (n = 7) vs. 23:30 Median 249 (n = 8) = kein Unterschied; 23:30 nur wegen Geschenke 1.781 im Mittel höher. IG 100-350, 0 Kommentare auf beiden Plattformen (außer 1).
+- Empfehlung: Länge testen (Ziel 30-45 s), Geld-Rätsel erstmals probieren; Geschenke-Format (Danke-Zahl) einmal wiederholen.

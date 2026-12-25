@@ -1,6 +1,7 @@
 # Story-Serien „In dieser Welt …“
 
 ## Plan
+- 25.12. ERLEDIGT (Freitag, analyse+trend-scout liefen kurz; NEUER LOOK: ALLTAGSRÄTSEL im BLOCK-LOOK laut Nutzer-Entscheidung 24.12.; Uhrzeiten 16:30 / 19:30): Video 1 PIZZA-Rätsel (Geld, 29,7 s, TT/IG 16:30, Antwort 4,50 €; 20 − 8,50 − 3 − 4), Video 2 SCHULBUS-Rätsel (Bus/Zeit, 66,5 s, TT/IG 19:30, YT 26.12. 00:10 weil Buffer nur 1 YT-Post/Tag; Antwort 5 Minuten: Bus 7:46 + 20 + 2 = 8:08, Schuluhr −3 = 8:05). Abo-Welt Tag 29 „Wer bekommt Griechenland?“ (44,8 s, YT 13:26). Test Uhrzeiten 16:30 vs. 19:30 läuft 2 Wochen; Nachmessung ab 27.12. Hinweis: Block-Build braucht `ln -sfn /opt/pw-browsers/chromium_headless_shell-1243 /opt/pw-browsers/chromium_headless_shell-1260` (pip-Playwright 1.66 sucht Build 1260); Video 2 braucht mind. ca. 195 Wörter + tail 0.6 für >62 s. Analyse 25.12.: Geld-Rätsel nie getestet; Halt schwach (8-17 s) -> kurz testen.
 - 24.12. ERLEDIGT (Donnerstag, KEINE Helfer; ALTER LOOK): Pullover-Stadt T1 (71,0 s, Einstieg „Stadt“, Look alt, Aura/Rizz/Sigma; TT/IG 16:30; tools/pullover1.py), Kissen T1 (68,9 s, Einstieg Schneefrei-Stil, Look alt, Aura/Rizz/Sigma; TT/IG 23:30, KEIN YT: Buffer erlaubt nur 1 YT-Post/Tag; tools/kissen1.py). Abo-Welt Tag 28 „Wer bekommt Island?“ (43,5 s; Ereignis; Fakt Bücherflut; YT 13:25; tools/abowelt_tag28.py). Kein Teil 2.
 - 23.12. ERLEDIGT (Mittwoch, analyse+trend-scout liefen kurz; KEIN Gewinner -> KEIN Teil 2; ALTER LOOK): Ranzen-Stadt T1 (70,7 s, Einstieg „Stadt“, Look alt, Aura/Rizz/Sigma; TT/IG 16:30; tools/ranzen1.py), Schal T1 (69,1 s, Einstieg Schneefrei-Stil, Look alt, Aura/Rizz/Sigma; TT/IG 23:30, KEIN YT; tools/schal1.py). Abo-Welt: der am 22.12. wegen YT-„daily posting limit“ gescheiterte Tag-27-Post (Finnland) wurde auf 23.12. 13:20 neu terminiert (kein neues Video; Tag 28 Schweden war gebaut, aber doppelt zu Tag 25 -> NICHT eingeplant, Datei im Zweig videos). NÄCHSTES MAL vor dem Bauen Land in welt.json/ereignisse prüfen.
 - 23.12. ENTSCHEIDUNG (Analyse Kurzlauf, Buffer-Messung 23.12. 03:01 IG / 03:18 TT; n = 14 Videos 16.-22.12.): KEIN Gewinner -> KEIN Teil 2 heute (bestes TT 800 / IG 482; Schwelle TT > ~2.500 / IG > ~3.000 weit verfehlt; 1 Kommentar insgesamt). Einstieg-Test (n = 7 je Stil): Stadt TT Ø 457 (Ø Sehdauer 13,8 s), IG Ø 233 (14,0 s); Schneefrei-Stil TT Ø 468 (11,2 s), IG Ø 222 (Median 12,1 s; Ø 32 s verzerrt durch IG-Ausreißer Handschuhe 113 s > Videolänge). -> KEIN Unterschied (Reichweite gleich, Stadt minimal längere TT-Sehdauer, nicht belastbar); alle Videos 120-800 Aufrufe, Sehdauer meist 8-20 s von ~65 s = Hook-Halt ist das Problem, nicht der Einstieg. PLAN 23.12. (Mittwoch): 16:30 + 23:30 = je ein neuer Teil 1, aber ANDERER Hook/Format testen statt Einstieg-Vergleich weiterzufahren (Vorrat: Silvester-Raketen, Weihnachtsmarkt, Schulranzen, Reißverschluss, Gruppenchat); 22.12.-Videos (Zeugnis/Geschenke) nur Frühwerte, Nachmessung 25.12. Nächster Analyse-Tag Fr 25.12./So 27.12.
@@ -158,3 +159,9 @@
 3. In dieser Welt leuchtet dein Gesicht rot, wenn jemand an dich denkt.
 4. In dieser Welt bezahlt man mit Erinnerungen.
 5. In dieser Welt hört jeder deine Gedanken, sobald du lügst.
+
+## Alltagsrätsel Block-Look (ab 25.12.)
+| Datum | Rätsel | Art | Länge | Uhrzeit | Antwort |
+|---|---|---|---|---|---|
+| 25.12. | Pizza/Eis/Ben | Geld | 29,7 s | 16:30 | 4,50 € |
+| 25.12. | Schulbus/Schuluhr | Bus/Zeit | 66,5 s | 19:30 | 5 Min |

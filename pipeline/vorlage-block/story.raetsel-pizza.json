@@ -1,0 +1,146 @@
+{
+ "titel": "Pizza-Rätsel",
+ "keywords": [
+  "Sigma",
+  "Rizz",
+  "Aura",
+  "Pizza"
+ ],
+ "scenes": [
+  {
+   "id": "s1",
+   "tail": 0.3,
+   "set": "street",
+   "shot": "wide",
+   "text": "Ab acht Euro Rest gibt Mama extra Taschengeld. Ich habe zwanzig Euro und stehe an der Pizzatheke. Die Pizza kostet acht Euro fünfzig.",
+   "cast": [
+    {
+     "who": "narr",
+     "slot": "L2",
+     "pose": "smile"
+    }
+   ],
+   "props": {
+    "counter": "20 €"
+   },
+   "badges": [
+    {
+     "text": "AB 8 € REST = EXTRA",
+     "y": 150,
+     "size": 54,
+     "color": "#ffe600"
+    },
+    {
+     "text": "PIZZA 8,50 €",
+     "at": 0.6,
+     "y": 230,
+     "size": 70,
+     "color": "#ff7a7a"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "tail": 0.3,
+   "set": "street",
+   "shot": "wide",
+   "text": "Ich zahle. Dann kaufe ich noch ein Eis für drei Euro. Zwanzig minus acht fünfzig minus drei. Rechnet mit, Sigma!",
+   "cast": [
+    {
+     "who": "narr",
+     "slot": "L2",
+     "pose": "happy"
+    }
+   ],
+   "props": {
+    "counter": "11,50 €"
+   },
+   "badges": [
+    {
+     "text": "20 − 8,50",
+     "at": 0.05,
+     "until": 0.5,
+     "y": 115,
+     "size": 76,
+     "color": "#ffffff"
+    },
+    {
+     "text": "EIS − 3 €",
+     "at": 0.5,
+     "y": 115,
+     "size": 76,
+     "color": "#7cff7c"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "tail": 0.3,
+   "set": "street",
+   "shot": "wide",
+   "text": "Da kommt Ben: Ich bin pleite, leih mir vier Euro! Ich bin nett und gebe sie ihm. Rizz hundert.",
+   "cast": [
+    {
+     "who": "narr",
+     "slot": "L2",
+     "pose": "smile"
+    },
+    {
+     "who": "ben",
+     "slot": "R2",
+     "pose": "flat",
+     "enter": 0.2,
+     "at": 0.18,
+     "from": 6
+    }
+   ],
+   "props": {
+    "counter": "8,50 €"
+   },
+   "badges": [
+    {
+     "text": "BEN: 4 € BITTE!",
+     "at": 0.2,
+     "until": 0.6,
+     "y": 115,
+     "size": 64,
+     "color": "#ffe600"
+    },
+    {
+     "text": "− 4 €",
+     "at": 0.6,
+     "y": 115,
+     "size": 90,
+     "color": "#ff7a7a"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "tail": 0.6,
+   "set": "street",
+   "shot": "wide",
+   "text": "Aber Mama hat alles gehört. Extra Taschengeld gibt es nur ab acht Euro Rest. Wie viel Geld habe ich jetzt noch? Schreib deine Antwort in die Kommentare und folg mir für das nächste Rätsel!",
+   "cast": [
+    {
+     "who": "narr",
+     "slot": "L2",
+     "pose": "scared"
+    }
+   ],
+   "props": {
+    "counter": "? €",
+    "counterColor": "#ffe600"
+   },
+   "badges": [
+    {
+     "text": "REST = ? €",
+     "at": 0.35,
+     "y": 115,
+     "size": 86,
+     "color": "#ffe600"
+    }
+   ]
+  }
+ ]
+}

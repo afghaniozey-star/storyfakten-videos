@@ -1,0 +1,19 @@
+{
+ "ereignis": "Wer bekommt Griechenland? (ausgeschrieben: wer zuerst abonniert + Wunschland kommentiert)",
+ "tag": 29,
+ "datum": "2026-12-25",
+ "land": {
+  "code": "gr",
+  "land_de": "GRIECHENLAND",
+  "status": "ausgeschrieben"
+ },
+ "fakten": [
+  {
+   "szene": "s4/s5",
+   "gesprochen": "In Griechenland leben Menschen auf über zweihundert Inseln, die Inselwelt!",
+   "anzeige": "INSELWELT",
+   "quelle": "Allgemeinwissen: ca. 227 bewohnte Inseln (Griechenland)"
+  }
+ ],
+ "quellenzeile": "Inselwelt: Allgemeinwissen · Karte: svg-maps (CC BY 4.0)"
+}

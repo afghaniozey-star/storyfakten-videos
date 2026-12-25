@@ -1,0 +1,261 @@
+{
+ "titel": "Schulbus-Rätsel",
+ "keywords": [
+  "Sigma",
+  "Ohio",
+  "Aura",
+  "Digga"
+ ],
+ "scenes": [
+  {
+   "id": "s1",
+   "tail": 0.6,
+   "set": "street",
+   "shot": "wide",
+   "text": "Ab dem dritten Zuspätkommen gibt es einen Eintrag. Ich hatte schon zwei. Unterricht beginnt um acht Uhr, nach der Schuluhr. Mein Bus fährt um sieben Uhr zwanzig.",
+   "cast": [
+    {
+     "who": "narr",
+     "slot": "L2",
+     "pose": "scared"
+    }
+   ],
+   "props": {
+    "counter": "7:20"
+   },
+   "badges": [
+    {
+     "text": "3. MAL = EINTRAG",
+     "y": 85,
+     "size": 50,
+     "color": "#ffe600"
+    },
+    {
+     "text": "SCHULE 8:00",
+     "at": 0.5,
+     "y": 150,
+     "size": 56,
+     "color": "#7cff7c"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "tail": 0.6,
+   "set": "street",
+   "shot": "medium",
+   "text": "Ich renne los, aber die Türen gehen zu. Ich rufe: Stopp! Der Bus fährt mir vor der Nase weg. Der nächste kommt erst um sieben Uhr vierzig. Zwanzig Minuten warten, Digga!",
+   "cast": [
+    {
+     "who": "narr",
+     "slot": "L2",
+     "pose": "angry"
+    }
+   ],
+   "props": {
+    "counter": "7:40"
+   },
+   "badges": [
+    {
+     "text": "NÄCHSTER BUS 7:40",
+     "at": 0.45,
+     "y": 115,
+     "size": 64,
+     "color": "#ffe600"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "tail": 0.6,
+   "set": "street",
+   "shot": "wide",
+   "text": "Da steht Ben an der Haltestelle. Er sagt: Dein Bus hat sechs Minuten Verspätung, voll Ohio. Er fährt also erst um sieben Uhr sechsundvierzig.",
+   "cast": [
+    {
+     "who": "narr",
+     "slot": "L2",
+     "pose": "flat"
+    },
+    {
+     "who": "ben",
+     "slot": "R2",
+     "pose": "point",
+     "enter": 0.15,
+     "at": 0.12,
+     "from": 6
+    }
+   ],
+   "props": {
+    "counter": "7:46"
+   },
+   "badges": [
+    {
+     "text": "+ 6 MIN VERSPÄTUNG",
+     "at": 0.45,
+     "y": 115,
+     "size": 64,
+     "color": "#ff7a7a"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "tail": 0.6,
+   "set": "street",
+   "shot": "wide",
+   "text": "Endlich fährt er los. Die Fahrt dauert zwanzig Minuten. Ich schaue aufs Handy und schwitze. Alle im Bus rufen: Beeil dich! Rechnet mit, wann komme ich an?",
+   "cast": [
+    {
+     "who": "narr",
+     "slot": "L2",
+     "pose": "scared"
+    }
+   ],
+   "props": {
+    "counter": "+20 MIN",
+    "shake": [
+     0.1,
+     0.8
+    ]
+   },
+   "badges": [
+    {
+     "text": "FAHRT: 20 MIN",
+     "at": 0.1,
+     "y": 115,
+     "size": 72,
+     "color": "#ffffff"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "tail": 0.6,
+   "set": "street",
+   "shot": "closeL",
+   "text": "Von der Haltestelle sind es zu Fuß vier Minuten. Meine Beine brennen. Ich sprinte im Sigma-Modus und brauche nur zwei.",
+   "cast": [
+    {
+     "who": "narr",
+     "slot": "L2",
+     "pose": "cheer"
+    }
+   ],
+   "props": {
+    "counter": "8:08"
+   },
+   "badges": [
+    {
+     "text": "ZU FUSS 4 MIN",
+     "at": 0.1,
+     "until": 0.5,
+     "y": 115,
+     "size": 64,
+     "color": "#ffffff"
+    },
+    {
+     "text": "SPRINT: 2 MIN",
+     "at": 0.5,
+     "y": 115,
+     "size": 72,
+     "color": "#7cff7c"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "tail": 0.6,
+   "set": "street",
+   "shot": "hall",
+   "text": "Am Schultor wartet der Lehrer mit dem Eintragsheft. Aber die Schuluhr über dem Tor geht drei Minuten nach!",
+   "cast": [
+    {
+     "who": "papa",
+     "slot": "R",
+     "pose": "stand"
+    },
+    {
+     "who": "narr",
+     "slot": "L2",
+     "pose": "scared"
+    }
+   ],
+   "props": {
+    "counter": "8:08"
+   },
+   "badges": [
+    {
+     "text": "SCHULUHR: − 3 MIN",
+     "at": 0.55,
+     "y": 115,
+     "size": 66,
+     "color": "#ffe600"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "tail": 0.6,
+   "set": "street",
+   "shot": "medium",
+   "text": "Der Lehrer schaut auf die Schuluhr und schreibt in sein Heft. Mein dritter Eintrag. Aura minus tausend, aber Ben klatscht trotzdem und flüstert: Das war knapp, Bro.",
+   "cast": [
+    {
+     "who": "papa",
+     "slot": "R2",
+     "pose": "angry"
+    },
+    {
+     "who": "narr",
+     "slot": "L2",
+     "pose": "flat"
+    },
+    {
+     "who": "ben",
+     "slot": "C",
+     "pose": "cheer"
+    }
+   ],
+   "props": {
+    "counter": "EINTRAG 3"
+   },
+   "badges": [
+    {
+     "text": "AURA − 1000",
+     "at": 0.5,
+     "y": 115,
+     "size": 70,
+     "color": "#ff7a7a"
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "tail": 0.8,
+   "set": "street",
+   "shot": "medium",
+   "text": "Wie viele Minuten zu spät steht jetzt im Eintrag? Schreib deine Antwort in die Kommentare und folg mir für das nächste Rätsel!",
+   "cast": [
+    {
+     "who": "narr",
+     "slot": "L2",
+     "pose": "point"
+    }
+   ],
+   "props": {
+    "counter": "? MIN",
+    "counterColor": "#ffe600"
+   },
+   "badges": [
+    {
+     "text": "? MINUTEN",
+     "at": 0.15,
+     "y": 85,
+     "size": 60,
+     "color": "#ffe600"
+    }
+   ]
+  }
+ ]
+}
