@@ -699,3 +699,7 @@ Alltagsraetsel (Zahl als Aufloesung):
 - Länge: alle 65-75 s, keine Streuung, daher kein Längenvergleich möglich. Ø Wiedergabe nur 8-17 s (ca. 12-25 %): Hook hält nicht, Videos zu lang für den Halt.
 - Uhrzeit (TT, Berlin): 16:30 Median 251 (n = 7) vs. 23:30 Median 249 (n = 8) = kein Unterschied; 23:30 nur wegen Geschenke 1.781 im Mittel höher. IG 100-350, 0 Kommentare auf beiden Plattformen (außer 1).
 - Empfehlung: Länge testen (Ziel 30-45 s), Geld-Rätsel erstmals probieren; Geschenke-Format (Danke-Zahl) einmal wiederholen.
+
+## Hinweis 26.12.
+- Block-Look-Build: Playwright sucht Chromium 1260; Fix `ln -sfn /opt/pw-browsers/chromium_headless_shell-1243 /opt/pw-browsers/chromium_headless_shell-1260`. Zähler-Tafel (counter) gibt es nur im Set "street" (nicht living). Shot closeL zeigt die Figur nicht, wide/medium nehmen. Stimme (omni) ist bei 2 parallelen Prozessen sehr langsam (~10 min/Szene) – nacheinander laufen lassen. Wörter/Sekunde ca. 0,32 s.
+- Buffer erlaubt nur 1 YouTube-Post pro Tag (Limit der Plattform): Abo-Welt hat Vorrang, Rätsel-Video 2 nicht auf YouTube planbar.

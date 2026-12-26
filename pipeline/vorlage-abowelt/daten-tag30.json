@@ -1,0 +1,19 @@
+{
+ "ereignis": "Wer bekommt Portugal? (ausgeschrieben: wer zuerst abonniert + Wunschland kommentiert)",
+ "tag": 30,
+ "datum": "2026-12-26",
+ "land": {
+  "code": "pt",
+  "land_de": "PORTUGAL",
+  "status": "ausgeschrieben"
+ },
+ "fakten": [
+  {
+   "szene": "s4/s5",
+   "gesprochen": "In Portugal wächst fast die Hälfte des Korks der Welt, die Korkwelt!",
+   "anzeige": "KORKWELT",
+   "quelle": "Allgemeinwissen: Portugal ist größter Korkproduzent (~50 % der Weltproduktion)"
+  }
+ ],
+ "quellenzeile": "Korkwelt: Allgemeinwissen · Karte: svg-maps (CC BY 4.0)"
+}

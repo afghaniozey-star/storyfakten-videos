@@ -165,3 +165,5 @@
 |---|---|---|---|---|---|
 | 25.12. | Pizza/Eis/Ben | Geld | 29,7 s | 16:30 | 4,50 € |
 | 25.12. | Schulbus/Schuluhr | Bus/Zeit | 66,5 s | 19:30 | 5 Min |
+| 26.12. | Handy-Akku (Sparmodus bei 10 %) | Alltag/Handy | 29,9 s | 16:30 | 4 Videos |
+| 26.12. | Mathetest (Eins ab 20 P., Abschreiben-Twist) | Schule | 70,3 s | 19:30 | 3 Punkte |
