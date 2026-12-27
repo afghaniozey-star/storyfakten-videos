@@ -1,0 +1,156 @@
+{
+ "titel": "Kino-Rätsel",
+ "keywords": [
+  "Rizz",
+  "Sigma",
+  "Digga",
+  "Extra"
+ ],
+ "scenes": [
+  {
+   "id": "s1",
+   "tail": 0.3,
+   "set": "street",
+   "shot": "wide",
+   "text": "Ab fünf Euro Rest gibt Papa extra Taschengeld. Ich hatte fünfzehn Euro und gehe ins Kino. Das Ticket kostet sieben Euro fünfzig.",
+   "cast": [
+    {
+     "who": "narr",
+     "slot": "L2",
+     "pose": "smile"
+    }
+   ],
+   "props": {
+    "counter": "7,50 €"
+   },
+   "badges": [
+    {
+     "text": "AB 5 € REST = EXTRA",
+     "y": 150,
+     "size": 54,
+     "color": "#ffe600"
+    },
+    {
+     "text": "15 − 7,50",
+     "y": 230,
+     "size": 70,
+     "color": "#ff7a7a",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "tail": 0.3,
+   "set": "street",
+   "shot": "medium",
+   "text": "Dann Popcorn, drei Euro fünfzig. Das hat Rizz! Ich zahle mit Münzen und habe noch vier Euro.",
+   "cast": [
+    {
+     "who": "narr",
+     "slot": "L2",
+     "pose": "happy"
+    }
+   ],
+   "props": {
+    "counter": "4,00 €"
+   },
+   "badges": [
+    {
+     "text": "POPCORN − 3,50",
+     "y": 115,
+     "size": 76,
+     "color": "#ffffff",
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "tail": 0.3,
+   "set": "street",
+   "shot": "wide",
+   "text": "Ben ruft: Nimm eine Cola, die kostet zwei Euro! Ich kaufe sie. Jetzt bleiben nur zwei Euro, Digga.",
+   "cast": [
+    {
+     "who": "narr",
+     "slot": "L2",
+     "pose": "flat"
+    },
+    {
+     "who": "ben",
+     "slot": "R2",
+     "pose": "point",
+     "enter": 0.2,
+     "at": 0.18,
+     "from": 6
+    }
+   ],
+   "props": {
+    "counter": "2,00 €"
+   },
+   "badges": [
+    {
+     "text": "COLA − 2 €",
+     "y": 115,
+     "size": 76,
+     "color": "#ff7a7a",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "tail": 0.3,
+   "set": "street",
+   "shot": "closeL",
+   "text": "Aber die Kassiererin sagt: Mit Schülerkarte gibt es einen Euro zurück. Sigma! Ich bekomme einen Euro zurück.",
+   "cast": [
+    {
+     "who": "narr",
+     "slot": "L2",
+     "pose": "cheer"
+    }
+   ],
+   "props": {
+    "counter": "3,00 €"
+   },
+   "badges": [
+    {
+     "text": "SCHÜLERKARTE + 1 €",
+     "y": 115,
+     "size": 66,
+     "color": "#7cff7c",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "tail": 0.8,
+   "set": "street",
+   "shot": "medium",
+   "text": "Wie viele Euro fehlen mir jetzt noch bis zum Extra-Taschengeld? Schreib deine Antwort in die Kommentare und folg mir für das nächste Rätsel!",
+   "cast": [
+    {
+     "who": "narr",
+     "slot": "L2",
+     "pose": "point"
+    }
+   ],
+   "props": {
+    "counter": "? €",
+    "counterColor": "#ffe600"
+   },
+   "badges": [
+    {
+     "text": "? € FEHLEN NOCH",
+     "y": 85,
+     "size": 60,
+     "color": "#ffe600",
+     "at": 0.15
+    }
+   ]
+  }
+ ]
+}

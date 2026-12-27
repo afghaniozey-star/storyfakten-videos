@@ -1,0 +1,19 @@
+{
+ "ereignis": "Wer bekommt Österreich? (ausgeschrieben: wer zuerst abonniert + Wunschland kommentiert)",
+ "tag": 31,
+ "datum": "2026-12-27",
+ "land": {
+  "code": "at",
+  "land_de": "ÖSTERREICH",
+  "status": "ausgeschrieben"
+ },
+ "fakten": [
+  {
+   "szene": "s4/s5",
+   "gesprochen": "In Österreich erfand man die Mozartkugel, die süße Mozartkugel!",
+   "anzeige": "MOZARTKUGEL",
+   "quelle": "Allgemeinwissen: Mozartkugel 1890 von Paul Fürst in Salzburg erfunden"
+  }
+ ],
+ "quellenzeile": "Mozartkugel: Allgemeinwissen · Karte: svg-maps (CC BY 4.0)"
+}

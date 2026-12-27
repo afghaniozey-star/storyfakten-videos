@@ -167,3 +167,6 @@
 | 25.12. | Schulbus/Schuluhr | Bus/Zeit | 66,5 s | 19:30 | 5 Min |
 | 26.12. | Handy-Akku (Sparmodus bei 10 %) | Alltag/Handy | 29,9 s | 16:30 | 4 Videos |
 | 26.12. | Mathetest (Eins ab 20 P., Abschreiben-Twist) | Schule | 70,3 s | 19:30 | 3 Punkte |
+| 27.12. | Kino/Popcorn/Cola (Rest bis Extra-Taschengeld) | Geld | 33,0 s | 16:30 | 2 € |
+| 27.12. | Schulteam-Training (Dehnen halb, Aufwärmen doppelt) | Sport/Zeit | 63,1 s | 19:30 | 62 Min |
+- 27.12. (So): analyse+trend-scout liefen. Analyse n=4: Schul-Rätsel IG vorn, langes Format hält auf IG besser (21–24 s vs 7–10 s), TT kein Unterschied, 0 Shares/Saves. Abo-Welt Tag 31 Österreich (Ereignis) YT 13:20. YT erlaubt nur 1 geplanten Post/Tag → Training-Rätsel nur TT/IG. TECHNIK: Playwright-Browser-Symlink nötig (`ln -sfn chromium_headless_shell-1243 chromium_headless_shell-1260` in /opt/pw-browsers); Stimme+Render nie parallel (4 Kerne). Zähler im Block-Look nur kurze Texte (Zahl ohne „MIN“).

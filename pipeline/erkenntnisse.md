@@ -703,3 +703,17 @@ Alltagsraetsel (Zahl als Aufloesung):
 ## Hinweis 26.12.
 - Block-Look-Build: Playwright sucht Chromium 1260; Fix `ln -sfn /opt/pw-browsers/chromium_headless_shell-1243 /opt/pw-browsers/chromium_headless_shell-1260`. Zähler-Tafel (counter) gibt es nur im Set "street" (nicht living). Shot closeL zeigt die Figur nicht, wide/medium nehmen. Stimme (omni) ist bei 2 parallelen Prozessen sehr langsam (~10 min/Szene) – nacheinander laufen lassen. Wörter/Sekunde ca. 0,32 s.
 - Buffer erlaubt nur 1 YouTube-Post pro Tag (Limit der Plattform): Abo-Welt hat Vorrang, Rätsel-Video 2 nicht auf YouTube planbar.
+
+## Trend-Scout: Trend-Vorrat (Dez 2026, kurz, nicht committet)
+- Jugendwort 2026: "Ragebait" (laut Berliner Zeitung Sieger), "Crashout", "67/Six-Seven", "Gute Käse", "Digga" (Quellen: berliner-zeitung.de, stuttgarter-zeitung.de, quillbot.com).
+- Brainrot-Begriffe: "Aura Points", "Menty B", "Ohio", "Rizz", "Italian Brainrot", "German Brainrot" (Taube mit Einkaufswagen) (Quellen: screenwiseapp.com, sonntagsblatt.de).
+- Dez-Formate: "My Moon My Man"-Paar-Montagen, "A random day in ..." Jahresrückblick, Kung-Fu-Fighting-Flaschenstapel (Quellen: virlo.ai/trends/2026-12, socialpilot.co/blog/tiktok-trends).
+- Nutzung fuer Alltagsraetsel: Begriffe nur als Text-Overlay/Titelwort ("Ragebait-Rätsel", "Aura-Check: Schaffst du es?"), eigene Grafik, keine fremden Clips/Sounds. Trends altern in 7-10 Tagen; Jahresrückblick-Format ("Rätsel des Jahres 2026") passt zum Jahreswechsel.
+- Unsicher: Dezember-spezifische Slang-Listen nicht belegt; Jugendwort-Sieger nur durch eine Quelle.
+
+## Kurzlauf Alltagsraetsel 27.12.2026 (Buffer TT/IG, 4 Raetsel 25.-26.12., Stand Metriken 26.12. ~23:00; Raetsel 26.12. < 1 Tag alt)
+- n = 4 Raetsel (je TT + IG) = zu wenig fuer Schluesse. Aufrufe TT/IG, Ø Wiedergabe: Geld/Pizza 30 s, 16:30: 318/224, 7,9/10,1 s | Schule/Bus 67 s, 19:30: 365/318, 7,2/23,7 s | Alltag/Handy 30 s, 16:30: 312/150, 7,3/7,1 s (TT 2 Kommentare) | Schule/Mathetest 70 s, 19:30: 219/311, 9,9/20,8 s.
+- Art: Schule vorn auf IG (318/311, Halt 21-24 s); TT Schule 365/219 gemischt; Geld/Alltag 150-318. Kein klarer Sieger.
+- Laenge: IG haelt bei ca. 67-70 s deutlich besser (21-24 s = ca. 30 %) als bei 30 s (7-10 s); TT ohne Unterschied (7-10 s bei jeder Laenge, 11-27 % Halt).
+- Uhrzeit: 16:30 TT Ø 315 / IG Ø 187; 19:30 TT Ø 292 / IG Ø 315 = kein belegter Unterschied (n = 2 je Slot). 0 Shares/Saves, nur 2 Kommentare gesamt.
+- Offen: Ob die Aufrufe wegen der Laenge (Rechenzeit im Video) oder der Aufgabe schwanken, ist nicht trennbar; IG-Wiedergabe der langen Schul-Raetsel erstmals wiederholen, TT erst nach >= 2 Tagen bewerten.

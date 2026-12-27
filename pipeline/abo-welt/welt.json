@@ -1,7 +1,7 @@
 {
  "name": "Abo-Welt: Jeder Abonnent bekommt ein Land",
  "regel": "Nur wer auf YouTube ABONNIERT und sein Wunschland kommentiert, bekommt ein Land (ein Land pro Person; ist es vergeben, das nächstgrößere freie Nachbarland vorschlagen). Name = YouTube-Handle ohne @, max. 12 Zeichen.",
- "tag": 30,
+ "tag": 31,
  "laender_gesamt": 195,
  "kommentare_gelesen_bis": "2026-11-18T17:09:26Z",
  "besitzer": [
@@ -449,6 +449,12 @@
    "datum": "2026-12-26",
    "art": "Wer bekommt Portugal? (ausgeschrieben; Fakt Korkwelt)",
    "hinweis": "Keine Kommentare gelesen, keine erfundenen Namen. Video 43,7 s; tools/abowelt_tag30.py"
+  },
+  {
+   "tag": 31,
+   "datum": "2026-12-27",
+   "art": "Wer bekommt Österreich? (ausgeschrieben; Fakt Mozartkugel)",
+   "hinweis": "Keine Kommentare gelesen (vidIQ nicht verfügbar), keine erfundenen Namen. Video 44,4 s; tools/abowelt_tag31.py"
   }
  ]
 }

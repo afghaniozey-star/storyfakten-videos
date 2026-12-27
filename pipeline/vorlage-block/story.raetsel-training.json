@@ -1,0 +1,279 @@
+{
+ "titel": "Training-Rätsel",
+ "keywords": [
+  "Ohio",
+  "Aura",
+  "Sigma",
+  "Bro"
+ ],
+ "scenes": [
+  {
+   "id": "s1",
+   "tail": 0.5,
+   "set": "street",
+   "shot": "wide",
+   "text": "Ab sechzig Minuten Training pro Woche komme ich ins Schulteam. Ich hatte noch null. Am Montag renne ich zwanzig Minuten um den Platz.",
+   "cast": [
+    {
+     "who": "narr",
+     "slot": "L2",
+     "pose": "smile"
+    }
+   ],
+   "props": {
+    "counter": "20"
+   },
+   "badges": [
+    {
+     "text": "60 MIN = TEAM",
+     "y": 150,
+     "size": 56,
+     "color": "#ffe600"
+    },
+    {
+     "text": "MONTAG: LAUFEN 20",
+     "y": 235,
+     "size": 60,
+     "color": "#7cff7c",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "tail": 0.5,
+   "set": "street",
+   "shot": "medium",
+   "text": "Am Dienstag kicke ich mit Ben fünfzehn Minuten. Er schießt mir den Ball an den Kopf, voll Ohio! Zusammen sind das fünfunddreißig.",
+   "cast": [
+    {
+     "who": "narr",
+     "slot": "L2",
+     "pose": "angry"
+    },
+    {
+     "who": "ben",
+     "slot": "R2",
+     "pose": "cheer",
+     "enter": 0.2,
+     "at": 0.18,
+     "from": 6
+    }
+   ],
+   "props": {
+    "counter": "35"
+   },
+   "badges": [
+    {
+     "text": "DIENSTAG: KICKEN 15",
+     "y": 115,
+     "size": 64,
+     "color": "#ffffff",
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "tail": 0.5,
+   "set": "street",
+   "shot": "closeL",
+   "text": "Mittwoch regnet es. Ich dehne mich nur zehn Minuten im Flur. Meine Aura ist nass, aber jetzt habe ich fünfundvierzig.",
+   "cast": [
+    {
+     "who": "narr",
+     "slot": "L2",
+     "pose": "flat"
+    }
+   ],
+   "props": {
+    "counter": "45"
+   },
+   "badges": [
+    {
+     "text": "MITTWOCH: DEHNEN 10",
+     "y": 115,
+     "size": 64,
+     "color": "#ffffff",
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "tail": 0.5,
+   "set": "street",
+   "shot": "wide",
+   "text": "Am Donnerstag springt Ben Seil und ich mache zwölf Minuten mit. Meine Beine zittern, aber ich habe jetzt siebenundfünfzig. Nur noch drei fehlen!",
+   "cast": [
+    {
+     "who": "narr",
+     "slot": "L2",
+     "pose": "cheer"
+    },
+    {
+     "who": "ben",
+     "slot": "R2",
+     "pose": "dance",
+     "enter": 0.2,
+     "at": 0.18,
+     "from": 6
+    }
+   ],
+   "props": {
+    "counter": "57"
+   },
+   "badges": [
+    {
+     "text": "DONNERSTAG: SEIL 12",
+     "y": 115,
+     "size": 64,
+     "color": "#ffffff",
+     "at": 0.05
+    },
+    {
+     "text": "NOCH 3!",
+     "y": 200,
+     "size": 80,
+     "color": "#ffe600",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "tail": 0.5,
+   "set": "street",
+   "shot": "hall",
+   "text": "Freitag zeigt der Trainer auf sein Klemmbrett und sagt: Dehnen zählt nur halb! Zehn Minuten Dehnen sind also nur fünf. Autsch, Sigma!",
+   "cast": [
+    {
+     "who": "narr",
+     "slot": "L2",
+     "pose": "scared"
+    },
+    {
+     "who": "papa",
+     "slot": "R",
+     "pose": "stand"
+    }
+   ],
+   "props": {
+    "counter": "52"
+   },
+   "badges": [
+    {
+     "text": "DEHNEN ZÄHLT HALB",
+     "y": 115,
+     "size": 66,
+     "color": "#ff7a7a",
+     "at": 0.1
+    },
+    {
+     "text": "10 → 5",
+     "y": 200,
+     "size": 90,
+     "color": "#ff7a7a",
+     "at": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "tail": 0.5,
+   "set": "street",
+   "shot": "medium",
+   "text": "Ich bin am Boden zerstört. Da ruft der Trainer: Aufwärmen zählt doppelt! Ich habe heute fünf Minuten aufgewärmt, das sind zehn.",
+   "cast": [
+    {
+     "who": "narr",
+     "slot": "L2",
+     "pose": "happy"
+    },
+    {
+     "who": "papa",
+     "slot": "R2",
+     "pose": "point"
+    }
+   ],
+   "props": {
+    "counter": "62"
+   },
+   "badges": [
+    {
+     "text": "AUFWÄRMEN 5 × 2",
+     "y": 115,
+     "size": 70,
+     "color": "#7cff7c",
+     "at": 0.35
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "tail": 0.5,
+   "set": "street",
+   "shot": "closeR",
+   "text": "Er schaut auf die Liste und runzelt die Stirn. Dann schreibt er meinen Namen ganz oben auf das Klemmbrett. Ben jubelt und ruft: Du bist dabei, Bro!",
+   "cast": [
+    {
+     "who": "narr",
+     "slot": "L2",
+     "pose": "cheer"
+    },
+    {
+     "who": "papa",
+     "slot": "R2",
+     "pose": "stand"
+    },
+    {
+     "who": "ben",
+     "slot": "C",
+     "pose": "cheer",
+     "enter": 0.2,
+     "at": 0.18,
+     "from": 6
+    }
+   ],
+   "props": {
+    "counter": "62"
+   },
+   "badges": [
+    {
+     "text": "TEAM-LISTE",
+     "y": 115,
+     "size": 70,
+     "color": "#ffe600",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "tail": 0.8,
+   "set": "street",
+   "shot": "medium",
+   "text": "Wie viele Minuten Training stehen am Ende auf meinem Zettel? Schreib deine Antwort in die Kommentare und folg mir für das nächste Rätsel!",
+   "cast": [
+    {
+     "who": "narr",
+     "slot": "L2",
+     "pose": "point"
+    }
+   ],
+   "props": {
+    "counter": "?",
+    "counterColor": "#ffe600"
+   },
+   "badges": [
+    {
+     "text": "? MINUTEN",
+     "y": 85,
+     "size": 60,
+     "color": "#ffe600",
+     "at": 0.15
+    }
+   ]
+  }
+ ]
+}
