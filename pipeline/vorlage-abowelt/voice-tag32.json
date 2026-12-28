@@ -1,0 +1,131 @@
+{
+ "engine": "piper",
+ "model": "omni-mann",
+ "length_scale": 0.92,
+ "sentence_silence": 0.12,
+ "tail": 0.4,
+ "lead": 0.1,
+ "scenes": [
+  {
+   "id": "s1",
+   "groups": [
+    [
+     "Wer bekommt die Schweiz? Wer zuerst abonniert, bekommt es!",
+     "Wer bekommt die Schweiz? Wer zuerst abonniert, bekommt es!"
+    ]
+   ],
+   "lead": 0.1,
+   "tail": 0.35
+  },
+  {
+   "id": "s2",
+   "groups": [
+    [
+     "Abonnier und kommentier dein Wunschland – nur Abonnenten bekommen ein Land!",
+     "Abonnier und kommentier dein Wunschland, nur Abonnenten bekommen ein Land!"
+    ]
+   ],
+   "lead": 0.1,
+   "tail": 0.4
+  },
+  {
+   "id": "s3",
+   "groups": [
+    [
+     "Die Schweiz, das Land der Berge!",
+     "Die Schweiz, das Land der Berge!"
+    ]
+   ],
+   "lead": 0.1,
+   "tail": 0.5
+  },
+  {
+   "id": "s4",
+   "groups": [
+    [
+     "In der Schweiz erfand man den Klettverschluss, den Klettverschluss!",
+     "In der Schweiz erfand man den Klettverschluss, den Klettverschluss!"
+    ]
+   ],
+   "lead": 0.1,
+   "tail": 0.5
+  },
+  {
+   "id": "s5",
+   "groups": [
+    [
+     "Der Klettverschluss!",
+     "Der Klettverschluss!"
+    ]
+   ],
+   "lead": 0.1,
+   "tail": 0.5
+  },
+  {
+   "id": "s6",
+   "groups": [
+    [
+     "Wer zuerst abonniert und kommentiert, bekommt die Schweiz!",
+     "Wer zuerst abonniert und kommentiert, bekommt die Schweiz!"
+    ]
+   ],
+   "lead": 0.1,
+   "tail": 0.4
+  },
+  {
+   "id": "s7",
+   "groups": [
+    [
+     "Und die Schweiz geht an …",
+     "Und die Schweiz geht an …"
+    ]
+   ],
+   "lead": 0.1,
+   "tail": 1.6
+  },
+  {
+   "id": "s8",
+   "groups": [
+    [
+     "Kanada gehört Finny, Brasilien Fabertrans, Deutschland Låki, die USA Liam, Australien Laith.",
+     "Kanada gehört Finny, Brasilien Fabertrans, Deutschland Loki, die USA, Liam, Australien, Lais."
+    ]
+   ],
+   "lead": 0.1,
+   "tail": 0.5
+  },
+  {
+   "id": "s9",
+   "groups": [
+    [
+     "Japan, Neuseeland, Italien, Frankreich, die Schweiz und Spanien sind auch noch frei!",
+     "Japan, Neuseeland, Italien, Frankreich, die Schweiz und Spanien sind auch noch frei!"
+    ]
+   ],
+   "lead": 0.1,
+   "tail": 0.6
+  },
+  {
+   "id": "s10",
+   "groups": [
+    [
+     "5 von 195 vergeben. Noch 190 Länder frei!",
+     "Fünf von hundertfünfundneunzig vergeben. Noch hundertneunzig Länder frei!"
+    ]
+   ],
+   "lead": 0.1,
+   "tail": 0.6
+  },
+  {
+   "id": "s11",
+   "groups": [
+    [
+     "Sei der Erste! Abonnier und kommentier dein Wunschland, nur Abonnenten bekommen ein Land!",
+     "Sei der Erste! Abonnier und kommentier dein Wunschland, nur Abonnenten bekommen ein Land!"
+    ]
+   ],
+   "lead": 0.1,
+   "tail": 1.5
+  }
+ ]
+}

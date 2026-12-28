@@ -170,3 +170,6 @@
 | 27.12. | Kino/Popcorn/Cola (Rest bis Extra-Taschengeld) | Geld | 33,0 s | 16:30 | 2 € |
 | 27.12. | Schulteam-Training (Dehnen halb, Aufwärmen doppelt) | Sport/Zeit | 63,1 s | 19:30 | 62 Min |
 - 27.12. (So): analyse+trend-scout liefen. Analyse n=4: Schul-Rätsel IG vorn, langes Format hält auf IG besser (21–24 s vs 7–10 s), TT kein Unterschied, 0 Shares/Saves. Abo-Welt Tag 31 Österreich (Ereignis) YT 13:20. YT erlaubt nur 1 geplanten Post/Tag → Training-Rätsel nur TT/IG. TECHNIK: Playwright-Browser-Symlink nötig (`ln -sfn chromium_headless_shell-1243 chromium_headless_shell-1260` in /opt/pw-browsers); Stimme+Render nie parallel (4 Kerne). Zähler im Block-Look nur kurze Texte (Zahl ohne „MIN“).
+| 28.12. | Bäcker/Brötchen/Brezel/Ben | Essen/Geld | 29,0 s | 16:30 | 4,30 € |
+| 28.12. | Klassenkasse/Kuchen/Ben | Schule/Geld | 66,3 s | 19:30 | 24 € |
+- 28.12. (Mo): analyse+trend-scout liefen. Abo-Welt Tag 32 Schweiz (Ereignis, YT 13:20); Rätsel 2 nur TT/IG (YT 1 Post/Tag). TECHNIK: build.sh-Race beim Symlink node_modules in render.py → vor build.sh `ln -sfn .../vorlage-block/node_modules <arbeitsordner>/node_modules` anlegen.

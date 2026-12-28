@@ -1,0 +1,8 @@
+{
+ "ereignis": "Wer bekommt die Schweiz? (ausgeschrieben: wer zuerst abonniert + Wunschland kommentiert)",
+ "tag": 32,
+ "datum": "2026-12-28",
+ "land": {"code": "ch", "land_de": "SCHWEIZ", "status": "ausgeschrieben"},
+ "fakten": [{"szene": "s4/s5", "gesprochen": "In der Schweiz erfand man den Klettverschluss", "anzeige": "KLETTVERSCHLUSS", "quelle": "Allgemeinwissen: Klettverschluss vom Schweizer Ingenieur Georges de Mestral (Patent 1955)"}],
+ "quellenzeile": "Klettverschluss: Allgemeinwissen · Karte: svg-maps (CC BY 4.0)"
+}

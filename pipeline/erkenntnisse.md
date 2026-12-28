@@ -717,3 +717,16 @@ Alltagsraetsel (Zahl als Aufloesung):
 - Laenge: IG haelt bei ca. 67-70 s deutlich besser (21-24 s = ca. 30 %) als bei 30 s (7-10 s); TT ohne Unterschied (7-10 s bei jeder Laenge, 11-27 % Halt).
 - Uhrzeit: 16:30 TT Ø 315 / IG Ø 187; 19:30 TT Ø 292 / IG Ø 315 = kein belegter Unterschied (n = 2 je Slot). 0 Shares/Saves, nur 2 Kommentare gesamt.
 - Offen: Ob die Aufrufe wegen der Laenge (Rechenzeit im Video) oder der Aufgabe schwanken, ist nicht trennbar; IG-Wiedergabe der langen Schul-Raetsel erstmals wiederholen, TT erst nach >= 2 Tagen bewerten.
+
+### Trend-Scout Vorrat (Stand 2026-12-28, Jahreswechsel)
+- Jugendwort 2026: "Ragebait" (Sieger); Top 10 u. a. Crashout, 67, Digga, Macker, Schere, Peak, Süper (zdfheute, stuttgarter-zeitung).
+- Brain-Rot/Gen-Alpha-Begriffe 2026: Chud, Bop, "365 Buttons" (Euronews 28.09.2026); Tung Tung Sahur (>500 Mio Views).
+- Dez-Trend: Doomsday-Filminterview-Meme (Virlo, bis 21.12.); TikTok Next 2026: "Curiosity Detours", "Reali-TEA".
+- Nutzung: Ragebait-Hook ("Das regt jeden auf, aber..."), Alltagsrätsel mit "Peak"/"Crashout"-Wortspielen, Jahresrückblick/Silvester-Zahlen; Begriffe sparsam, vorher gegen FYP prüfen. Quiz-Formate: keine belastbare Quelle gefunden.
+
+## Kurzlauf Raetsel 28.12.2026 (Buffer TT/IG, 8 Raetsel 24.-27.12., Metriken Stand 27.12. ~23:00; TT-Reach 0 teils Frühwert)
+- n = 8 je Plattform, zu wenig fuer feste Regeln. Aufrufe TT/IG, Ø Wiedergabe s TT/IG: Schule Mathetest 70 s 18:30: 324/1.133, 16,7/24,3 | Schule Bus 67 s: 365/318, 7,2/23,7 | Schule-Training 63 s: 176/131, 7,7/8,9 | Geld Pizza 30 s: 318/225 | Geld Kino 33 s: 189/298, 9,0/14,3 | Alltag Handy 30 s: 393/168 (TT 4 Komm.) | Alltag Pullover 71 s: 240/124 | Alltag Kissen 69 s 23:30: 255/429.
+- Art: Schule (Mathe/Bus) vorn auf IG (Ø 726, Halt 24 s) = 1 Ausreisser (1.133); Training fiel auf 131. Geld IG Ø 262, TT Ø 254; Alltag TT Ø 296, IG Ø 240. TT: alle Arten 176-393, kein Unterschied.
+- Laenge: TT kein Effekt (7-9 s Halt bei jeder Laenge, Ø 300 bei ~30 s vs. 272 bei ~65-71 s). IG: nur Schul-Raetsel mit 67-70 s halten 24 s; Rest 8-14 s. Laenge allein erklaert es nicht (Training 63 s = 8,9 s).
+- Uhrzeit: 16:30 TT Ø 285 / IG Ø 204 (n = 4); 19:30 TT Ø 288 / IG Ø 527, Median 318 (n = 3); 23:30 nur n = 1. Kein belegter Unterschied.
+- Naechster Test: Schul-Rätsel mit Rechenweg 2x wiederholen (IG, 19:30); Kommentar-Aufruf fehlt (nur 6 Komm. gesamt).
