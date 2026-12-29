@@ -173,3 +173,6 @@
 | 28.12. | Bäcker/Brötchen/Brezel/Ben | Essen/Geld | 29,0 s | 16:30 | 4,30 € |
 | 28.12. | Klassenkasse/Kuchen/Ben | Schule/Geld | 66,3 s | 19:30 | 24 € |
 - 28.12. (Mo): analyse+trend-scout liefen. Abo-Welt Tag 32 Schweiz (Ereignis, YT 13:20); Rätsel 2 nur TT/IG (YT 1 Post/Tag). TECHNIK: build.sh-Race beim Symlink node_modules in render.py → vor build.sh `ln -sfn .../vorlage-block/node_modules <arbeitsordner>/node_modules` anlegen.
+| 29.12. | Bildschirmzeit (120 Min, 25+45+15−30) | Freizeit/Zeit | 32,9 s | 16:30 | 35 Min |
+| 29.12. | Waffelverkauf Schulfest (Gewinn, Ziel 60 €) | Schule/Geld | 66,1 s | 19:30 | 21 € |
+- 29.12. (Di): keine Helfer. Abo-Welt Tag 33 Japan (Ereignis, 44,0 s, YT 13:20); Rätsel nur TT/IG. Videos: videos/2026-12-29-*.mp4.

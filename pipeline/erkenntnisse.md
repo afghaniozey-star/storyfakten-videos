@@ -730,3 +730,6 @@ Alltagsraetsel (Zahl als Aufloesung):
 - Laenge: TT kein Effekt (7-9 s Halt bei jeder Laenge, Ø 300 bei ~30 s vs. 272 bei ~65-71 s). IG: nur Schul-Raetsel mit 67-70 s halten 24 s; Rest 8-14 s. Laenge allein erklaert es nicht (Training 63 s = 8,9 s).
 - Uhrzeit: 16:30 TT Ø 285 / IG Ø 204 (n = 4); 19:30 TT Ø 288 / IG Ø 527, Median 318 (n = 3); 23:30 nur n = 1. Kein belegter Unterschied.
 - Naechster Test: Schul-Rätsel mit Rechenweg 2x wiederholen (IG, 19:30); Kommentar-Aufruf fehlt (nur 6 Komm. gesamt).
+
+## Hinweis 29.12.
+- Block-Build lief ohne Fehler (Playwright-Symlink 1243→1260 + node_modules-Symlink nötig). Badges max. ~24 Zeichen bei Größe 52, sonst Umbruch/Überlappung.

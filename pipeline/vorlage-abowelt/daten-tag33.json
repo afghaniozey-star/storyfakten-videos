@@ -1,0 +1,19 @@
+{
+ "ereignis": "Wer bekommt Japan? (ausgeschrieben: wer zuerst abonniert + Wunschland kommentiert)",
+ "tag": 33,
+ "datum": "2026-12-29",
+ "land": {
+  "code": "jp",
+  "land_de": "JAPAN",
+  "status": "ausgeschrieben"
+ },
+ "fakten": [
+  {
+   "szene": "s4/s5",
+   "gesprochen": "In Japan gibt es über eine Million Getränkeautomaten",
+   "anzeige": "GETRÄNKEAUTOMATEN",
+   "quelle": "Allgemeinwissen: Japan hat über 2 Mio. Verkaufsautomaten, rund die Hälfte Getränke (JVMA)"
+  }
+ ],
+ "quellenzeile": "Automaten: Allgemeinwissen · Karte: svg-maps (CC BY 4.0)"
+}

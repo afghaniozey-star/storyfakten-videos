@@ -1,7 +1,7 @@
 {
  "name": "Abo-Welt: Jeder Abonnent bekommt ein Land",
  "regel": "Nur wer auf YouTube ABONNIERT und sein Wunschland kommentiert, bekommt ein Land (ein Land pro Person; ist es vergeben, das nächstgrößere freie Nachbarland vorschlagen). Name = YouTube-Handle ohne @, max. 12 Zeichen.",
- "tag": 32,
+ "tag": 33,
  "laender_gesamt": 195,
  "kommentare_gelesen_bis": "2026-11-18T17:09:26Z",
  "besitzer": [
@@ -461,6 +461,12 @@
    "datum": "2026-12-28",
    "art": "Wer bekommt die Schweiz? (ausgeschrieben; Fakt Klettverschluss)",
    "hinweis": "Keine Kommentare gelesen, keine erfundenen Namen. Video 44,3 s; tools/abowelt_tag32.py"
+  },
+  {
+   "tag": 33,
+   "datum": "2026-12-29",
+   "art": "Wer bekommt Japan? (ausgeschrieben; Fakt Getränkeautomaten)",
+   "hinweis": "Keine Kommentare gelesen (vidIQ nicht verfügbar), keine erfundenen Namen. Video 44,0 s; tools/abowelt_tag33.py"
   }
  ]
 }
