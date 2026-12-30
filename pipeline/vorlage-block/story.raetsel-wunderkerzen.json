@@ -1,0 +1,136 @@
+{
+ "titel": "Wunderkerzen-Rätsel",
+ "keywords": [
+  "Digga",
+  "Sigma",
+  "Ohio",
+  "Silvester"
+ ],
+ "scenes": [
+  {
+   "id": "s1",
+   "tail": 0.3,
+   "set": "street",
+   "shot": "wide",
+   "text": "Drei Packungen Wunderkerzen, in jeder acht Stück. An Silvester will ich möglichst lange leuchten, denn meine ganze Klasse schaut zu. Drei mal acht, Digga!",
+   "cast": [
+    {
+     "who": "narr",
+     "slot": "L2",
+     "pose": "smile"
+    }
+   ],
+   "props": {
+    "counter": "24"
+   },
+   "badges": [
+    {
+     "text": "3 PACKUNGEN × 8",
+     "y": 120,
+     "size": 52,
+     "color": "#ffe600"
+    },
+    {
+     "text": "= 24 KERZEN",
+     "y": 200,
+     "size": 70,
+     "color": "#7cff7c",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "tail": 0.3,
+   "set": "street",
+   "shot": "wide",
+   "text": "Doch mein kleiner Bruder klaut fünf Stück. Und vier von den restlichen sind kaputt und brennen gar nicht. Rechnet mit, Sigma, das geht schnell!",
+   "cast": [
+    {
+     "who": "narr",
+     "slot": "L2",
+     "pose": "angry"
+    },
+    {
+     "who": "ben",
+     "slot": "R2",
+     "pose": "flat",
+     "enter": 0.2,
+     "at": 0.18,
+     "from": 6
+    }
+   ],
+   "props": {
+    "counter": "15"
+   },
+   "badges": [
+    {
+     "text": "BRUDER − 5",
+     "y": 115,
+     "size": 76,
+     "color": "#ff7a7a",
+     "at": 0,
+     "until": 0.5
+    },
+    {
+     "text": "KAPUTT − 4",
+     "y": 115,
+     "size": 76,
+     "color": "#ff7a7a",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "tail": 0.3,
+   "set": "street",
+   "shot": "wide",
+   "text": "Jede Wunderkerze brennt genau zwei Minuten. Ich zünde sie ganz in Ruhe nacheinander an. Das ist Ohio-Level Geduld, ich schwöre!",
+   "cast": [
+    {
+     "who": "narr",
+     "slot": "L2",
+     "pose": "happy"
+    }
+   ],
+   "props": {
+    "counter": "15 × 2"
+   },
+   "badges": [
+    {
+     "text": "1 KERZE = 2 MIN",
+     "y": 120,
+     "size": 64,
+     "color": "#ffe600"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "tail": 0.6,
+   "set": "street",
+   "shot": "wide",
+   "text": "Wie viele Minuten leuchtet mein Feuerwerk? Schreib deine Antwort in die Kommentare und folg mir für das nächste Rätsel!",
+   "cast": [
+    {
+     "who": "narr",
+     "slot": "L2",
+     "pose": "scared"
+    }
+   ],
+   "props": {
+    "counter": "? MIN",
+    "counterColor": "#ffe600"
+   },
+   "badges": [
+    {
+     "text": "WIE VIELE MINUTEN?",
+     "y": 120,
+     "size": 64,
+     "color": "#ffe600"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "ereignis": "Wer bekommt Italien? (ausgeschrieben: wer zuerst abonniert + Wunschland kommentiert)",
+ "tag": 34,
+ "datum": "2026-12-30",
+ "land": {
+  "code": "it",
+  "land_de": "ITALIEN",
+  "status": "ausgeschrieben"
+ },
+ "fakten": [
+  {
+   "szene": "s4/s5",
+   "gesprochen": "Aus Italien kommt die Pizza Margherita (Neapel)",
+   "anzeige": "PIZZA MARGHERITA",
+   "quelle": "Allgemeinwissen: Pizza Margherita stammt aus Neapel (Überlieferung 1889)"
+  }
+ ],
+ "quellenzeile": "Pizza: Allgemeinwissen · Karte: svg-maps (CC BY 4.0)"
+}

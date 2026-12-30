@@ -1,0 +1,279 @@
+{
+ "titel": "Kopfhörer-Rätsel",
+ "keywords": [
+  "Sigma",
+  "Aura",
+  "Ohio",
+  "Sparschwein"
+ ],
+ "scenes": [
+  {
+   "id": "s1",
+   "tail": 0.3,
+   "set": "street",
+   "shot": "wide",
+   "text": "Ab vierzig Euro darf ich mir Kopfhörer kaufen, sagt Papa. Die Kopfhörer kosten genau vierzig Euro. Ich habe zwölf Euro im Sparschwein.",
+   "cast": [
+    {
+     "who": "narr",
+     "slot": "L2",
+     "pose": "smile"
+    }
+   ],
+   "props": {
+    "counter": "12 €"
+   },
+   "badges": [
+    {
+     "text": "KOPFHÖRER 40 €",
+     "y": 110,
+     "size": 60,
+     "color": "#ffe600"
+    },
+    {
+     "text": "SPARSCHWEIN 12 €",
+     "y": 190,
+     "size": 56,
+     "color": "#7cff7c",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "tail": 0.3,
+   "set": "street",
+   "shot": "wide",
+   "text": "Jede Woche bekomme ich fünf Euro Taschengeld. Ich warte drei Wochen. Fünf mal drei, das ist leicht, Sigma! Wie viel liegt jetzt im Schwein?",
+   "cast": [
+    {
+     "who": "narr",
+     "slot": "L2",
+     "pose": "happy"
+    }
+   ],
+   "props": {
+    "counter": "27 €"
+   },
+   "badges": [
+    {
+     "text": "+ 5 € × 3 WOCHEN",
+     "y": 115,
+     "size": 60,
+     "color": "#7cff7c"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "tail": 0.3,
+   "set": "street",
+   "shot": "wide",
+   "text": "Aber Papa will ehrlich gezählt haben. Also zähle ich den Inhalt zweimal nach, denn bei Geld macht man keine Fehler. Das ist echte Sigma-Energie, oder? Das dauert ein bisschen, aber Geduld lohnt sich.",
+   "cast": [
+    {
+     "who": "narr",
+     "slot": "L2",
+     "pose": "smile"
+    }
+   ],
+   "props": {
+    "counter": "27 €"
+   },
+   "badges": [
+    {
+     "text": "ZWEIMAL ZÄHLEN!",
+     "y": 115,
+     "size": 70,
+     "color": "#ffe600"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "tail": 0.3,
+   "set": "street",
+   "shot": "wide",
+   "text": "Dann ruft Oma an und schickt mir zehn Euro. Oma hat richtig Aura! Jetzt bin ich fast da. Wirklich nett von ihr!",
+   "cast": [
+    {
+     "who": "narr",
+     "slot": "L2",
+     "pose": "cheer"
+    }
+   ],
+   "props": {
+    "counter": "37 €"
+   },
+   "badges": [
+    {
+     "text": "OMA + 10 €",
+     "y": 115,
+     "size": 80,
+     "color": "#7cff7c"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "tail": 0.3,
+   "set": "street",
+   "shot": "wide",
+   "text": "Auf dem Heimweg kaufe ich Gummibärchen für zwei Euro fünfzig. Das war vielleicht ein Fehler. Ich bin ein bisschen Ohio.",
+   "cast": [
+    {
+     "who": "narr",
+     "slot": "L2",
+     "pose": "scared"
+    }
+   ],
+   "props": {
+    "counter": "34,50"
+   },
+   "badges": [
+    {
+     "text": "GUMMIBÄRCHEN",
+     "y": 110,
+     "size": 60,
+     "color": "#ff7a7a",
+     "at": 0,
+     "until": 0.5
+    },
+    {
+     "text": "− 2,50 €",
+     "y": 115,
+     "size": 86,
+     "color": "#ff7a7a",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "tail": 0.3,
+   "set": "street",
+   "shot": "wide",
+   "text": "Da steht mein Bruder vor mir: Ich bin pleite, gib mir bitte vier Euro! Ich bin nett und gebe sie ihm, obwohl er sagt, er zahlt es nie zurück.",
+   "cast": [
+    {
+     "who": "narr",
+     "slot": "L2",
+     "pose": "smile"
+    },
+    {
+     "who": "ben",
+     "slot": "R2",
+     "pose": "flat",
+     "enter": 0.2,
+     "at": 0.18,
+     "from": 6
+    }
+   ],
+   "props": {
+    "counter": "30,50"
+   },
+   "badges": [
+    {
+     "text": "BRUDER: 4 € BITTE",
+     "y": 115,
+     "size": 56,
+     "color": "#ffe600",
+     "at": 0.2,
+     "until": 0.6
+    },
+    {
+     "text": "− 4 €",
+     "y": 115,
+     "size": 90,
+     "color": "#ff7a7a",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "tail": 0.3,
+   "set": "street",
+   "shot": "wide",
+   "text": "Zuhause zähle ich alles. Papa schaut zu und sagt: Für jede vollen zehn Euro in deinem Schwein lege ich fünf Euro dazu! Wie viele volle Zehner habe ich wohl?",
+   "cast": [
+    {
+     "who": "narr",
+     "slot": "L2",
+     "pose": "scared"
+    }
+   ],
+   "props": {
+    "counter": "30,50"
+   },
+   "badges": [
+    {
+     "text": "PAPA: JE 10 € = +5 €",
+     "y": 115,
+     "size": 52,
+     "color": "#ffe600"
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "tail": 0.3,
+   "set": "street",
+   "shot": "wide",
+   "text": "Ich habe drei volle Zehner. Papa legt fünfzehn Euro dazu. Jetzt gehe ich sofort los und kaufe die Kopfhörer für vierzig Euro, endlich!",
+   "cast": [
+    {
+     "who": "narr",
+     "slot": "L2",
+     "pose": "cheer"
+    }
+   ],
+   "props": {
+    "counter": "45,50"
+   },
+   "badges": [
+    {
+     "text": "+ 15 € VON PAPA",
+     "y": 115,
+     "size": 64,
+     "color": "#7cff7c",
+     "at": 0,
+     "until": 0.5
+    },
+    {
+     "text": "KOPFHÖRER − 40 €",
+     "y": 115,
+     "size": 60,
+     "color": "#ff7a7a",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "tail": 0.6,
+   "set": "street",
+   "shot": "wide",
+   "text": "Wie viel Geld ist nach dem Kauf noch im Schwein? Schreib deine Antwort in die Kommentare und folg mir für das nächste Rätsel!",
+   "cast": [
+    {
+     "who": "narr",
+     "slot": "L2",
+     "pose": "scared"
+    }
+   ],
+   "props": {
+    "counter": "? €",
+    "counterColor": "#ffe600"
+   },
+   "badges": [
+    {
+     "text": "WIE VIEL BLEIBT?",
+     "y": 120,
+     "size": 70,
+     "color": "#ffe600"
+    }
+   ]
+  }
+ ]
+}

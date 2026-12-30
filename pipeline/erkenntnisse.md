@@ -733,3 +733,17 @@ Alltagsraetsel (Zahl als Aufloesung):
 
 ## Hinweis 29.12.
 - Block-Build lief ohne Fehler (Playwright-Symlink 1243→1260 + node_modules-Symlink nötig). Badges max. ~24 Zeichen bei Größe 52, sonst Umbruch/Überlappung.
+
+### Trend-Vorrat 30.12. (Trend-Scout, nur Websuche, dünne Quellenlage)
+- Kein belegtes deutsches Brain-Rot-Vokabular für den Jahreswechsel gefunden; keine erfundenen Begriffe verwenden.
+- Virlo (Dez.): Meme "Doomsday-Filminterview" führte die Woche bis 21.12. (740 Creator); Isopod-Meme (Sept.) – nur als Stilidee, nicht als Clip.
+- Business Punk (Dez.-Charts): Informationsformate gewinnen strukturell an Bedeutung -> Rätsel/Fakten passen.
+- TikTok Next 2027 (Tubefilter 10.12.): Schwerpunkte Discovery, "Lore"-Drops, Gen-Z-Sprache -> Serien mit wiederkehrendem Namen ("Rätsel #n") nutzen.
+- Brain-Rot-Gefühl = Aufmerksamkeit ca. 30 s -> Rätsel kurz (<30 s), Auflösung früh ankündigen, Selbstironie im Ton.
+- Silvester/Neujahr: Jahresrückblick- und "2027 Vorsätze"-Rätsel zeitnah veröffentlichen.
+
+## Kurzlauf Raetsel 30.12.2026 (Buffer TT/IG, 12 Raetsel 24.-29.12. = n 12 je Plattform; Metriken Stand 30.12. 04:30, 29.12. noch < 1 Tag alt; IG-Werte Stand 29.12. 21:17; TT-Reach 29.12. = 0)
+- Art (Aufrufe Ø / Wiedergabe Ø s, TT | IG): Schule n=4: 554 / 12,3 | 401 / 20,0; Geld n=3: 476 / 8,4 | 449 / 15,4; Alltag n=5: 401 / ca. 8 | 194 / 8,5. Schule haelt auf IG klar am besten; Aufrufe nur wegen Ausreissern (TT Klassenkasse 1.165, IG Mathe 1.137, IG Taschengeld 939) vorn, Mediane TT 364, IG 175-227.
+- Laenge: IG ca. 66-70 s Schule-Raetsel halten 14-24 s, 29-32 s und lange Alltag 6-11 s (Ausnahme Taschengeld 25 s); TT 7-10 s bei jeder Laenge (Ausnahmen Mathe 16,7, Waffel 15,7). Laenge allein erklaert nichts (Training 63 s = 8,7 s).
+- Uhrzeit: 16:30 TT Ø 417 (Median 364), IG Ø 292 (175); 19:30 TT Ø 578 (365), IG Ø 348 (136, ohne Ausreisser Mathe schwach); Mediane gleich = kein belegter Unterschied. 23:30 n=1.
+- Fazit: noch zu frueh fuer feste Regeln. Naechster Test: Schul-Raetsel 66-70 s gegen Alltag-Raetsel 66-70 s zur gleichen Uhrzeit (IG-Halt). Kommentare/Shares kaum (zusammen 13 Komm., 2 Shares).

@@ -176,3 +176,6 @@
 | 29.12. | Bildschirmzeit (120 Min, 25+45+15−30) | Freizeit/Zeit | 32,9 s | 16:30 | 35 Min |
 | 29.12. | Waffelverkauf Schulfest (Gewinn, Ziel 60 €) | Schule/Geld | 66,1 s | 19:30 | 21 € |
 - 29.12. (Di): keine Helfer. Abo-Welt Tag 33 Japan (Ereignis, 44,0 s, YT 13:20); Rätsel nur TT/IG. Videos: videos/2026-12-29-*.mp4.
+| 30.12. | Wunderkerzen (3×8 −5 −4, ×2 Min) | Freizeit/Zeit | 31,0 s | 16:30 | 30 Min |
+| 30.12. | Kopfhörer-Sparschwein (12+15+10−2,50−4, Papa +5 je 10 €, −40) | Geld | 70,6 s | 19:30 | 5,50 € |
+- 30.12. (Mi): analyse+trend-scout liefen. Abo-Welt Tag 34 Italien (Ereignis, 43,6 s) NICHT auf YT eingeplant: Buffer lehnt automatisches YouTube ab (Free-Plan) → Push; Datei videos/2026-12-30-abowelt-tag34-italien.mp4. TECHNIK: HF-Rate-Limit → vor build.sh `export HF_HUB_OFFLINE=1`. Lange Rätsel brauchen ca. 210 Wörter für 70 s (181 Wörter = 56 s). Zähler max. 6 Zeichen (ohne €), sonst abgeschnitten.
