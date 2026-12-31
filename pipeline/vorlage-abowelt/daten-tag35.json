@@ -1,0 +1,19 @@
+{
+ "ereignis": "Wer bekommt Mexiko? (ausgeschrieben: wer zuerst abonniert + Wunschland kommentiert)",
+ "tag": 35,
+ "datum": "2026-12-31",
+ "land": {
+  "code": "mx",
+  "land_de": "MEXIKO",
+  "status": "ausgeschrieben"
+ },
+ "fakten": [
+  {
+   "szene": "s4/s5",
+   "gesprochen": "Aus Mexiko kommt der Mais",
+   "anzeige": "MAIS",
+   "quelle": "Allgemeinwissen: Mais wurde in Mexiko domestiziert (vor ca. 9000 Jahren)"
+  }
+ ],
+ "quellenzeile": "Mais: Allgemeinwissen · Karte: svg-maps (CC BY 4.0)"
+}

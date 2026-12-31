@@ -1,7 +1,7 @@
 {
  "name": "Abo-Welt: Jeder Abonnent bekommt ein Land",
  "regel": "Nur wer auf YouTube ABONNIERT und sein Wunschland kommentiert, bekommt ein Land (ein Land pro Person; ist es vergeben, das nächstgrößere freie Nachbarland vorschlagen). Name = YouTube-Handle ohne @, max. 12 Zeichen.",
- "tag": 34,
+ "tag": 35,
  "laender_gesamt": 195,
  "kommentare_gelesen_bis": "2026-11-18T17:09:26Z",
  "besitzer": [
@@ -473,6 +473,15 @@
    "datum": "2026-12-30",
    "art": "Wer bekommt Italien? (ausgeschrieben; Fakt Pizza Margherita)",
    "hinweis": "Keine Kommentare gelesen (vidIQ nicht verfügbar), keine erfundenen Namen. tools/abowelt_tag34.py"
+  },
+  {
+   "tag": 35,
+   "datum": "2026-12-31",
+   "art": "Wer bekommt Mexiko? (ausgeschrieben; Fakt Mais)",
+   "offen": [
+    "mx"
+   ],
+   "hinweis": "Keine Kommentare gelesen, keine erfundenen Namen. Video 41,5 s; tools/abowelt_tag35.py. YT nicht planbar (Free-Plan)."
   }
  ]
 }

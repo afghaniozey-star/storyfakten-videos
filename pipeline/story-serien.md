@@ -179,3 +179,6 @@
 | 30.12. | Wunderkerzen (3×8 −5 −4, ×2 Min) | Freizeit/Zeit | 31,0 s | 16:30 | 30 Min |
 | 30.12. | Kopfhörer-Sparschwein (12+15+10−2,50−4, Papa +5 je 10 €, −40) | Geld | 70,6 s | 19:30 | 5,50 € |
 - 30.12. (Mi): analyse+trend-scout liefen. Abo-Welt Tag 34 Italien (Ereignis, 43,6 s) NICHT auf YT eingeplant: Buffer lehnt automatisches YouTube ab (Free-Plan) → Push; Datei videos/2026-12-30-abowelt-tag34-italien.mp4. TECHNIK: HF-Rate-Limit → vor build.sh `export HF_HUB_OFFLINE=1`. Lange Rätsel brauchen ca. 210 Wörter für 70 s (181 Wörter = 56 s). Zähler max. 6 Zeichen (ohne €), sonst abgeschnitten.
+| 31.12. | Silvester-Chips/Limo/Ben (15−7−2−1,50) | Geld | 28,9 s | 16:30 | 4,50 € |
+| 31.12. | Silvester-Muffins (12 Gäste×2=24, 3 Bleche, Ben 3, ich 2) | Essen/Zeit | 71,3 s | 19:30 | 19 Muffins |
+- 31.12. (Do): keine Helfer. Abo-Welt Tag 35 Mexiko (Ereignis, 41,5 s) NICHT auf YT planbar (Buffer Free-Plan lehnt automatisches YouTube ab) → Push; Datei videos/2026-12-31-abowelt-tag35-mexiko.mp4. Rätsel-Videos: videos/2026-12-31-silvester-{geld,muffin}-raetsel.mp4. Kurzes Rätsel mit 94 Wörtern = nur 28,9 s (knapp über Grenze → nächstes Mal ~100 Wörter).
