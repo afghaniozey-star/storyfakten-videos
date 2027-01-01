@@ -182,3 +182,6 @@
 | 31.12. | Silvester-Chips/Limo/Ben (15−7−2−1,50) | Geld | 28,9 s | 16:30 | 4,50 € |
 | 31.12. | Silvester-Muffins (12 Gäste×2=24, 3 Bleche, Ben 3, ich 2) | Essen/Zeit | 71,3 s | 19:30 | 19 Muffins |
 - 31.12. (Do): keine Helfer. Abo-Welt Tag 35 Mexiko (Ereignis, 41,5 s) NICHT auf YT planbar (Buffer Free-Plan lehnt automatisches YouTube ab) → Push; Datei videos/2026-12-31-abowelt-tag35-mexiko.mp4. Rätsel-Videos: videos/2026-12-31-silvester-{geld,muffin}-raetsel.mp4. Kurzes Rätsel mit 94 Wörtern = nur 28,9 s (knapp über Grenze → nächstes Mal ~100 Wörter).
+| 01.01.27 | Liegestütze (10+20+0+16+8−4, Ziel 55) | Sport/Freizeit | 32,9 s | 16:30 | 50 |
+| 01.01.27 | Kartenspiel (40+30−15+40−12+9−7, Ziel 100) | Spiele/Zeit | 67,4 s | 19:30 | 15 Punkte |
+- 01.01.27 (Fr): analyse+trend-scout liefen (Schule vorn, IG hält 19:30 besser; kein belegtes neues Brain-Rot-Vokabular). Abo-Welt Tag 36 Ägypten (Ereignis, 42,2 s) NICHT auf YT planbar (Buffer Free-Plan lehnt automatisches YouTube ab) → Push; Datei videos/2027-01-01-abowelt-tag36-aegypten.mp4. Rätsel: videos/2027-01-01-{liegestuetze,kartenspiel}-raetsel.mp4. TECHNIK: vor build.sh einmal online `WhisperModel("small")` laden (HF_HUB_OFFLINE=1 scheitert sonst); 200 Wörter = 67 s; Abo-Welt: tag36-Skript (Land eg), Render `npx -y hyperframes@0.8.228 render -o roh.mp4`.

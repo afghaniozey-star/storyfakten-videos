@@ -1,0 +1,145 @@
+{
+ "titel": "Liegestütze-Rätsel",
+ "keywords": [
+  "Sigma",
+  "Ohio",
+  "Aura",
+  "Liegestütze"
+ ],
+ "scenes": [
+  {
+   "id": "s1",
+   "tail": 0.3,
+   "set": "street",
+   "shot": "wide",
+   "text": "Mein Vorsatz fürs neue Jahr: Sport! Ab fünfundfünfzig Liegestützen in einer Woche bin ich Sigma. Montag schaffe ich zehn. Dienstag doppelt so viele!",
+   "cast": [
+    {
+     "who": "narr",
+     "slot": "L2",
+     "pose": "smile"
+    }
+   ],
+   "props": {
+    "counter": "30"
+   },
+   "badges": [
+    {
+     "text": "AB 55 = SIGMA",
+     "y": 150,
+     "size": 54,
+     "color": "#ffe600"
+    },
+    {
+     "text": "MO 10 + DI 20",
+     "y": 230,
+     "size": 60,
+     "color": "#7cff7c",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "tail": 0.3,
+   "set": "street",
+   "shot": "wide",
+   "text": "Mittwoch habe ich Muskelkater, also null. Ich stöhne laut und mein Bruder lacht mich aus. Donnerstag schaffe ich sechzehn. Rechnet mit, das ist pure Aura!",
+   "cast": [
+    {
+     "who": "narr",
+     "slot": "L2",
+     "pose": "scared"
+    }
+   ],
+   "props": {
+    "counter": "46"
+   },
+   "badges": [
+    {
+     "text": "MI 0",
+     "y": 115,
+     "size": 76,
+     "color": "#ff7a7a",
+     "at": 0,
+     "until": 0.4
+    },
+    {
+     "text": "DO + 16",
+     "y": 115,
+     "size": 76,
+     "color": "#7cff7c",
+     "at": 0.45
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "tail": 0.3,
+   "set": "street",
+   "shot": "wide",
+   "text": "Freitag schaffe ich nur die Hälfte von Donnerstag. Da zählt Ben mit und sagt: Vier Stück waren zu flach und zählen nicht. Das ist so Ohio!",
+   "cast": [
+    {
+     "who": "narr",
+     "slot": "L2",
+     "pose": "angry"
+    },
+    {
+     "who": "ben",
+     "slot": "R2",
+     "pose": "flat",
+     "enter": 0.2,
+     "at": 0.18,
+     "from": 6
+    }
+   ],
+   "props": {
+    "counter": "50"
+   },
+   "badges": [
+    {
+     "text": "FR: HÄLFTE",
+     "y": 115,
+     "size": 64,
+     "color": "#ffe600",
+     "at": 0,
+     "until": 0.45
+    },
+    {
+     "text": "BEN: − 4 ZU FLACH",
+     "y": 115,
+     "size": 52,
+     "color": "#ff7a7a",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "tail": 0.6,
+   "set": "street",
+   "shot": "wide",
+   "text": "Wie viele gültige Liegestütze habe ich in dieser Woche? Schreib deine Antwort in die Kommentare und folg mir für das nächste Rätsel!",
+   "cast": [
+    {
+     "who": "narr",
+     "slot": "L2",
+     "pose": "scared"
+    }
+   ],
+   "props": {
+    "counter": "?",
+    "counterColor": "#ffe600"
+   },
+   "badges": [
+    {
+     "text": "WIE VIELE GÜLTIG?",
+     "y": 120,
+     "size": 66,
+     "color": "#ffe600"
+    }
+   ]
+  }
+ ]
+}

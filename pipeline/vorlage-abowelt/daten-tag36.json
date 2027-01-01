@@ -1,0 +1,19 @@
+{
+ "ereignis": "Wer bekommt Ägypten? (ausgeschrieben: wer zuerst abonniert + Wunschland kommentiert)",
+ "tag": 36,
+ "datum": "2027-01-01",
+ "land": {
+  "code": "eg",
+  "land_de": "ÄGYPTEN",
+  "status": "ausgeschrieben"
+ },
+ "fakten": [
+  {
+   "szene": "s4/s5",
+   "gesprochen": "In Ägypten stehen die Pyramiden",
+   "anzeige": "PYRAMIDEN",
+   "quelle": "Allgemeinwissen: Pyramiden von Gizeh, ca. 4500 Jahre alt"
+  }
+ ],
+ "quellenzeile": "Pyramiden: Allgemeinwissen · Karte: svg-maps (CC BY 4.0)"
+}

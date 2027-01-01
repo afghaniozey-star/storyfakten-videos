@@ -1,0 +1,305 @@
+{
+ "titel": "Kartenspiel-Rätsel",
+ "keywords": [
+  "Sigma",
+  "Ohio",
+  "Aura",
+  "Digga"
+ ],
+ "scenes": [
+  {
+   "id": "s1",
+   "tail": 0.3,
+   "set": "street",
+   "shot": "wide",
+   "text": "Ab hundert Punkten gewinnt man bei unserem Kartenspiel eine riesige Tüte Chips. Ich sitze mit Ben am Tisch und habe schon vierzig Punkte. Heute gewinne ich, Sigma!",
+   "cast": [
+    {
+     "who": "narr",
+     "slot": "L2",
+     "pose": "smile"
+    },
+    {
+     "who": "ben",
+     "slot": "R2",
+     "pose": "flat",
+     "enter": 0.2,
+     "at": 0.18,
+     "from": 6
+    }
+   ],
+   "props": {
+    "counter": "40"
+   },
+   "badges": [
+    {
+     "text": "AB 100 = SIEG",
+     "y": 150,
+     "size": 54,
+     "color": "#ffe600"
+    },
+    {
+     "text": "START 40",
+     "y": 230,
+     "size": 66,
+     "color": "#ffffff",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "tail": 0.3,
+   "set": "street",
+   "shot": "wide",
+   "text": "In Runde eins lege ich drei Könige auf den Tisch und bekomme dreißig Punkte. Vierzig plus dreißig. Rechnet mit, das ist easy, Digga!",
+   "cast": [
+    {
+     "who": "narr",
+     "slot": "L2",
+     "pose": "happy"
+    },
+    {
+     "who": "ben",
+     "slot": "R2",
+     "pose": "flat",
+     "enter": 0.2,
+     "at": 0.18,
+     "from": 6
+    }
+   ],
+   "props": {
+    "counter": "70"
+   },
+   "badges": [
+    {
+     "text": "40 + 30",
+     "y": 115,
+     "size": 84,
+     "color": "#7cff7c",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "tail": 0.3,
+   "set": "street",
+   "shot": "wide",
+   "text": "In Runde zwei verliere ich richtig hart und bekomme fünfzehn Minuspunkte. Siebzig minus fünfzehn. Das war ein echter Ohio-Moment, ich schwöre.",
+   "cast": [
+    {
+     "who": "narr",
+     "slot": "L2",
+     "pose": "scared"
+    },
+    {
+     "who": "ben",
+     "slot": "R2",
+     "pose": "smile",
+     "enter": 0.2,
+     "at": 0.18,
+     "from": 6
+    }
+   ],
+   "props": {
+    "counter": "55"
+   },
+   "badges": [
+    {
+     "text": "70 − 15",
+     "y": 115,
+     "size": 84,
+     "color": "#ff7a7a",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "tail": 0.3,
+   "set": "street",
+   "shot": "wide",
+   "text": "Runde drei! Ich ziehe die Doppel-Karte. Zwanzig Punkte zählen doppelt. Jetzt liege ich bei fünfundneunzig und Ben wird ganz blass.",
+   "cast": [
+    {
+     "who": "narr",
+     "slot": "L2",
+     "pose": "cheer"
+    },
+    {
+     "who": "ben",
+     "slot": "R2",
+     "pose": "scared",
+     "enter": 0.2,
+     "at": 0.18,
+     "from": 6
+    }
+   ],
+   "props": {
+    "counter": "95"
+   },
+   "badges": [
+    {
+     "text": "20 × 2 = 40",
+     "y": 115,
+     "size": 66,
+     "color": "#ffe600",
+     "at": 0,
+     "until": 0.5
+    },
+    {
+     "text": "55 + 40",
+     "y": 115,
+     "size": 76,
+     "color": "#7cff7c",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "tail": 0.3,
+   "set": "street",
+   "shot": "wide",
+   "text": "Doch da ruft Ben laut: Du hast geschummelt, ich hab's genau gesehen! Ich habe wirklich nur kurz geguckt. Aber Regel ist Regel: Wer schummelt, verliert zwölf Punkte.",
+   "cast": [
+    {
+     "who": "narr",
+     "slot": "L2",
+     "pose": "scared"
+    },
+    {
+     "who": "ben",
+     "slot": "R2",
+     "pose": "angry",
+     "enter": 0.2,
+     "at": 0.18,
+     "from": 6
+    }
+   ],
+   "props": {
+    "counter": "83"
+   },
+   "badges": [
+    {
+     "text": "SCHUMMELN!",
+     "y": 115,
+     "size": 76,
+     "color": "#ff7a7a",
+     "at": 0,
+     "until": 0.45
+    },
+    {
+     "text": "95 − 12",
+     "y": 115,
+     "size": 84,
+     "color": "#ff7a7a",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "tail": 0.3,
+   "set": "street",
+   "shot": "wide",
+   "text": "Runde vier, alles oder nichts. Ich lege die letzte Karte und bekomme neun Punkte. Jetzt habe ich zweiundneunzig, nur noch acht bis zum Sieg! Das ist pure Aura!",
+   "cast": [
+    {
+     "who": "narr",
+     "slot": "L2",
+     "pose": "cheer"
+    },
+    {
+     "who": "ben",
+     "slot": "R2",
+     "pose": "flat",
+     "enter": 0.2,
+     "at": 0.18,
+     "from": 6
+    }
+   ],
+   "props": {
+    "counter": "92"
+   },
+   "badges": [
+    {
+     "text": "83 + 9",
+     "y": 115,
+     "size": 84,
+     "color": "#7cff7c",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "tail": 0.3,
+   "set": "street",
+   "shot": "wide",
+   "text": "Aber Mama schaut die ganze Zeit zu und sagt die Gier-Regel: Wer über neunzig Punkte hat, muss sieben Punkte an den Tisch abgeben. Das ist kein Witz. Meine Aura ist komplett weg.",
+   "cast": [
+    {
+     "who": "narr",
+     "slot": "L2",
+     "pose": "scared"
+    },
+    {
+     "who": "ben",
+     "slot": "R2",
+     "pose": "smile",
+     "enter": 0.2,
+     "at": 0.18,
+     "from": 6
+    }
+   ],
+   "props": {
+    "counter": "85"
+   },
+   "badges": [
+    {
+     "text": "GIER-REGEL!",
+     "y": 115,
+     "size": 72,
+     "color": "#ffe600",
+     "at": 0,
+     "until": 0.5
+    },
+    {
+     "text": "92 − 7",
+     "y": 115,
+     "size": 84,
+     "color": "#ff7a7a",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "tail": 0.6,
+   "set": "street",
+   "shot": "wide",
+   "text": "Wie viele Punkte fehlen mir jetzt noch bis hundert? Schreib deine Antwort in die Kommentare und folg mir für das nächste Rätsel!",
+   "cast": [
+    {
+     "who": "narr",
+     "slot": "L2",
+     "pose": "scared"
+    }
+   ],
+   "props": {
+    "counter": "?",
+    "counterColor": "#ffe600"
+   },
+   "badges": [
+    {
+     "text": "FEHLEN BIS 100?",
+     "y": 120,
+     "size": 66,
+     "color": "#ffe600"
+    }
+   ]
+  }
+ ]
+}

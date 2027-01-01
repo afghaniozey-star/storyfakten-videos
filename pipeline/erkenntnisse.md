@@ -747,3 +747,16 @@ Alltagsraetsel (Zahl als Aufloesung):
 - Laenge: IG ca. 66-70 s Schule-Raetsel halten 14-24 s, 29-32 s und lange Alltag 6-11 s (Ausnahme Taschengeld 25 s); TT 7-10 s bei jeder Laenge (Ausnahmen Mathe 16,7, Waffel 15,7). Laenge allein erklaert nichts (Training 63 s = 8,7 s).
 - Uhrzeit: 16:30 TT Ø 417 (Median 364), IG Ø 292 (175); 19:30 TT Ø 578 (365), IG Ø 348 (136, ohne Ausreisser Mathe schwach); Mediane gleich = kein belegter Unterschied. 23:30 n=1.
 - Fazit: noch zu frueh fuer feste Regeln. Naechster Test: Schul-Raetsel 66-70 s gegen Alltag-Raetsel 66-70 s zur gleichen Uhrzeit (IG-Halt). Kommentare/Shares kaum (zusammen 13 Komm., 2 Shares).
+
+## Trend-Vorrat 01.01.2027
+- Belegt: "Brain rot" = Oxford-Wort 2024 (blick.ch); junge Nutzer verwenden es selbstironisch.
+- Belegt als Brainrot-Vokabular (Listen 2025/26): skibidi, rizz, sigma, huzz, glazing (quillbot.com/de, foxnews.com).
+- Belegt: "Italian Brainrot" als absurder TikTok-Trend (sonntagsblatt.de).
+- TikTok Next 2027 (Prognose, keine Garantie): "Attention Changes Shape", "Comfort Grows Up", "Fluency is the Flex"; Serienformate mit wiederkehrenden Figuren (retail-news.de, tubefilter.com).
+- NICHT belegt: konkrete deutsche Jan-2027-Sounds/Begriffe; Suche fand keine. Nichts erfinden, Begriffe vor Nutzung prüfen.
+
+## Kurzlauf 01.01.2027 (Buffer TT/IG, je 16 Raetsel 24.-31.12.; Metriken Stand 31.12. 18:42/20:27; 31.12. < 1 Tag alt; TT-Reach 30./31.12. = 0 = Frueh-/Fehlwert)
+- Art (Aufrufe Ø / Halt Ø s; TT | IG): Schule n=6: 656 / 10,4 | 326 / 15,9; Geld n=5: 535 / 8,9 | 319 / 14,0; Alltag n=5: 342 / 7,1 | 196 / 10,9. Schule vorn (v. a. Halt auf IG); IG-Median Schule nur 136, Ausreisser Mathe 1.137 / Taschengeld 939.
+- Laenge (lang ~63-71 s vs. kurz ~29-33 s): TT Aufrufe 498 vs. 548, Halt 9,5 vs. 8,1 s = kein Unterschied; IG Halt 15,4 vs. 11,7 s, Aufrufe 294 vs. 270 = leichter Vorteil lang, nur bei Schule (lange Schule 15-24 s).
+- Uhrzeit: 16:30 (n=8) TT 510 / IG 252 (Median 152), Halt 8,2 / 11,5 s; 19:30 (n=7) TT 570 (Median 675) / IG 298 (Median 135), Halt 9,9 / 16,9 s. 19:30 leicht vorn bei Halt, Aufrufe nicht belegt (Schule liegt fast nur auf 19:30 = vermischt). 23:30 n=1.
+- Fazit: noch zu frueh (n<=8, Ausreisser); Schule-Raetsel ~66 s um 19:30 testen gegen Geld ~66 s um 19:30. Kommentare/Shares fast null.
