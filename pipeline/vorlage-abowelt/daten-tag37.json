@@ -1,0 +1,19 @@
+{
+ "ereignis": "Wer bekommt Indien? (ausgeschrieben: wer zuerst abonniert + Wunschland kommentiert)",
+ "tag": 37,
+ "datum": "2027-01-02",
+ "land": {
+  "code": "in",
+  "land_de": "INDIEN",
+  "status": "ausgeschrieben"
+ },
+ "fakten": [
+  {
+   "szene": "s4/s5",
+   "gesprochen": "In Indien leben die meisten Menschen der Welt",
+   "anzeige": "ÜBER 1,4 MRD.",
+   "quelle": "Allgemeinwissen: Indien ist seit 2023 das bevölkerungsreichste Land (UN)"
+  }
+ ],
+ "quellenzeile": "Einwohner: UN-Schätzung · Karte: svg-maps (CC BY 4.0)"
+}

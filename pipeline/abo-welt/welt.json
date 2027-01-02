@@ -1,7 +1,7 @@
 {
  "name": "Abo-Welt: Jeder Abonnent bekommt ein Land",
  "regel": "Nur wer auf YouTube ABONNIERT und sein Wunschland kommentiert, bekommt ein Land (ein Land pro Person; ist es vergeben, das nächstgrößere freie Nachbarland vorschlagen). Name = YouTube-Handle ohne @, max. 12 Zeichen.",
- "tag": 36,
+ "tag": 37,
  "laender_gesamt": 195,
  "kommentare_gelesen_bis": "2026-11-18T17:09:26Z",
  "besitzer": [
@@ -491,6 +491,15 @@
     "eg"
    ],
    "hinweis": "Keine Kommentare gelesen, keine erfundenen Namen. Video 42,2 s; tools/abowelt_tag36.py. YT nicht planbar (Free-Plan)."
+  },
+  {
+   "tag": 37,
+   "datum": "2027-01-02",
+   "art": "Wer bekommt Indien? (ausgeschrieben; Fakt meiste Einwohner)",
+   "offen": [
+    "in"
+   ],
+   "hinweis": "Keine Kommentare gelesen, keine erfundenen Namen. Video 42,8 s; tools/abowelt_tag37.py. YT nicht planbar (Free-Plan)."
   }
  ]
 }

@@ -185,3 +185,6 @@
 | 01.01.27 | Liegestütze (10+20+0+16+8−4, Ziel 55) | Sport/Freizeit | 32,9 s | 16:30 | 50 |
 | 01.01.27 | Kartenspiel (40+30−15+40−12+9−7, Ziel 100) | Spiele/Zeit | 67,4 s | 19:30 | 15 Punkte |
 - 01.01.27 (Fr): analyse+trend-scout liefen (Schule vorn, IG hält 19:30 besser; kein belegtes neues Brain-Rot-Vokabular). Abo-Welt Tag 36 Ägypten (Ereignis, 42,2 s) NICHT auf YT planbar (Buffer Free-Plan lehnt automatisches YouTube ab) → Push; Datei videos/2027-01-01-abowelt-tag36-aegypten.mp4. Rätsel: videos/2027-01-01-{liegestuetze,kartenspiel}-raetsel.mp4. TECHNIK: vor build.sh einmal online `WhisperModel("small")` laden (HF_HUB_OFFLINE=1 scheitert sonst); 200 Wörter = 67 s; Abo-Welt: tag36-Skript (Land eg), Render `npx -y hyperframes@0.8.228 render -o roh.mp4`.
+| 02.01.27 | Vokabeln (20+12−7+24, Ziel 60) | Schule | 37,0 s | 16:30 | 11 |
+| 02.01.27 | Morgenroutine (Bus 7:45, Wecker 6:30, +10+10+25+15+5+8+4) | Alltag/Zeit | 68,2 s | 19:30 | 2 Min |
+- 02.01.27 (Sa): keine Helfer. Abo-Welt Tag 37 Indien (Ereignis, 42,8 s) NICHT auf YT planbar (Free-Plan) → Push; Datei videos/2027-01-02-abowelt-tag37-indien.mp4. Rätsel: videos/2027-01-02-{vokabeln,morgen}-raetsel.mp4. 101 Wörter = 37 s, 204 Wörter = 68 s.
